@@ -1,0 +1,24 @@
+{
+ "categories": [
+  {
+   "code": "s1",
+   "name": "Undergraduate Programs"
+  },
+  {
+   "code": "s3",
+   "name": "Graduate Programs"
+  },
+  {
+   "code": "s7",
+   "name": "Medicine"
+  },
+  {
+   "code": "s2",
+   "name": "Undergraduate Programs (Mirae)"
+  },
+  {
+   "code": "s4",
+   "name": "Graduate Programs (Mirae)"
+  }
+ ]
+}

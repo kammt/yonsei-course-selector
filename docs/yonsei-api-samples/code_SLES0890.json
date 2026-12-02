@@ -1,0 +1,44 @@
+{
+ "dsCdt": [
+  {
+   "osysCmmnCdVal": null,
+   "code": "%",
+   "remrk": null,
+   "useYn": "1",
+   "abnm": null,
+   "fullNm": "full credit"
+  },
+  {
+   "osysCmmnCdVal": null,
+   "code": "1",
+   "remrk": null,
+   "useYn": "1",
+   "abnm": null,
+   "fullNm": "1 credit"
+  },
+  {
+   "osysCmmnCdVal": null,
+   "code": "2",
+   "remrk": null,
+   "useYn": "1",
+   "abnm": null,
+   "fullNm": "2 credit"
+  },
+  {
+   "osysCmmnCdVal": null,
+   "code": "3",
+   "remrk": null,
+   "useYn": "1",
+   "abnm": null,
+   "fullNm": "3 credit"
+  },
+  {
+   "osysCmmnCdVal": null,
+   "code": "*",
+   "remrk": null,
+   "useYn": "1",
+   "abnm": null,
+   "fullNm": "other credits"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "dsUnivCd": [
+  {
+   "engDeptNm": "Graduate School",
+   "sysinstDivCd": "A",
+   "deptNm": "Graduate School",
+   "deptCd": "s3201"
+  },
+  {
+   "engDeptNm": "Graduate School of Theology",
+   "sysinstDivCd": "B",
+   "deptNm": "Graduate School of Theology",
+   "deptCd": "s3203"
+  },
+  {
+   "engDeptNm": "Graduate School of Business",
+   "sysinstDivCd": "T",
+   "deptNm": "Graduate School of Business",
+   "deptCd": "s3205"
+  },
+  {
+   "engDeptNm": "Graduate School of Education",
+   "sysinstDivCd": "D",
+   "deptNm": "Graduate School of Education",
+   "deptCd": "s3206"
+  },
+  {
+   "engDeptNm": "Graduate School of Public Administration",
+   "sysinstDivCd": "E",
+   "deptNm": "Graduate School of Public Administration",
+   "deptCd": "s3207"
+  },
+  {
+   "engDeptNm": "Graduate School of Engineering",
+   "sysinstDivCd": "F",
+   "deptNm": "Graduate School of Engineering",
+   "deptCd": "s3208"
+  },
+  {
+   "engDeptNm": "Graduate School of International Studies",
+   "sysinstDivCd": "G",
+   "deptNm": "Graduate School of International Studies",
+   "deptCd": "s3209"
+  },
+  {
+   "engDeptNm": "Graduate School of Journalism and Mass Communication",
+   "sysinstDivCd": "I",
+   "deptNm": "Graduate School of Journalism and Mass Communication",
+   "deptCd": "s3211"
+  },
+  {
+   "engDeptNm": "Graduate School of Law",
+   "sysinstDivCd": "J",
+   "deptNm": "Graduate School of Law",
+   "deptCd": "s3212"
+  },
+  {
+   "engDeptNm": "Law School",
+   "sysinstDivCd": "W",
+   "deptNm": "Law School",
+   "deptCd": "s32121"
+  },
+  {
+   "engDeptNm": "Graduate School of Human Environmental Sciences",
+   "sysinstDivCd": "K",
+   "deptNm": "Graduate School of Human Environmental Sciences",
+   "deptCd": "s3213"
+  },
+  {
+   "engDeptNm": "Graduate School of Economics",
+   "sysinstDivCd": "L",
+   "deptNm": "Graduate School of Economics",
+   "deptCd": "s3214"
+  },
+  {
+   "engDeptNm": "Graduate School of Information",
+   "sysinstDivCd": "M",
+   "deptNm": "Graduate School of Information",
+   "deptCd": "s3215"
+  },
+  {
+   "engDeptNm": "Graduate School of Communication and Arts",
+   "sysinstDivCd": "N1",
+   "deptNm": "Graduate School of Communication and Arts",
+   "deptCd": "s3217"
+  },
+  {
+   "engDeptNm": "Graduate School of Social Welfare",
+   "sysinstDivCd": "O",
+   "deptNm": "Graduate School of Social Welfare",
+   "deptCd": "s3218"
+  },
+  {
+   "engDeptNm": "Graduate School of Health Science and Management",
+   "sysinstDivCd": "Q",
+   "deptNm": "Graduate School of Health Science and Management",
+   "deptCd": "s3220"
+  },
+  {
+   "engDeptNm": "Graduate School of Innovative Psychological Science",
+   "sysinstDivCd": "X",
+   "deptNm": "Graduate School of Innovative Psychological Science",
+   "deptCd": "s3224"
+  },
+  {
+   "engDeptNm": "Graduate School of Computing",
+   "sysinstDivCd": "AI",
+   "deptNm": "Graduate School of Computing",
+   "deptCd": "s3225"
+  },
+  {
+   "engDeptNm": null,
+   "sysinstDivCd": "CH",
+   "deptNm": "융합보건의료대학원",
+   "deptCd": "s3226"
+  },
+  {
+   "engDeptNm": null,
+   "sysinstDivCd": "RS",
+   "deptNm": "간호전문대학원",
+   "deptCd": "s3227"
+  }
+ ]
+}

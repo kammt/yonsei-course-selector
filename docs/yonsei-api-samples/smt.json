@@ -1,0 +1,44 @@
+{
+ "dsSmtDivCd": [
+  {
+   "osysCmmnCdVal": "1",
+   "code": "10",
+   "remrk": null,
+   "groupId": "01",
+   "addAttrbVal": null,
+   "useYn": "1",
+   "abnm": "1st",
+   "fullNm": "1st Semester"
+  },
+  {
+   "osysCmmnCdVal": "3",
+   "code": "11",
+   "remrk": null,
+   "groupId": "01",
+   "addAttrbVal": null,
+   "useYn": "1",
+   "abnm": "Summer",
+   "fullNm": "Summer Semester"
+  },
+  {
+   "osysCmmnCdVal": "2",
+   "code": "20",
+   "remrk": null,
+   "groupId": "01",
+   "addAttrbVal": null,
+   "useYn": "1",
+   "abnm": "2nd",
+   "fullNm": "2nd Semester"
+  },
+  {
+   "osysCmmnCdVal": "4",
+   "code": "21",
+   "remrk": null,
+   "groupId": "01",
+   "addAttrbVal": null,
+   "useYn": "1",
+   "abnm": "Winter",
+   "fullNm": "Winter Semester"
+  }
+ ]
+}

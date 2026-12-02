@@ -1,0 +1,170 @@
+{
+ "terms": [
+  {
+   "year": "2026",
+   "semester": "20",
+   "name": "2026-2nd Semester",
+   "results": [
+    {
+     "fullCode": "CLC3101-01-00",
+     "name": "THE BRITISH INVASION",
+     "professor": "LEE JI HOON",
+     "timeText": "Tue8,9,Thu7",
+     "roomText": "DWHAB102",
+     "campus": "Sinchon Campus",
+     "credits": 3,
+     "capacity": 25,
+     "applicants": 17,
+     "majorQuota": "25(Y)",
+     "gradeQuotas": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "exchangeAllowed": false,
+     "maxBid": 36,
+     "minMileage": 1,
+     "maxMileage": 23,
+     "avgMileage": 9.35
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "semester": "10",
+   "name": "2026-1st Semester",
+   "results": [
+    {
+     "fullCode": "CLC3101-01-00",
+     "name": "THE BRITISH INVASION",
+     "professor": "LEE JI HOON",
+     "timeText": "Tue8,9,Thu7",
+     "roomText": "DWHAB102",
+     "campus": "Sinchon Campus",
+     "credits": 3,
+     "capacity": 25,
+     "applicants": 41,
+     "majorQuota": "25(Y)",
+     "gradeQuotas": [
+      0,
+      5,
+      8,
+      12,
+      0,
+      0
+     ],
+     "exchangeAllowed": true,
+     "maxBid": 36,
+     "minMileage": 14,
+     "maxMileage": 36,
+     "avgMileage": 21.6
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "semester": "20",
+   "name": "2025-2nd Semester",
+   "results": [
+    {
+     "fullCode": "CLC3101-01-00",
+     "name": "THE BRITISH INVASION",
+     "professor": "LEE JI HOON",
+     "timeText": "Tue8,9,Thu7",
+     "roomText": "DWHAB102",
+     "campus": "Sinchon Campus",
+     "credits": 3,
+     "capacity": 30,
+     "applicants": 29,
+     "majorQuota": "20(Y)",
+     "gradeQuotas": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "exchangeAllowed": false,
+     "maxBid": 36,
+     "minMileage": 6,
+     "maxMileage": 30,
+     "avgMileage": 13.2
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "semester": "10",
+   "name": "2025-1st Semester",
+   "results": [
+    {
+     "fullCode": "CLC3101-01-00",
+     "name": "THE BRITISH INVASION",
+     "professor": "LEE JI HOON",
+     "timeText": "Tue8,9,Thu7",
+     "roomText": "DWHAB102",
+     "campus": "Sinchon Campus",
+     "credits": 3,
+     "capacity": 25,
+     "applicants": 12,
+     "majorQuota": "25(Y)",
+     "gradeQuotas": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "exchangeAllowed": false,
+     "maxBid": 36,
+     "minMileage": 1,
+     "maxMileage": 12,
+     "avgMileage": 4.5
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "semester": "20",
+   "name": "2024-2nd Semester",
+   "results": [
+    {
+     "fullCode": "CLC3101-01-00",
+     "name": "THE BRITISH INVASION",
+     "professor": "LEE JI HOON",
+     "timeText": "Tue8,9,Thu7",
+     "roomText": "DWHAB102",
+     "campus": "Sinchon Campus",
+     "credits": 3,
+     "capacity": 25,
+     "applicants": 33,
+     "majorQuota": "25(Y)",
+     "gradeQuotas": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "exchangeAllowed": true,
+     "maxBid": 36,
+     "minMileage": 9,
+     "maxMileage": 36,
+     "avgMileage": 17.8
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "semester": "10",
+   "name": "2024-1st Semester",
+   "results": []
+  }
+ ]
+}

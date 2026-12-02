@@ -1,0 +1,36 @@
+{
+ "dsCampsDivCd": [
+  {
+   "osysCmmnCdVal": "1",
+   "code": "S",
+   "remrk": null,
+   "useYn": "1",
+   "abnm": null,
+   "fullNm": "Sinchon Campus"
+  },
+  {
+   "osysCmmnCdVal": "3",
+   "code": "G",
+   "remrk": null,
+   "useYn": "1",
+   "abnm": null,
+   "fullNm": "International Campus"
+  },
+  {
+   "osysCmmnCdVal": "2",
+   "code": "F",
+   "remrk": null,
+   "useYn": "1",
+   "abnm": null,
+   "fullNm": "Mirae Campus"
+  },
+  {
+   "osysCmmnCdVal": "4",
+   "code": "I",
+   "remrk": null,
+   "useYn": "1",
+   "abnm": null,
+   "fullNm": "Ilsan Campus"
+  }
+ ]
+}

@@ -1,0 +1,5674 @@
+[
+{
+"time": "",
+"room": ""
+},
+{
+"time": "(Fri3,4)",
+"room": "(Tennis Court (Hard))"
+},
+{
+"time": "(Fri5,6)",
+"room": "(Tennis Court (Hard))"
+},
+{
+"time": "(Fri7,8)",
+"room": "(Tennis Court (Hard))"
+},
+{
+"time": "(Mon1,2)/Thu1,2",
+"room": "(ILHB506)/IVHB301"
+},
+{
+"time": "(Mon3,4)",
+"room": "(Golf Course)"
+},
+{
+"time": "(Mon5,6)",
+"room": "(PED(Dance Studio))"
+},
+{
+"time": "(Mon5,6)/Tue5,6",
+"room": "(Pre-recorded lecture)/IVHB318"
+},
+{
+"time": "(Mon6,7,8,9)/Thu3",
+"room": "(SciH120)/SciHB103"
+},
+{
+"time": "(Mon6,7,8,9,10,11,Thu6,7,8,9,10,11)",
+"room": "(EngHA628)"
+},
+{
+"time": "(Mon6,7,8,9,10,11,Thu6,7,8,9,10,11)",
+"room": "(EngHA644)"
+},
+{
+"time": "(Mon6,7,8,9,10,11,Thu6,7,8,9,10,11)",
+"room": "(EngHA646)"
+},
+{
+"time": "(Mon8,9,10,11)Tue7",
+"room": "(MR118)MR118"
+},
+{
+"time": "(Mon9)Wed1,2,3",
+"room": "(IVHB301)IVHB301"
+},
+{
+"time": "(Mon9)Wed4,5,6",
+"room": "(IVHB203)IVHB203"
+},
+{
+"time": "(Mon9,10,Thu10,11)",
+"room": "(CHJ527)"
+},
+{
+"time": "(Sat1,2)",
+"room": "(PEC104)"
+},
+{
+"time": "(Thu1,2,3,4)",
+"room": "()"
+},
+{
+"time": "(Thu3,4)",
+"room": "(SpoB11(Taekwondo studio))"
+},
+{
+"time": "(Thu5,6)",
+"room": "(Athletic Field)"
+},
+{
+"time": "(Thu5,6)",
+"room": "(SpoB12)"
+},
+{
+"time": "(Thu6,7,8,9,10,11)",
+"room": "(EngHA658)"
+},
+{
+"time": "(Thu7,8)",
+"room": "(PEC(Swimming Pool))"
+},
+{
+"time": "(Tue1,2)/Thu1,2",
+"room": "(ILHB506)/IVHB301"
+},
+{
+"time": "(Tue1,2)/Thu3,4",
+"room": "(ILHB211)/IVHB209"
+},
+{
+"time": "(Tue1,2)/Thu5,6",
+"room": "(ILHB212)/IVHB209"
+},
+{
+"time": "(Tue1,2,3,4,5,6)",
+"room": "(IVHC401)"
+},
+{
+"time": "(Tue3)Tue4/Thu3,4",
+"room": "(DWHMB103)DWHMB103/Pre-recorded lecture"
+},
+{
+"time": "(Tue3,4)",
+"room": "(PEC(Gymnastic Floor))"
+},
+{
+"time": "(Tue3,4)",
+"room": "(Spo(Fitness Center))"
+},
+{
+"time": "(Tue3,4)/Thu3,4",
+"room": "(ILHB211)/IVHB209"
+},
+{
+"time": "(Tue3,4,5,6)/Thu3",
+"room": "(SciH120)/SciH326"
+},
+{
+"time": "(Tue5,6)",
+"room": "(Spo(Fitness Center))"
+},
+{
+"time": "(Tue5,6)/Thu3,4",
+"room": "(ILHB211)/IVHB209"
+},
+{
+"time": "(Tue7,8)/Thu5,6",
+"room": "(ILHB212)/IVHB209"
+},
+{
+"time": "(Tue7,8,9,10,11,12)",
+"room": "(IVHC401)"
+},
+{
+"time": "(Wed3,4)",
+"room": "(PED(Dance Studio))"
+},
+{
+"time": "(Wed6,7,8,9)/Thu3",
+"room": "(SciH120)/SciH326"
+},
+{
+"time": "(Wed8)/Thu3",
+"room": "(Pre-recorded lecture)/IVHA108"
+},
+{
+"time": "(Wed8)/Thu4",
+"room": "(Pre-recorded lecture)/IVHA108"
+},
+{
+"time": "(Wed8,9)/Thu5,6",
+"room": "(ILHB212)/IVHB209"
+},
+{
+"time": "Fri1,2,3",
+"room": "DWHA208"
+},
+{
+"time": "Fri1,2,3",
+"room": "DWHMB106"
+},
+{
+"time": "Fri1,2,3",
+"room": "IBS610"
+},
+{
+"time": "Fri1,2,3",
+"room": "IVHB203"
+},
+{
+"time": "Fri1,2,3",
+"room": "IVHB320"
+},
+{
+"time": "Fri1,2,3",
+"room": "JUH111"
+},
+{
+"time": "Fri1,2,3",
+"room": "JUH152"
+},
+{
+"time": "Fri1,2,3",
+"room": "JUH523"
+},
+{
+"time": "Fri1,2,3",
+"room": "NMH104"
+},
+{
+"time": "Fri1,2,3",
+"room": "NMH201"
+},
+{
+"time": "Fri1,2,3",
+"room": "NMHB108"
+},
+{
+"time": "Fri1,2,3",
+"room": "Nur302"
+},
+{
+"time": "Fri1,2,3",
+"room": "SciH424"
+},
+{
+"time": "Fri1,2,3",
+"room": "YEGH102"
+},
+{
+"time": "Fri1,2,3",
+"room": "YHH404"
+},
+{
+"time": "Fri1,2,3",
+"room": "벤처센터503"
+},
+{
+"time": "Fri1,2,3(Fri4)",
+"room": "MR541(MR541)"
+},
+{
+"time": "Fri10,11,12",
+"room": "SciH424"
+},
+{
+"time": "Fri2,3,4",
+"room": "DWHA205"
+},
+{
+"time": "Fri2,3,4",
+"room": "EngHA215"
+},
+{
+"time": "Fri2,3,4",
+"room": "EngHA542"
+},
+{
+"time": "Fri2,3,4",
+"room": "EngHD507"
+},
+{
+"time": "Fri2,3,4",
+"room": "IVHB307"
+},
+{
+"time": "Fri2,3,4",
+"room": "IVHB308"
+},
+{
+"time": "Fri2,3,4",
+"room": "IVHB314"
+},
+{
+"time": "Fri2,3,4",
+"room": "JUH108"
+},
+{
+"time": "Fri2,3,4",
+"room": "JUH330"
+},
+{
+"time": "Fri2,3,4",
+"room": "OSH326-1"
+},
+{
+"time": "Fri2,3,4",
+"room": "OSH427-1"
+},
+{
+"time": "Fri2,3,4",
+"room": "SSHB110"
+},
+{
+"time": "Fri2,3,4",
+"room": "SciHB103"
+},
+{
+"time": "Fri2,3,4",
+"room": "Spo315"
+},
+{
+"time": "Fri3,4,5",
+"room": "IVHB315"
+},
+{
+"time": "Fri3,4,5",
+"room": "IVHB324"
+},
+{
+"time": "Fri3,4,Sat2",
+"room": "Youn JooYong Hall"
+},
+{
+"time": "Fri4,5(Fri6,7)",
+"room": "IVHB309(IVHB309)"
+},
+{
+"time": "Fri4,5,6",
+"room": "DWHA106"
+},
+{
+"time": "Fri4,5,6",
+"room": "EngHA432"
+},
+{
+"time": "Fri4,5,6",
+"room": "IVHB317"
+},
+{
+"time": "Fri4,5,6",
+"room": "IVHB319"
+},
+{
+"time": "Fri4,5,6",
+"room": "NMH107"
+},
+{
+"time": "Fri4,5,6",
+"room": "NMH111"
+},
+{
+"time": "Fri4,5,6",
+"room": "NMHB107"
+},
+{
+"time": "Fri4,5,6",
+"room": "Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Fri4,5,6",
+"room": "SciH424"
+},
+{
+"time": "Fri4,5,6",
+"room": "YHH108"
+},
+{
+"time": "Fri4,5,6",
+"room": "컨B103"
+},
+{
+"time": "Fri5(Fri6,7,8,9)",
+"room": "SciH352(SciH352)"
+},
+{
+"time": "Fri5,6,7",
+"room": "ASTC616A"
+},
+{
+"time": "Fri5,6,7",
+"room": "DWHA208"
+},
+{
+"time": "Fri5,6,7",
+"room": "IBS610"
+},
+{
+"time": "Fri5,6,7",
+"room": "IVHB206"
+},
+{
+"time": "Fri5,6,7",
+"room": "IVHB316"
+},
+{
+"time": "Fri5,6,7",
+"room": "IVHB320"
+},
+{
+"time": "Fri5,6,7",
+"room": "IVHC222"
+},
+{
+"time": "Fri5,6,7",
+"room": "JUH105"
+},
+{
+"time": "Fri5,6,7",
+"room": "JUH523"
+},
+{
+"time": "Fri5,6,7",
+"room": "NMHB106"
+},
+{
+"time": "Fri5,6,7",
+"room": "Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Fri5,6,7",
+"room": "SciH326"
+},
+{
+"time": "Fri5,6,7(Fri8)",
+"room": "MR541(MR541)"
+},
+{
+"time": "Fri5/Fri14,15",
+"room": "BizH101/Pre-recorded lecture"
+},
+{
+"time": "Fri6,7,8",
+"room": "DWHAB101"
+},
+{
+"time": "Fri6,7,8",
+"room": "EngHA507"
+},
+{
+"time": "Fri6,7,8",
+"room": "IVHB306"
+},
+{
+"time": "Fri6,7,8",
+"room": "IVHB315"
+},
+{
+"time": "Fri6,7,8",
+"room": "IVHC120"
+},
+{
+"time": "Fri6,7,8",
+"room": "JUH108"
+},
+{
+"time": "Fri6,7,8",
+"room": "OSH106"
+},
+{
+"time": "Fri6/Fri7",
+"room": "Nur104"
+},
+{
+"time": "Fri7(Fri8,9,10,11)",
+"room": "IVHB319(IVHB319)"
+},
+{
+"time": "Fri7,8",
+"room": "Mus426"
+},
+{
+"time": "Fri7,8,9",
+"room": "BYH S113"
+},
+{
+"time": "Fri7,8,9",
+"room": "NMH107"
+},
+{
+"time": "Fri7,8,9",
+"room": "NMHB107"
+},
+{
+"time": "Fri7,8,9",
+"room": "Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Fri7,8,9",
+"room": "SciH323"
+},
+{
+"time": "Fri7,8,9",
+"room": "SciH422"
+},
+{
+"time": "Fri7,8,9",
+"room": "컨B103"
+},
+{
+"time": "Fri7/Fri8/Fri15",
+"room": "BizHB208/Pre-recorded lecture(Unable to take other class)/Pre-recorded lecture"
+},
+{
+"time": "Fri8",
+"room": "Nur301"
+},
+{
+"time": "Fri8",
+"room": "Nur302"
+},
+{
+"time": "Fri8,9,10",
+"room": "EngHA542"
+},
+{
+"time": "Fri8,9,10",
+"room": "Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Fri9,10,11",
+"room": "IVHB314"
+},
+{
+"time": "Mon0,Tue0,Wed0",
+"room": "IVHB202-1"
+},
+{
+"time": "Mon0,Wed0,Fri0",
+"room": "DWHAB106"
+},
+{
+"time": "Mon0,Wed0,Fri0",
+"room": "IVHB319"
+},
+{
+"time": "Mon0/Mon3,4",
+"room": "Pre-recorded lecture/Edu405"
+},
+{
+"time": "Mon0/Mon3,4",
+"room": "Pre-recorded lecture/Edu601"
+},
+{
+"time": "Mon1,2(Mon3,4)",
+"room": "BA121(BA121)"
+},
+{
+"time": "Mon1,2,3",
+"room": "BizHB102"
+},
+{
+"time": "Mon1,2,3",
+"room": "CHJ506"
+},
+{
+"time": "Mon1,2,3",
+"room": "CHS405"
+},
+{
+"time": "Mon1,2,3",
+"room": "College of Dentistry multi purpose teaching lab. 1"
+},
+{
+"time": "Mon1,2,3",
+"room": "IBS610"
+},
+{
+"time": "Mon1,2,3",
+"room": "IVHD221"
+},
+{
+"time": "Mon1,2,3",
+"room": "JUH108"
+},
+{
+"time": "Mon1,2,3",
+"room": "JUH346"
+},
+{
+"time": "Mon1,2,3",
+"room": "MR324"
+},
+{
+"time": "Mon1,2,3",
+"room": "NMH111"
+},
+{
+"time": "Mon1,2,3",
+"room": "NMH701"
+},
+{
+"time": "Mon1,2,3",
+"room": "NMHB107"
+},
+{
+"time": "Mon1,2,3",
+"room": "Spo322"
+},
+{
+"time": "Mon1,2,Thu7(Thu8)",
+"room": "CHJ474(CHJ474)"
+},
+{
+"time": "Mon1,2,Tue1",
+"room": "CHS308"
+},
+{
+"time": "Mon1,2,Wed1",
+"room": "IVHB319"
+},
+{
+"time": "Mon1,2,Wed1",
+"room": "SciH262"
+},
+{
+"time": "Mon1,2,Wed1",
+"room": "SciH326"
+},
+{
+"time": "Mon1,2,Wed1(Wed2)",
+"room": "BA513(BA513)"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "BYH S204"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "BizH102"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "BizH103"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "DWHA105"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "DWHA106"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "DWHA203"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "DWHA204"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "DWHAB102"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "EngHA432"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "ILHA429"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "ILHA503"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "IVHA202"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "IVHA406"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "IVHA407"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "IVHB201"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "IVHB207"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "IVHB303"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "IVHB304"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "IVHB305"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "IVHB316"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "NMH702"
+},
+{
+"time": "Mon1,2,Wed2",
+"room": "WDH202"
+},
+{
+"time": "Mon1,2,Wed3(Wed4)",
+"room": "EngHB043(EngHB043)"
+},
+{
+"time": "Mon1,2,Wed8",
+"room": "EngHA401"
+},
+{
+"time": "Mon1,2/(Mon3,4)",
+"room": "IVHB301/(ILHB506)"
+},
+{
+"time": "Mon1,2/(Thu1,2)",
+"room": "IVHB301/(ILHB506)"
+},
+{
+"time": "Mon1,2/(Tue5,6)",
+"room": "IVHB301/(ILHB506)"
+},
+{
+"time": "Mon1,2/Mon15",
+"room": "BizHB203/Pre-recorded lecture"
+},
+{
+"time": "Mon1,2/Wed2",
+"room": "DWHM115/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Mon1,2/Wed2",
+"room": "Realtime online lecture/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Mon1,Tue1,2",
+"room": "EngHB037"
+},
+{
+"time": "Mon1,Wed1,2",
+"room": "EngHD504"
+},
+{
+"time": "Mon1,Wed1,2",
+"room": "EngHD507"
+},
+{
+"time": "Mon1/Mon14,15",
+"room": "BizHB101/Pre-recorded lecture"
+},
+{
+"time": "Mon1/Mon2,Wed2",
+"room": "BizH101/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Mon1/Mon2/Mon15",
+"room": "Pre-recorded lecture(Unable to take other class)/BizH104/Pre-recorded lecture"
+},
+{
+"time": "Mon1/Wed1,2",
+"room": "Pre-recorded lecture/IVHB209"
+},
+{
+"time": "Mon10,11",
+"room": "의학관 307호"
+},
+{
+"time": "Mon10,11,12",
+"room": "Dental Hospital 6th floor seminar room 2"
+},
+{
+"time": "Mon10,11,12",
+"room": "IBS610"
+},
+{
+"time": "Mon10,11,12",
+"room": "컨101"
+},
+{
+"time": "Mon10,11,Thu10,11",
+"room": "NMH112"
+},
+{
+"time": "Mon10,11,Wed10,11",
+"room": "NMH111"
+},
+{
+"time": "Mon10,11,Wed10,11",
+"room": "NMH112"
+},
+{
+"time": "Mon10,11,Wed10,11",
+"room": "NMH205"
+},
+{
+"time": "Mon10,11/Wed5",
+"room": "Pre-recorded lecture(Unable to take other class)/EngHB038"
+},
+{
+"time": "Mon10,Wed9,10",
+"room": "SRC222"
+},
+{
+"time": "Mon11,12,13",
+"room": "BizH102"
+},
+{
+"time": "Mon11,12,13",
+"room": "SciH323"
+},
+{
+"time": "Mon11,12,13",
+"room": "SciHB101"
+},
+{
+"time": "Mon11,12,13",
+"room": "YEGH102"
+},
+{
+"time": "Mon11,Wed2,3",
+"room": "BA526"
+},
+{
+"time": "Mon12,13",
+"room": "의학관 307호"
+},
+{
+"time": "Mon12,13(Thu2,3)",
+"room": "MR543(MR543)"
+},
+{
+"time": "Mon13",
+"room": "GBH111"
+},
+{
+"time": "Mon2,3(Fri1,2)",
+"room": "IVHB309(IVHB309)"
+},
+{
+"time": "Mon2,3,4",
+"room": "ASTC516"
+},
+{
+"time": "Mon2,3,4",
+"room": "BA503"
+},
+{
+"time": "Mon2,3,4",
+"room": "EngHA215"
+},
+{
+"time": "Mon2,3,4",
+"room": "EngHA507"
+},
+{
+"time": "Mon2,3,4",
+"room": "IVHB202-1"
+},
+{
+"time": "Mon2,3,4",
+"room": "IVHB203"
+},
+{
+"time": "Mon2,3,4",
+"room": "IVHB204"
+},
+{
+"time": "Mon2,3,4",
+"room": "IVHB314"
+},
+{
+"time": "Mon2,3,4",
+"room": "IVHB315"
+},
+{
+"time": "Mon2,3,4",
+"room": "Med132"
+},
+{
+"time": "Mon2,3,4",
+"room": "SRC321"
+},
+{
+"time": "Mon2,3,4",
+"room": "SciH553"
+},
+{
+"time": "Mon2,3,4",
+"room": "SciHB103"
+},
+{
+"time": "Mon2,3,4",
+"room": "WDH409"
+},
+{
+"time": "Mon2,3,Wed1",
+"room": "EngHB039"
+},
+{
+"time": "Mon2,3,Wed1",
+"room": "EngHB041"
+},
+{
+"time": "Mon2,3,Wed1",
+"room": "EngHD603"
+},
+{
+"time": "Mon2,3,Wed4",
+"room": "IVHB320"
+},
+{
+"time": "Mon2,3/Sat2",
+"room": "JUH151"
+},
+{
+"time": "Mon2,Thu2,3",
+"room": "EngHD504"
+},
+{
+"time": "Mon2,Tue2/Sat1",
+"room": "EngHB038/Pre-recorded lecture"
+},
+{
+"time": "Mon2,Wed1,2",
+"room": "SciH254"
+},
+{
+"time": "Mon2,Wed2,3",
+"room": "EngHA343"
+},
+{
+"time": "Mon2,Wed2,3",
+"room": "SciH227"
+},
+{
+"time": "Mon2,Wed7,8",
+"room": "EngHA683"
+},
+{
+"time": "Mon2/Mon14,15",
+"room": "BizHB101/Pre-recorded lecture"
+},
+{
+"time": "Mon2/Thu2,3",
+"room": "JUH349"
+},
+{
+"time": "Mon3,4,5",
+"room": "Edu519"
+},
+{
+"time": "Mon3,4,5",
+"room": "IVHB202"
+},
+{
+"time": "Mon3,4,5",
+"room": "SSH511"
+},
+{
+"time": "Mon3,4,Tue5",
+"room": "EngHD503"
+},
+{
+"time": "Mon3,4,Wed3",
+"room": "IVHB319"
+},
+{
+"time": "Mon3,4,Wed3",
+"room": "MR132"
+},
+{
+"time": "Mon3,4,Wed3",
+"room": "YHH313"
+},
+{
+"time": "Mon3,4,Wed3(Wed4)",
+"room": "CHJ474(CHJ474)"
+},
+{
+"time": "Mon3,4,Wed3(Wed4)",
+"room": "SciH326(SciH326)"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "BYH S204"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "BYH S604"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "BizHB204"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "DWHA203"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "DWHA204"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "DWHA205"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "DWHA206"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "DWHA207"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "DWHA208"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "DWHAB102"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "DWHM101"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "DWHMB112"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "Edu311"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "EngHA544"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "ILHA201"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "IVHA403"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "IVHA406"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "IVHA407"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "IVHA411"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "IVHB201"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "IVHB207"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "IVHB302"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "IVHB303"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "IVHB304"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "IVHB305"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "IVHB316"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "IVHB323"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "IVHB324"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "LeeYounJae505"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "NMH107"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "OSH106"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "Realtime online lecture"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "WDH216"
+},
+{
+"time": "Mon3,4,Wed4",
+"room": "WDHB08"
+},
+{
+"time": "Mon3,4/(Thu1,2)",
+"room": "IVHB209/(ILHB211)"
+},
+{
+"time": "Mon3,4/(Thu3,4)",
+"room": "IVHB209/(ILHB211)"
+},
+{
+"time": "Mon3,4/(Thu5,6)",
+"room": "IVHB209/(ILHB211)"
+},
+{
+"time": "Mon3,4/(Wed3,4)",
+"room": "ILHA503/(ILHB501)"
+},
+{
+"time": "Mon3,4/Mon14",
+"room": "BizH101/Pre-recorded lecture"
+},
+{
+"time": "Mon3,4/Mon15",
+"room": "BizHB201/Pre-recorded lecture"
+},
+{
+"time": "Mon3,4/Mon15",
+"room": "BizHB203/Pre-recorded lecture"
+},
+{
+"time": "Mon3,4/Wed4",
+"room": "ILHA429/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Mon3,4/Wed4",
+"room": "Pre-recorded lecture(Unable to take other class)/DWHM102"
+},
+{
+"time": "Mon3,4/Wed4",
+"room": "Pre-recorded lecture(Unable to take other class)/NMH104"
+},
+{
+"time": "Mon3,4/Wed4",
+"room": "Pre-recorded lecture(Unable to take other class)/Realtime online lecture"
+},
+{
+"time": "Mon3,4/Wed4",
+"room": "Pre-recorded lecture(Unable to take other class)/WDH212"
+},
+{
+"time": "Mon3,4/Wed4",
+"room": "WDH212/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Mon3,Thu7,8(Mon4)",
+"room": "BA120(BA120)"
+},
+{
+"time": "Mon3,Wed2,3",
+"room": "EngHB001"
+},
+{
+"time": "Mon3,Wed3,4",
+"room": "YHH404"
+},
+{
+"time": "Mon3/(Wed8)",
+"room": "IVHB301/(Pre-recorded lecture(Unable to take other class))"
+},
+{
+"time": "Mon3/Thu4,5",
+"room": "JUH349"
+},
+{
+"time": "Mon3/Tue2,3",
+"room": "JUH330"
+},
+{
+"time": "Mon4",
+"room": "Spo109"
+},
+{
+"time": "Mon4,5,6",
+"room": "BizHB102"
+},
+{
+"time": "Mon4,5,6",
+"room": "IVHB307"
+},
+{
+"time": "Mon4,5,6",
+"room": "NMH101"
+},
+{
+"time": "Mon4,5,6",
+"room": "NMH201"
+},
+{
+"time": "Mon4,5,6",
+"room": "NMH701"
+},
+{
+"time": "Mon4,5,6",
+"room": "NMHB103"
+},
+{
+"time": "Mon4,5,6",
+"room": "NMHB106"
+},
+{
+"time": "Mon4,5,6",
+"room": "NMHB107"
+},
+{
+"time": "Mon4,5,6",
+"room": "Spo108"
+},
+{
+"time": "Mon4,5,Wed6",
+"room": "Seoksan Hall Seminar"
+},
+{
+"time": "Mon4,5/Wed3",
+"room": "Pre-recorded lecture/EngHD507"
+},
+{
+"time": "Mon4,Thu2,3",
+"room": "IVHB320"
+},
+{
+"time": "Mon4,Wed3,4",
+"room": "DWHAB103"
+},
+{
+"time": "Mon4/(Wed8)",
+"room": "IVHB301/(Pre-recorded lecture(Unable to take other class))"
+},
+{
+"time": "Mon4/Mon14,15",
+"room": "BizHB101/Pre-recorded lecture"
+},
+{
+"time": "Mon5,6,7",
+"room": "BizHB225"
+},
+{
+"time": "Mon5,6,7",
+"room": "CHJ511"
+},
+{
+"time": "Mon5,6,7",
+"room": "DWHM435"
+},
+{
+"time": "Mon5,6,7",
+"room": "EngHA205"
+},
+{
+"time": "Mon5,6,7",
+"room": "EngHA320"
+},
+{
+"time": "Mon5,6,7",
+"room": "EngHA343"
+},
+{
+"time": "Mon5,6,7",
+"room": "IVHB306"
+},
+{
+"time": "Mon5,6,7",
+"room": "IVHB314"
+},
+{
+"time": "Mon5,6,7",
+"room": "IVHD221"
+},
+{
+"time": "Mon5,6,7",
+"room": "IVHD222"
+},
+{
+"time": "Mon5,6,7",
+"room": "MR103"
+},
+{
+"time": "Mon5,6,7",
+"room": "OSH326-1"
+},
+{
+"time": "Mon5,6,Tue5",
+"room": "BA543"
+},
+{
+"time": "Mon5,6,Tue5",
+"room": "JUH330"
+},
+{
+"time": "Mon5,6,Wed5",
+"room": "EngHD402"
+},
+{
+"time": "Mon5,6,Wed5",
+"room": "SSH508"
+},
+{
+"time": "Mon5,6,Wed5",
+"room": "SciH219"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "BYH S113"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "BYH S204"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "BYH S503"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "BYH S504"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "BYH S604"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "BYH S608"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "BilHall103"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "DWHA106"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "DWHA203"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "DWHA204"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "DWHA205"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "DWHA206"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "DWHA207"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "DWHA208"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "DWHAB101"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "DWHM112"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "DWHM115"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "DWHMB101"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "DWHMB112"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "DWHMB121"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "EngHA432"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "EngHA544"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "EngHD408"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "ILHA305"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "ILHA429"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "IVHA216"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "IVHA403"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "IVHA406"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "IVHA407"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "IVHA408"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "IVHB201"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "IVHB207"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "IVHB302"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "IVHB303"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "IVHB305"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "IVHB316"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "IVHB323"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "IVHB324"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "LeeYounJae505"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "NMH702"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "NMH703"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "SciH254"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "SciHB104"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "WDH212"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "WDH216"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "WDHB08"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "YHH112"
+},
+{
+"time": "Mon5,6,Wed6",
+"room": "YHH404"
+},
+{
+"time": "Mon5,6,Wed6(Wed5)",
+"room": "IVHB318(IVHB318)"
+},
+{
+"time": "Mon5,6/Fri2",
+"room": "EngHB038/Pre-recorded lecture"
+},
+{
+"time": "Mon5,6/Mon15",
+"room": "BizH102/Pre-recorded lecture"
+},
+{
+"time": "Mon5,6/Thu1",
+"room": "JUH349"
+},
+{
+"time": "Mon5,6/Wed6",
+"room": "Pre-recorded lecture(Unable to take other class)/DWHMB120"
+},
+{
+"time": "Mon5,6/Wed6",
+"room": "Pre-recorded lecture(Unable to take other class)/OSH106"
+},
+{
+"time": "Mon5,6/Wed6",
+"room": "Pre-recorded lecture(Unable to take other class)/Realtime online lecture"
+},
+{
+"time": "Mon5,7,8",
+"room": "EngHD507"
+},
+{
+"time": "Mon5,Wed4,5",
+"room": "EngHD602"
+},
+{
+"time": "Mon5,Wed5,6",
+"room": "SciH227"
+},
+{
+"time": "Mon5,Wed7,8",
+"room": "EngHA442"
+},
+{
+"time": "Mon5,Wed8,9",
+"room": "EngHB041"
+},
+{
+"time": "Mon5/(Wed8)",
+"room": "IVHB301/(Pre-recorded lecture(Unable to take other class))"
+},
+{
+"time": "Mon5/Mon14,15",
+"room": "BizH101/Pre-recorded lecture"
+},
+{
+"time": "Mon5/Wed2,3",
+"room": "JUH152"
+},
+{
+"time": "Mon6,7,8",
+"room": "ASTC516"
+},
+{
+"time": "Mon6,7,8",
+"room": "BA137"
+},
+{
+"time": "Mon6,7,8",
+"room": "CHJ463"
+},
+{
+"time": "Mon6,7,8",
+"room": "Edu519"
+},
+{
+"time": "Mon6,7,8",
+"room": "ILHA406"
+},
+{
+"time": "Mon6,7,8",
+"room": "IVHB202-1"
+},
+{
+"time": "Mon6,7,8",
+"room": "IVHB204"
+},
+{
+"time": "Mon6,7,8",
+"room": "IVHB206"
+},
+{
+"time": "Mon6,7,8",
+"room": "IVHB308"
+},
+{
+"time": "Mon6,7,8",
+"room": "IVHB315"
+},
+{
+"time": "Mon6,7,8",
+"room": "JUH114"
+},
+{
+"time": "Mon6,7,8",
+"room": "JUH150"
+},
+{
+"time": "Mon6,7,8",
+"room": "JUH523"
+},
+{
+"time": "Mon6,7,8",
+"room": "Med131"
+},
+{
+"time": "Mon6,7,8",
+"room": "OSH427-1"
+},
+{
+"time": "Mon6,7,8",
+"room": "PL401"
+},
+{
+"time": "Mon6,7,8",
+"room": "SRC114"
+},
+{
+"time": "Mon6,7,8",
+"room": "SSH512"
+},
+{
+"time": "Mon6,7,8",
+"room": "SciH618"
+},
+{
+"time": "Mon6,7,8",
+"room": "산317"
+},
+{
+"time": "Mon6,7,Fri6",
+"room": "SciH225"
+},
+{
+"time": "Mon6,7,Tue9",
+"room": "EngHB029"
+},
+{
+"time": "Mon6,7,Wed3",
+"room": "EngHD601"
+},
+{
+"time": "Mon6,7,Wed5",
+"room": "EngHA428"
+},
+{
+"time": "Mon6,7,Wed5",
+"room": "EngHB037"
+},
+{
+"time": "Mon6,7,Wed5",
+"room": "EngHB042"
+},
+{
+"time": "Mon6,Tue7,8",
+"room": "EngHB001"
+},
+{
+"time": "Mon6,Wed5,6",
+"room": "CHS308"
+},
+{
+"time": "Mon6,Wed5,6",
+"room": "IVHB209"
+},
+{
+"time": "Mon6,Wed5,6",
+"room": "IVHB301"
+},
+{
+"time": "Mon6,Wed6,7",
+"room": "EngHB041"
+},
+{
+"time": "Mon6,Wed6,7",
+"room": "EngHD510"
+},
+{
+"time": "Mon6,Wed6,7",
+"room": "SciH323"
+},
+{
+"time": "Mon6,Wed8,9",
+"room": "EngHB731"
+},
+{
+"time": "Mon6/Mon14,15",
+"room": "BizH101/Pre-recorded lecture"
+},
+{
+"time": "Mon6/Sat7,8",
+"room": "Seoksan Hall Seminar/Pre-recorded lecture"
+},
+{
+"time": "Mon7,8(Mon9,10)",
+"room": "IVHB202(IVHB202)"
+},
+{
+"time": "Mon7,8(Wed7,8)",
+"room": "SciHB103(SciHB103)"
+},
+{
+"time": "Mon7,8,9",
+"room": "BA543"
+},
+{
+"time": "Mon7,8,9",
+"room": "BYH S113"
+},
+{
+"time": "Mon7,8,9",
+"room": "BYH S408"
+},
+{
+"time": "Mon7,8,9",
+"room": "BizHB102"
+},
+{
+"time": "Mon7,8,9",
+"room": "BizHB104"
+},
+{
+"time": "Mon7,8,9",
+"room": "BizHB223"
+},
+{
+"time": "Mon7,8,9",
+"room": "DWHA106"
+},
+{
+"time": "Mon7,8,9",
+"room": "EngHA328"
+},
+{
+"time": "Mon7,8,9",
+"room": "EngHA401"
+},
+{
+"time": "Mon7,8,9",
+"room": "IVHB319"
+},
+{
+"time": "Mon7,8,9",
+"room": "IVHC120"
+},
+{
+"time": "Mon7,8,9",
+"room": "Lucechapel113"
+},
+{
+"time": "Mon7,8,9",
+"room": "NMH104"
+},
+{
+"time": "Mon7,8,9",
+"room": "NMH111"
+},
+{
+"time": "Mon7,8,9",
+"room": "NMH112"
+},
+{
+"time": "Mon7,8,9",
+"room": "NMH701"
+},
+{
+"time": "Mon7,8,9",
+"room": "NMH702"
+},
+{
+"time": "Mon7,8,9",
+"room": "SRC321"
+},
+{
+"time": "Mon7,8,9",
+"room": "SSH511"
+},
+{
+"time": "Mon7,8,9",
+"room": "SciHB130"
+},
+{
+"time": "Mon7,8,9",
+"room": "SciHB131"
+},
+{
+"time": "Mon7,8,9",
+"room": "Spo108"
+},
+{
+"time": "Mon7,8,9",
+"room": "TheoH101"
+},
+{
+"time": "Mon7,8,Wed5",
+"room": "EngHD510"
+},
+{
+"time": "Mon7,8,Wed7",
+"room": "DWHM437"
+},
+{
+"time": "Mon7,8,Wed7",
+"room": "Realtime online lecture"
+},
+{
+"time": "Mon7,8,Wed7",
+"room": "SciH326"
+},
+{
+"time": "Mon7,8,Wed7(Wed8)",
+"room": "EngHA528(EngHA528)"
+},
+{
+"time": "Mon7,8,Wed7(Wed8)",
+"room": "컨320(컨320)"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "BYH S204"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "BYH S208"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "BYH S404"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "BYH S503"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "DWHA203"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "DWHA205"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "DWHA206"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "DWHA207"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "DWHA208"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "DWHAB101"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "DWHAB103"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "DWHAB106"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "DWHM101"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "DWHM115"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "DWHMB106"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "Edu302"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "EngHD408"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "ILHA429"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "IVHA216"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "IVHA406"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "IVHA407"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "NMH106"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "WDH212"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "WDH416"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "WDHB08"
+},
+{
+"time": "Mon7,8,Wed8",
+"room": "YHH112"
+},
+{
+"time": "Mon7,8/Fri6",
+"room": "JUH517"
+},
+{
+"time": "Mon7,8/Mon15",
+"room": "BizH101/Pre-recorded lecture"
+},
+{
+"time": "Mon7,8/Wed7",
+"room": "Realtime online lecture/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Mon7,8/Wed8",
+"room": "Pre-recorded lecture(Unable to take other class)/IVHB317"
+},
+{
+"time": "Mon7,Wed2,3",
+"room": "EngHB041"
+},
+{
+"time": "Mon7,Wed7,8",
+"room": "EngHB001"
+},
+{
+"time": "Mon7,Wed7,8",
+"room": "IVHB318"
+},
+{
+"time": "Mon7,Wed7,8",
+"room": "SciH262"
+},
+{
+"time": "Mon7/Fri5,6",
+"room": "EngHB038/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Mon7/Mon8,9",
+"room": "IVHB320/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Mon7/Mon8,9",
+"room": "Realtime online lecture/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Mon7/Wed-1,0",
+"room": "EngHB031/Pre-recorded lecture"
+},
+{
+"time": "Mon8",
+"room": "Spo315"
+},
+{
+"time": "Mon8,9",
+"room": "BK21  강의실"
+},
+{
+"time": "Mon8,9(Mon10,11)",
+"room": "ILHB404(ILHB404)"
+},
+{
+"time": "Mon8,9,10",
+"room": "DWHM335"
+},
+{
+"time": "Mon8,9,10",
+"room": "EngHA205"
+},
+{
+"time": "Mon8,9,10",
+"room": "EngHB001"
+},
+{
+"time": "Mon8,9,10",
+"room": "EngHB041"
+},
+{
+"time": "Mon8,9,10",
+"room": "IVHD221"
+},
+{
+"time": "Mon8,9,10",
+"room": "JUH347"
+},
+{
+"time": "Mon8,9,10",
+"room": "NMHB215"
+},
+{
+"time": "Mon8,9,10",
+"room": "YEGH102"
+},
+{
+"time": "Mon8,9,Tue3",
+"room": "EngHA343"
+},
+{
+"time": "Mon8,9,Wed4",
+"room": "SSH508"
+},
+{
+"time": "Mon8,9,Wed5",
+"room": "EngHB039"
+},
+{
+"time": "Mon8,9,Wed6",
+"room": "EngHD403"
+},
+{
+"time": "Mon8,9,Wed8",
+"room": "EngHB043"
+},
+{
+"time": "Mon8,9,Wed9",
+"room": "EngHD502"
+},
+{
+"time": "Mon8,9,Wed9",
+"room": "GBH102"
+},
+{
+"time": "Mon8,9/Wed12",
+"room": "IVHB314/Pre-recorded lecture"
+},
+{
+"time": "Mon8,9/Wed7",
+"room": "EngHD603/EngHB731"
+},
+{
+"time": "Mon8,Wed7,8",
+"room": "SciH225"
+},
+{
+"time": "Mon8/Wed12,13",
+"room": "EngHD504/Pre-recorded lecture"
+},
+{
+"time": "Mon9(Mon10,11,12,13)",
+"room": "CHJ306(CHJ306)"
+},
+{
+"time": "Mon9(Mon10,11,12,13)",
+"room": "CHJ333(CHJ333)"
+},
+{
+"time": "Mon9,10,11",
+"room": "MR231"
+},
+{
+"time": "Mon9,10/Wed10",
+"room": "Pre-recorded lecture(Unable to take other class)/DWHM101"
+},
+{
+"time": "Mon9,10/Wed10",
+"room": "Pre-recorded lecture(Unable to take other class)/IVHB317"
+},
+{
+"time": "Mon9,Wed8,9",
+"room": "Edu601"
+},
+{
+"time": "Mon9/Tue8,9",
+"room": "EngHD507/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Sat-1,0,1",
+"room": "IVHB319"
+},
+{
+"time": "Sat1,2,3",
+"room": "ASTC616A"
+},
+{
+"time": "Sat1,2,3",
+"room": "DWHAB103"
+},
+{
+"time": "Sat1,2,3",
+"room": "EngHB618"
+},
+{
+"time": "Sat1,2,3",
+"room": "SciH424"
+},
+{
+"time": "Sat10,11,12",
+"room": "Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Sat10,11,12",
+"room": "SciH323"
+},
+{
+"time": "Sat2,3,4",
+"room": "IVHB319"
+},
+{
+"time": "Sat4,5,6",
+"room": "SciH424"
+},
+{
+"time": "Sat5,6,7",
+"room": "IVHB314"
+},
+{
+"time": "Sat5,6,7",
+"room": "IVHB319"
+},
+{
+"time": "Sat7,8,9",
+"room": "SciH422"
+},
+{
+"time": "Sat7,8,9",
+"room": "SciH424"
+},
+{
+"time": "Sun-1,0,1",
+"room": "Mus415"
+},
+{
+"time": "Sun0",
+"room": "Pre-recorded lecture"
+},
+{
+"time": "Thu-1/Thu1,2",
+"room": "Pre-recorded lecture/Edu304"
+},
+{
+"time": "Thu1(Thu2,3,4,5)",
+"room": "CHJ329(CHJ329)"
+},
+{
+"time": "Thu1,2(Thu3,4)",
+"room": "BA225(BA225)"
+},
+{
+"time": "Thu1,2,3",
+"room": "BA534"
+},
+{
+"time": "Thu1,2,3",
+"room": "BA543"
+},
+{
+"time": "Thu1,2,3",
+"room": "College of Dentistry 6th seminar room"
+},
+{
+"time": "Thu1,2,3",
+"room": "DWHA105"
+},
+{
+"time": "Thu1,2,3",
+"room": "EngHA401"
+},
+{
+"time": "Thu1,2,3",
+"room": "EngHB038"
+},
+{
+"time": "Thu1,2,3",
+"room": "IVHB309"
+},
+{
+"time": "Thu1,2,3",
+"room": "IVHB314"
+},
+{
+"time": "Thu1,2,3",
+"room": "JUH351"
+},
+{
+"time": "Thu1,2,3",
+"room": "NMH101"
+},
+{
+"time": "Thu1,2,3",
+"room": "NMH107"
+},
+{
+"time": "Thu1,2,3",
+"room": "NMH111"
+},
+{
+"time": "Thu1,2,3",
+"room": "NMH201"
+},
+{
+"time": "Thu1,2,3",
+"room": "NMH702"
+},
+{
+"time": "Thu1,2,3",
+"room": "NMHB108"
+},
+{
+"time": "Thu1,2,3",
+"room": "Nur301"
+},
+{
+"time": "Thu1,2,3",
+"room": "Nur526"
+},
+{
+"time": "Thu1,2,3",
+"room": "YEGH102"
+},
+{
+"time": "Thu11,12,13",
+"room": "BizHB202"
+},
+{
+"time": "Thu2",
+"room": "SRC114"
+},
+{
+"time": "Thu2",
+"room": "SciHB101"
+},
+{
+"time": "Thu2,3(Thu4,5)",
+"room": "IVHB308(IVHB308)"
+},
+{
+"time": "Thu2,3(Thu4,5)",
+"room": "SSH518(SSH518)"
+},
+{
+"time": "Thu2,3,4",
+"room": "BizHB225"
+},
+{
+"time": "Thu2,3,4",
+"room": "College of Dentistry 5th suh, byoung-in`s hall"
+},
+{
+"time": "Thu2,3,4",
+"room": "DWHAB101"
+},
+{
+"time": "Thu2,3,4",
+"room": "EngHA213"
+},
+{
+"time": "Thu2,3,4",
+"room": "EngHA507"
+},
+{
+"time": "Thu2,3,4",
+"room": "EngHD408"
+},
+{
+"time": "Thu2,3,4",
+"room": "EngHD507"
+},
+{
+"time": "Thu2,3,4",
+"room": "IVHB204"
+},
+{
+"time": "Thu2,3,4",
+"room": "IVHC120"
+},
+{
+"time": "Thu2,3,4",
+"room": "JUH151"
+},
+{
+"time": "Thu2,3,4",
+"room": "OSH326-1"
+},
+{
+"time": "Thu2,3,4",
+"room": "PEC104"
+},
+{
+"time": "Thu2,3,4",
+"room": "SSH406"
+},
+{
+"time": "Thu2,3,4",
+"room": "SSHB124"
+},
+{
+"time": "Thu2,3,4",
+"room": "SciH553"
+},
+{
+"time": "Thu2,3,4",
+"room": "SciHB104"
+},
+{
+"time": "Thu2,3,4",
+"room": "WDH211"
+},
+{
+"time": "Thu2,3,4",
+"room": "WDH319"
+},
+{
+"time": "Thu2,3,4",
+"room": "WDHB08"
+},
+{
+"time": "Thu2,3,4",
+"room": "Yonsei Samsung Library 211"
+},
+{
+"time": "Thu2,3,4",
+"room": "컨B114"
+},
+{
+"time": "Thu2,3/Sat4",
+"room": "JUH517"
+},
+{
+"time": "Thu2,3/Thu4",
+"room": "JUH152"
+},
+{
+"time": "Thu3,4(Thu5,6)",
+"room": "IVHB315(IVHB315)"
+},
+{
+"time": "Thu3,4,5",
+"room": "Mus201"
+},
+{
+"time": "Thu3,4,5",
+"room": "컨322"
+},
+{
+"time": "Thu4,5,6",
+"room": "BYH N613"
+},
+{
+"time": "Thu4,5,6",
+"room": "BizHB102"
+},
+{
+"time": "Thu4,5,6",
+"room": "CHJ508"
+},
+{
+"time": "Thu4,5,6",
+"room": "EngHA401"
+},
+{
+"time": "Thu4,5,6",
+"room": "IVHA402"
+},
+{
+"time": "Thu4,5,6",
+"room": "IVHB202"
+},
+{
+"time": "Thu4,5,6",
+"room": "IVHB307"
+},
+{
+"time": "Thu4,5,6",
+"room": "IVHB309"
+},
+{
+"time": "Thu4,5,6",
+"room": "IVHB318"
+},
+{
+"time": "Thu4,5,6",
+"room": "NMH106"
+},
+{
+"time": "Thu4,5,6",
+"room": "NMH201"
+},
+{
+"time": "Thu4,5,6",
+"room": "NMH215"
+},
+{
+"time": "Thu4,5,6",
+"room": "NMH703"
+},
+{
+"time": "Thu4,5,6",
+"room": "NMHB108"
+},
+{
+"time": "Thu4,5,6",
+"room": "Realtime online lecture"
+},
+{
+"time": "Thu4,5,6",
+"room": "YHH106"
+},
+{
+"time": "Thu4,5,Fri1",
+"room": "IVHB202"
+},
+{
+"time": "Thu5",
+"room": "Nur301"
+},
+{
+"time": "Thu5,6,7",
+"room": "ASTC516"
+},
+{
+"time": "Thu5,6,7",
+"room": "BilHall202"
+},
+{
+"time": "Thu5,6,7",
+"room": "BizHB102"
+},
+{
+"time": "Thu5,6,7",
+"room": "BizHB225"
+},
+{
+"time": "Thu5,6,7",
+"room": "DWHAB106"
+},
+{
+"time": "Thu5,6,7",
+"room": "DWHM335"
+},
+{
+"time": "Thu5,6,7",
+"room": "EngHA542"
+},
+{
+"time": "Thu5,6,7",
+"room": "EngHA556"
+},
+{
+"time": "Thu5,6,7",
+"room": "IBS610"
+},
+{
+"time": "Thu5,6,7",
+"room": "IVHA216"
+},
+{
+"time": "Thu5,6,7",
+"room": "IVHB204"
+},
+{
+"time": "Thu5,6,7",
+"room": "IVHC208"
+},
+{
+"time": "Thu5,6,7",
+"room": "IVHD221"
+},
+{
+"time": "Thu5,6,7",
+"room": "JUH330"
+},
+{
+"time": "Thu5,6,7",
+"room": "Nur526"
+},
+{
+"time": "Thu5,6,7",
+"room": "SRC114"
+},
+{
+"time": "Thu5,6,7",
+"room": "SciH618"
+},
+{
+"time": "Thu5,6,7",
+"room": "YEGH102"
+},
+{
+"time": "Thu5,6,7",
+"room": "Yonsei Samsung Library 211"
+},
+{
+"time": "Thu5,6/Thu14",
+"room": "BizHB204/Pre-recorded lecture"
+},
+{
+"time": "Thu5,6/Thu15",
+"room": "BizHB201/Pre-recorded lecture"
+},
+{
+"time": "Thu6,7",
+"room": "IVH211"
+},
+{
+"time": "Thu6,7",
+"room": "MR441"
+},
+{
+"time": "Thu6,7",
+"room": "대학원강의실"
+},
+{
+"time": "Thu6,7(Thu8,9)",
+"room": "IVHB206(IVHB206)"
+},
+{
+"time": "Thu6,7(Thu8,9)",
+"room": "SSH518(SSH518)"
+},
+{
+"time": "Thu6,7(Thu8,9)",
+"room": "SSH704-3(SSH704-3)"
+},
+{
+"time": "Thu6,7,8",
+"room": "BK21  강의실"
+},
+{
+"time": "Thu6,7,8",
+"room": "College of Dentistry 5th suh, byoung-in`s hall"
+},
+{
+"time": "Thu6,7,8",
+"room": "DWHM537"
+},
+{
+"time": "Thu6,7,8",
+"room": "EngHA102 "
+},
+{
+"time": "Thu6,7,8",
+"room": "EngHA343"
+},
+{
+"time": "Thu6,7,8",
+"room": "EngHA546"
+},
+{
+"time": "Thu6,7,8",
+"room": "IVHA203"
+},
+{
+"time": "Thu6,7,8",
+"room": "IVHB314"
+},
+{
+"time": "Thu6,7,8",
+"room": "IVHC120"
+},
+{
+"time": "Thu6,7,8",
+"room": "JUH108"
+},
+{
+"time": "Thu6,7,8",
+"room": "JUH152"
+},
+{
+"time": "Thu6,7,8",
+"room": "MRC 회의실"
+},
+{
+"time": "Thu6,7,8",
+"room": "PL401"
+},
+{
+"time": "Thu6,7,8",
+"room": "TheoH415"
+},
+{
+"time": "Thu6,7,8",
+"room": "WDH319"
+},
+{
+"time": "Thu6,7,8",
+"room": "컨B114"
+},
+{
+"time": "Thu7,8(Thu9,10)",
+"room": "IVHB308(IVHB308)"
+},
+{
+"time": "Thu7,8(Thu9,10)",
+"room": "IVHB315(IVHB315)"
+},
+{
+"time": "Thu7,8,9",
+"room": "APZ101"
+},
+{
+"time": "Thu7,8,9",
+"room": "ASTC616A"
+},
+{
+"time": "Thu7,8,9",
+"room": "BizHB102"
+},
+{
+"time": "Thu7,8,9",
+"room": "ILHA102"
+},
+{
+"time": "Thu7,8,9",
+"room": "IVHA101"
+},
+{
+"time": "Thu7,8,9",
+"room": "IVHB202"
+},
+{
+"time": "Thu7,8,9",
+"room": "IVHB307"
+},
+{
+"time": "Thu7,8,9",
+"room": "IVHB319"
+},
+{
+"time": "Thu7,8,9",
+"room": "IVHB324"
+},
+{
+"time": "Thu7,8,9",
+"room": "JUH151"
+},
+{
+"time": "Thu7,8,9",
+"room": "NMH104"
+},
+{
+"time": "Thu7,8,9",
+"room": "NMH107"
+},
+{
+"time": "Thu7,8,9",
+"room": "NMH112"
+},
+{
+"time": "Thu7,8,9",
+"room": "NMH702"
+},
+{
+"time": "Thu7,8,9",
+"room": "NMHB106"
+},
+{
+"time": "Thu7,8,9",
+"room": "NMHB108"
+},
+{
+"time": "Thu7,8,9",
+"room": "SSH512"
+},
+{
+"time": "Thu7,8,9",
+"room": "SciH262"
+},
+{
+"time": "Thu7,8,9",
+"room": "YHH301"
+},
+{
+"time": "Thu7/Thu8/Thu14",
+"room": "Pre-recorded lecture(Unable to take other class)/BizHB201/Pre-recorded lecture"
+},
+{
+"time": "Thu8",
+"room": "Nur301"
+},
+{
+"time": "Thu8",
+"room": "Nur302"
+},
+{
+"time": "Thu8",
+"room": "Nur303"
+},
+{
+"time": "Thu8,9",
+"room": "IBS610"
+},
+{
+"time": "Thu8,9",
+"room": "IVH211"
+},
+{
+"time": "Thu8,9,10",
+"room": "BizHB102"
+},
+{
+"time": "Thu8,9,10",
+"room": "DWHM337"
+},
+{
+"time": "Thu8,9,10",
+"room": "EngHA101"
+},
+{
+"time": "Thu8,9,10",
+"room": "EngHA401"
+},
+{
+"time": "Thu8,9,10",
+"room": "EngHA432"
+},
+{
+"time": "Thu8,9,10",
+"room": "IVHB204"
+},
+{
+"time": "Thu8,9,10",
+"room": "IVHB316"
+},
+{
+"time": "Thu8,9,10",
+"room": "IVHB443"
+},
+{
+"time": "Thu8,9,10",
+"room": "IVHD221"
+},
+{
+"time": "Thu8,9,10",
+"room": "IVHD222"
+},
+{
+"time": "Thu8,9,10",
+"room": "NMH302"
+},
+{
+"time": "Thu8,9,10",
+"room": "Realtime online lecture"
+},
+{
+"time": "Thu8,9,10",
+"room": "SciH225"
+},
+{
+"time": "Thu8,9,10",
+"room": "SciHB130"
+},
+{
+"time": "Thu9,10,11",
+"room": "Edu307"
+},
+{
+"time": "Thu9,10,11",
+"room": "MR132"
+},
+{
+"time": "Thu9,10,11",
+"room": "Spo108"
+},
+{
+"time": "Thu9,10,11",
+"room": "야성회의실"
+},
+{
+"time": "Thu9,10,11",
+"room": "컨302"
+},
+{
+"time": "Thu9,10/Thu15",
+"room": "BizHB204/Pre-recorded lecture"
+},
+{
+"time": "Thu9/Thu10/Thu15",
+"room": "BizHB201/Pre-recorded lecture(Unable to take other class)/Pre-recorded lecture"
+},
+{
+"time": "Tue-1,0/Thu2",
+"room": "Pre-recorded lecture/EngHB031"
+},
+{
+"time": "Tue0",
+"room": "MR343"
+},
+{
+"time": "Tue0,1,2",
+"room": "대학원강의실"
+},
+{
+"time": "Tue0/Thu4,5",
+"room": "Pre-recorded lecture/EngHB039"
+},
+{
+"time": "Tue0/Tue5,6",
+"room": "Pre-recorded lecture(Unable to take other class)/YHH211"
+},
+{
+"time": "Tue0/Tue8,9",
+"room": "Pre-recorded lecture/EngHD403"
+},
+{
+"time": "Tue1",
+"room": "MR343"
+},
+{
+"time": "Tue1,2(Thu3,4)",
+"room": "MR438(MR438)"
+},
+{
+"time": "Tue1,2(Tue3,4)",
+"room": "SSH706(SSH706)"
+},
+{
+"time": "Tue1,2,3",
+"room": "APZH108"
+},
+{
+"time": "Tue1,2,3",
+"room": "BA534"
+},
+{
+"time": "Tue1,2,3",
+"room": "BizHB102"
+},
+{
+"time": "Tue1,2,3",
+"room": "BizHB202"
+},
+{
+"time": "Tue1,2,3",
+"room": "DWHA105"
+},
+{
+"time": "Tue1,2,3",
+"room": "DWHA205"
+},
+{
+"time": "Tue1,2,3",
+"room": "DWHAB101"
+},
+{
+"time": "Tue1,2,3",
+"room": "DWHAB102"
+},
+{
+"time": "Tue1,2,3",
+"room": "DWHM537"
+},
+{
+"time": "Tue1,2,3",
+"room": "EngHA401"
+},
+{
+"time": "Tue1,2,3",
+"room": "EngHA556"
+},
+{
+"time": "Tue1,2,3",
+"room": "EngHD403"
+},
+{
+"time": "Tue1,2,3",
+"room": "EngHD408"
+},
+{
+"time": "Tue1,2,3",
+"room": "ILHA431"
+},
+{
+"time": "Tue1,2,3",
+"room": "IVHD222"
+},
+{
+"time": "Tue1,2,3",
+"room": "JUH150"
+},
+{
+"time": "Tue1,2,3",
+"room": "JUH505"
+},
+{
+"time": "Tue1,2,3",
+"room": "JUH522"
+},
+{
+"time": "Tue1,2,3",
+"room": "JUH523"
+},
+{
+"time": "Tue1,2,3",
+"room": "NMH111"
+},
+{
+"time": "Tue1,2,3",
+"room": "NMH112"
+},
+{
+"time": "Tue1,2,3",
+"room": "NMH701"
+},
+{
+"time": "Tue1,2,3",
+"room": "NMH702"
+},
+{
+"time": "Tue1,2,3",
+"room": "NMHB103"
+},
+{
+"time": "Tue1,2,3",
+"room": "NMHB106"
+},
+{
+"time": "Tue1,2,3",
+"room": "NMHB107"
+},
+{
+"time": "Tue1,2,3",
+"room": "Seoksan Hall Seminar"
+},
+{
+"time": "Tue1,2,3",
+"room": "YHH025"
+},
+{
+"time": "Tue1,2,3",
+"room": "컨B101"
+},
+{
+"time": "Tue1,2,Thu1",
+"room": "IVHA309"
+},
+{
+"time": "Tue1,2,Thu1",
+"room": "IVHB319"
+},
+{
+"time": "Tue1,2,Thu2",
+"room": "SciH326"
+},
+{
+"time": "Tue1,2,Thu3",
+"room": "EngHB039"
+},
+{
+"time": "Tue1,2,Thu3",
+"room": "EngHD603"
+},
+{
+"time": "Tue1,2/(Fri5,6)",
+"room": "SRC222/(SciH639)"
+},
+{
+"time": "Tue1,2/Thu4",
+"room": "컨103"
+},
+{
+"time": "Tue1,2/Thu6",
+"room": "JUH350"
+},
+{
+"time": "Tue1,2/Thu8",
+"room": "EngHD604/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Tue1,2/Thu8",
+"room": "Pre-recorded lecture(Unable to take other class)/EngHD403"
+},
+{
+"time": "Tue1,Thu1,2(Tue2)",
+"room": "BA523(BA523)"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "BYH S113"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "BYH S204"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "BYH S402"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "DWHA203"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "DWHA204"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "DWHA206"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "DWHA208"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "DWHMB112"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "EngHA544"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "ILHA429"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "IVHA402"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "IVHA403"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "IVHA406"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "IVHA408"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "IVHA410"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "IVHB203"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "IVHB303"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "IVHB304"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "IVHB305"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "IVHB306"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "IVHB316"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "IVHB317"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "IVHB323"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "IVHB324"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "IVHC204"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "LeeYounJae505"
+},
+{
+"time": "Tue1,Thu2,3",
+"room": "WDH212"
+},
+{
+"time": "Tue1,Thu6,7",
+"room": "EngHB618"
+},
+{
+"time": "Tue1,Wed1,2(Tue2)",
+"room": "EngHB043(EngHB043)"
+},
+{
+"time": "Tue1/Thu2,3",
+"room": "NMH104/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Tue1/Thu2,3",
+"room": "Pre-recorded lecture(Unable to take other class)/NMH104"
+},
+{
+"time": "Tue10,11,12",
+"room": "CHJ271"
+},
+{
+"time": "Tue10,11,12",
+"room": "CHJ474"
+},
+{
+"time": "Tue10,11,12",
+"room": "IBS610"
+},
+{
+"time": "Tue10,11,12",
+"room": "Spo322"
+},
+{
+"time": "Tue10,11,Fri10,11",
+"room": "NMH702"
+},
+{
+"time": "Tue10,11,Thu10,11",
+"room": "NMH205"
+},
+{
+"time": "Tue11,12,13",
+"room": "BYH S509"
+},
+{
+"time": "Tue11,12,13",
+"room": "BizH102"
+},
+{
+"time": "Tue11,12,13",
+"room": "PEC104"
+},
+{
+"time": "Tue2",
+"room": "IVH301"
+},
+{
+"time": "Tue2(Fri8,9,10,11)",
+"room": "CHJ321(CHJ321)"
+},
+{
+"time": "Tue2,3(Thu2,3)",
+"room": "SciH615B(SciH615B)"
+},
+{
+"time": "Tue2,3(Tue4,5)",
+"room": "IVHB315(IVHB315)"
+},
+{
+"time": "Tue2,3,4",
+"room": "ASTC420"
+},
+{
+"time": "Tue2,3,4",
+"room": "BilHall202"
+},
+{
+"time": "Tue2,3,4",
+"room": "CHJ318"
+},
+{
+"time": "Tue2,3,4",
+"room": "DWHM532"
+},
+{
+"time": "Tue2,3,4",
+"room": "EngHD601"
+},
+{
+"time": "Tue2,3,4",
+"room": "IVHB202"
+},
+{
+"time": "Tue2,3,4",
+"room": "IVHB202-1"
+},
+{
+"time": "Tue2,3,4",
+"room": "IVHB206"
+},
+{
+"time": "Tue2,3,4",
+"room": "IVHB307"
+},
+{
+"time": "Tue2,3,4",
+"room": "IVHB308"
+},
+{
+"time": "Tue2,3,4",
+"room": "IVHB314"
+},
+{
+"time": "Tue2,3,4",
+"room": "IVHB443"
+},
+{
+"time": "Tue2,3,4",
+"room": "JUH151"
+},
+{
+"time": "Tue2,3,4",
+"room": "SCiH551"
+},
+{
+"time": "Tue2,3,4",
+"room": "SRC114"
+},
+{
+"time": "Tue2,3,4",
+"room": "SSH412"
+},
+{
+"time": "Tue2,3,4",
+"room": "SSHB124"
+},
+{
+"time": "Tue2,3,4",
+"room": "WDH211"
+},
+{
+"time": "Tue2,3,4",
+"room": "컨302"
+},
+{
+"time": "Tue2,3,4,Fri2,3,4",
+"room": "IVHC120"
+},
+{
+"time": "Tue2,3,Thu1",
+"room": "BYH N613"
+},
+{
+"time": "Tue2,3,Thu1",
+"room": "BYH S204"
+},
+{
+"time": "Tue2,3,Thu1",
+"room": "BYH S402"
+},
+{
+"time": "Tue2,3,Thu1",
+"room": "DWHA206"
+},
+{
+"time": "Tue2,3,Thu1",
+"room": "DWHA207"
+},
+{
+"time": "Tue2,3,Thu1",
+"room": "EngHA544"
+},
+{
+"time": "Tue2,3,Thu1",
+"room": "ILHA429"
+},
+{
+"time": "Tue2,3,Thu1",
+"room": "ILHB202"
+},
+{
+"time": "Tue2,3,Thu1",
+"room": "IVHA216"
+},
+{
+"time": "Tue2,3,Thu1",
+"room": "IVHA402"
+},
+{
+"time": "Tue2,3,Thu1",
+"room": "IVHA406"
+},
+{
+"time": "Tue2,3,Thu1",
+"room": "IVHA408"
+},
+{
+"time": "Tue2,3,Thu1",
+"room": "IVHA410"
+},
+{
+"time": "Tue2,3,Thu1",
+"room": "IVHB317"
+},
+{
+"time": "Tue2,3,Thu1",
+"room": "LeeYounJae505"
+},
+{
+"time": "Tue2,3,Thu1",
+"room": "NMH106"
+},
+{
+"time": "Tue2,3,Thu2",
+"room": "ASTC616A"
+},
+{
+"time": "Tue2,3,Thu2",
+"room": "SciH227"
+},
+{
+"time": "Tue2,3,Thu3",
+"room": "SciH254"
+},
+{
+"time": "Tue2,3,Wed2",
+"room": "EngHB042"
+},
+{
+"time": "Tue2,3,Wed2",
+"room": "EngHB618"
+},
+{
+"time": "Tue2,3/Thu1",
+"room": "IVHC222/Pre-recorded lecture"
+},
+{
+"time": "Tue2,3/Tue15",
+"room": "BizH103/Pre-recorded lecture"
+},
+{
+"time": "Tue2,Thu2,3",
+"room": "EngHA328"
+},
+{
+"time": "Tue2,Thu3,4",
+"room": "DWHAB106"
+},
+{
+"time": "Tue2,Thu5,6",
+"room": "IVHB320"
+},
+{
+"time": "Tue2,Wed8,9",
+"room": "실시간온라인(미래)"
+},
+{
+"time": "Tue2/Thu8,9",
+"room": "EngHD507/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Tue3",
+"room": "IVH301"
+},
+{
+"time": "Tue3,4,5",
+"room": "EngHA542"
+},
+{
+"time": "Tue3,4,5",
+"room": "SSH511"
+},
+{
+"time": "Tue3,4,5",
+"room": "SciHB103"
+},
+{
+"time": "Tue3,4,Thu2",
+"room": "IVHB318"
+},
+{
+"time": "Tue3,4,Thu3",
+"room": "JUH117"
+},
+{
+"time": "Tue3,4,Thu3(Thu4)",
+"room": "MR132(MR132)"
+},
+{
+"time": "Tue3,4,Thu4",
+"room": "IVHB320"
+},
+{
+"time": "Tue3,4,Thu4",
+"room": "IVHD114"
+},
+{
+"time": "Tue3,4,Wed2",
+"room": "JUH346"
+},
+{
+"time": "Tue3,4/Wed3",
+"room": "JUH514"
+},
+{
+"time": "Tue3,Thu1,2",
+"room": "EngHB039"
+},
+{
+"time": "Tue3,Thu1,2",
+"room": "EngHB041"
+},
+{
+"time": "Tue3,Thu1,2",
+"room": "EngHD402"
+},
+{
+"time": "Tue3,Thu1,2",
+"room": "EngHD603"
+},
+{
+"time": "Tue3,Thu2,3",
+"room": "EngHB004"
+},
+{
+"time": "Tue3,Thu2,3",
+"room": "EngHB040"
+},
+{
+"time": "Tue3,Thu2,3",
+"room": "EngHB731"
+},
+{
+"time": "Tue3,Thu3,4",
+"room": "BA523"
+},
+{
+"time": "Tue3,Thu6,7",
+"room": "EngHB037"
+},
+{
+"time": "Tue3,Thu6,7",
+"room": "EngHB043"
+},
+{
+"time": "Tue3/(Wed8)",
+"room": "IVHB209/(Pre-recorded lecture(Unable to take other class))"
+},
+{
+"time": "Tue3/Thu-1,0",
+"room": "EngHD502/Pre-recorded lecture"
+},
+{
+"time": "Tue3/Tue14,15",
+"room": "BizHB101/Pre-recorded lecture"
+},
+{
+"time": "Tue3/Tue14,15",
+"room": "BizHB201/Pre-recorded lecture"
+},
+{
+"time": "Tue4",
+"room": "IVHA406"
+},
+{
+"time": "Tue4,5(Thu4,5)",
+"room": "SciH633(SciH633)"
+},
+{
+"time": "Tue4,5(Thu5,6)",
+"room": "EngHD402(EngHD402)"
+},
+{
+"time": "Tue4,5,6",
+"room": "APZ109"
+},
+{
+"time": "Tue4,5,6",
+"room": "BizHB102"
+},
+{
+"time": "Tue4,5,6",
+"room": "DWHAB101"
+},
+{
+"time": "Tue4,5,6",
+"room": "IVHA201"
+},
+{
+"time": "Tue4,5,6",
+"room": "IVHB204"
+},
+{
+"time": "Tue4,5,6",
+"room": "IVHB309"
+},
+{
+"time": "Tue4,5,6",
+"room": "NMH107"
+},
+{
+"time": "Tue4,5,6",
+"room": "NMH111"
+},
+{
+"time": "Tue4,5,6",
+"room": "NMH112"
+},
+{
+"time": "Tue4,5,6",
+"room": "NMH205"
+},
+{
+"time": "Tue4,5,6",
+"room": "NMH701"
+},
+{
+"time": "Tue4,5,6",
+"room": "NMH702"
+},
+{
+"time": "Tue4,5,6",
+"room": "NMH703"
+},
+{
+"time": "Tue4,5,6",
+"room": "NMHB107"
+},
+{
+"time": "Tue4,5,Thu4",
+"room": "SciH254"
+},
+{
+"time": "Tue4,Thu3,4",
+"room": "IVHA309"
+},
+{
+"time": "Tue4,Thu3,4",
+"room": "SciH225"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "BYH S204"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "BYH S402"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "BYH S404"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "BYH S408"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "BYH S503"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "BYH S604"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "BilHall110"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "BilHall210"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "BizH101"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "BizHB202"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "BizHB203"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "DWHA106"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "DWHA203"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "DWHA204"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "DWHA205"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "DWHA206"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "DWHA207"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "DWHA208"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "DWHAB102"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "DWHAB103"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "DWHMB106"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "DWHMB109"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "Edu310"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "EngHA544"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "EngHD504"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "ILHA305"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "IVHA202"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "IVHA403"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "IVHA407"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "IVHA408"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "IVHA410"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "IVHB201"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "IVHB207"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "IVHB302"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "IVHB303"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "IVHB304"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "IVHB305"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "IVHB306"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "IVHB316"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "IVHB317"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "IVHB323"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "IVHB324"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "WDH212"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "WDH216"
+},
+{
+"time": "Tue4,Thu5,6",
+"room": "YHH404"
+},
+{
+"time": "Tue4/Thu5,6",
+"room": "BYH S113/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Tue4/Thu5,6",
+"room": "BizHB201/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Tue4/Thu5,6",
+"room": "DWHMB106/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Tue4/Thu5,6",
+"room": "NMH104/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Tue4/Thu5,6",
+"room": "SSHB111/Pre-recorded lecture"
+},
+{
+"time": "Tue4/Thu9,10",
+"room": "JUH347"
+},
+{
+"time": "Tue4/Wed6,7",
+"room": "EngHA563/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Tue5",
+"room": "BA526"
+},
+{
+"time": "Tue5(Tue6)/Thu5,6",
+"room": "DWHMB103(DWHMB103)/Pre-recorded lecture"
+},
+{
+"time": "Tue5,6(Thu5,6)",
+"room": "SRC222(SRC222)"
+},
+{
+"time": "Tue5,6(Tue7,8)",
+"room": "IVHB206(IVHB206)"
+},
+{
+"time": "Tue5,6(Tue7,8)",
+"room": "SSH710(SSH710)"
+},
+{
+"time": "Tue5,6,7",
+"room": "ASTC616A"
+},
+{
+"time": "Tue5,6,7",
+"room": "DWHAB102"
+},
+{
+"time": "Tue5,6,7",
+"room": "DWHM535"
+},
+{
+"time": "Tue5,6,7",
+"room": "EngHA556"
+},
+{
+"time": "Tue5,6,7",
+"room": "EngHA563"
+},
+{
+"time": "Tue5,6,7",
+"room": "EngHD405"
+},
+{
+"time": "Tue5,6,7",
+"room": "IBC207"
+},
+{
+"time": "Tue5,6,7",
+"room": "IVHB308"
+},
+{
+"time": "Tue5,6,7",
+"room": "IVHD221"
+},
+{
+"time": "Tue5,6,7",
+"room": "ME105"
+},
+{
+"time": "Tue5,6,7",
+"room": "TheoHB110"
+},
+{
+"time": "Tue5,6,7",
+"room": "YHH401"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "BYH S113"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "BYH S204"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "BYH S402"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "BYH S404"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "BYH S503"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "BYH S604"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "BilHall210"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "DWHA105"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "DWHA106"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "DWHA204"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "DWHA205"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "DWHA206"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "DWHA207"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "DWHA208"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "DWHMB101"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "Edu310"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "EngHA544"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "EngHD504"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "EngHD508"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "IVHA101"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "IVHA403"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "IVHA407"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "IVHA408"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "IVHA410"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "IVHB201"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "IVHB207"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "IVHB302"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "IVHB304"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "IVHB305"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "IVHB306"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "IVHB317"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "IVHB324"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "LeeYounJae505"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "NMH104"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "WDH212"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "WDH216"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "YHH313"
+},
+{
+"time": "Tue5,6,Thu4",
+"room": "YHH404"
+},
+{
+"time": "Tue5,6,Thu5(Thu6)",
+"room": "SciHB131(SciHB131)"
+},
+{
+"time": "Tue5,6,Thu9",
+"room": "EngHD603"
+},
+{
+"time": "Tue5,6,Wed7",
+"room": "EngHB618"
+},
+{
+"time": "Tue5,6,Wed9",
+"room": "EngHB001"
+},
+{
+"time": "Tue5,6/(Thu5,6)",
+"room": "ILHA321/(ILHB326)"
+},
+{
+"time": "Tue5,6/Thu4",
+"room": "DWHM101/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Tue5,6/Thu4",
+"room": "Pre-recorded lecture(Unable to take other class)/BizHB201"
+},
+{
+"time": "Tue5,6/Thu4",
+"room": "Pre-recorded lecture(Unable to take other class)/DWHM102"
+},
+{
+"time": "Tue5,6/Thu4",
+"room": "Pre-recorded lecture(Unable to take other class)/DWHM113"
+},
+{
+"time": "Tue5,6/Thu4",
+"room": "Pre-recorded lecture(Unable to take other class)/DWHMB106"
+},
+{
+"time": "Tue5,6/Thu4",
+"room": "Pre-recorded lecture(Unable to take other class)/DWHMB109"
+},
+{
+"time": "Tue5,6/Thu4",
+"room": "WDH202/Pre-recorded lecture"
+},
+{
+"time": "Tue5,6/Tue15",
+"room": "BizHB202/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Tue5,Thu2,3",
+"room": "EngHB037"
+},
+{
+"time": "Tue5,Thu2,3",
+"room": "IVHB202-1"
+},
+{
+"time": "Tue5,Thu6,7",
+"room": "EngHB039"
+},
+{
+"time": "Tue5,Thu7,8",
+"room": "EngHB041"
+},
+{
+"time": "Tue5,Thu7/(Thu8,9)",
+"room": "MR140/(MR438)"
+},
+{
+"time": "Tue5/Fri5,6",
+"room": "JUH151"
+},
+{
+"time": "Tue5/Sat5,6",
+"room": "Seoksan Hall Seminar/Pre-recorded lecture"
+},
+{
+"time": "Tue5/Thu1,2",
+"room": "JUH350"
+},
+{
+"time": "Tue5/Tue14,15",
+"room": "BizH104/Pre-recorded lecture"
+},
+{
+"time": "Tue5/Tue14,15",
+"room": "BizHB203/Pre-recorded lecture"
+},
+{
+"time": "Tue6",
+"room": "OSH326-1"
+},
+{
+"time": "Tue6(Tue7,8,9,10)",
+"room": "EngHA138(EngHA138)"
+},
+{
+"time": "Tue6(Tue7,8,9,10)",
+"room": "IVHB301(IVHB301)"
+},
+{
+"time": "Tue6,7",
+"room": "IVH211"
+},
+{
+"time": "Tue6,7,8",
+"room": "BA531"
+},
+{
+"time": "Tue6,7,8",
+"room": "BA543"
+},
+{
+"time": "Tue6,7,8",
+"room": "BK21  강의실"
+},
+{
+"time": "Tue6,7,8",
+"room": "CHJ535"
+},
+{
+"time": "Tue6,7,8",
+"room": "EngHA213"
+},
+{
+"time": "Tue6,7,8",
+"room": "EngHA503"
+},
+{
+"time": "Tue6,7,8",
+"room": "EngHA507"
+},
+{
+"time": "Tue6,7,8",
+"room": "IVHB315"
+},
+{
+"time": "Tue6,7,8",
+"room": "IVHB323"
+},
+{
+"time": "Tue6,7,8",
+"room": "JUH108"
+},
+{
+"time": "Tue6,7,8",
+"room": "JUH151"
+},
+{
+"time": "Tue6,7,8",
+"room": "MED229"
+},
+{
+"time": "Tue6,7,8",
+"room": "MR331"
+},
+{
+"time": "Tue6,7,8",
+"room": "OSH427-1"
+},
+{
+"time": "Tue6,7,8",
+"room": "SRC114"
+},
+{
+"time": "Tue6,7,8",
+"room": "SSH312"
+},
+{
+"time": "Tue6,7,8",
+"room": "SSHB124"
+},
+{
+"time": "Tue6,7,8",
+"room": "TheoH415"
+},
+{
+"time": "Tue6,7,Thu3",
+"room": "EngHD510"
+},
+{
+"time": "Tue6,7,Thu5",
+"room": "EngHA442"
+},
+{
+"time": "Tue6,7,Thu5",
+"room": "EngHA546"
+},
+{
+"time": "Tue6,7,Thu6",
+"room": "EngHD602"
+},
+{
+"time": "Tue6,7,Thu6",
+"room": "IVHB319"
+},
+{
+"time": "Tue6,7,Thu6(Thu7)",
+"room": "EngHD403(EngHD403)"
+},
+{
+"time": "Tue6,7,Thu6(Thu7)",
+"room": "SciH227(SciH227)"
+},
+{
+"time": "Tue6,7,Thu7",
+"room": "IVHB316"
+},
+{
+"time": "Tue6,7,Thu8",
+"room": "SRC118B"
+},
+{
+"time": "Tue6,7,Wed6",
+"room": "EngHB037"
+},
+{
+"time": "Tue6,7,Wed6",
+"room": "EngHD406"
+},
+{
+"time": "Tue6,7/Wed1",
+"room": "JUH152"
+},
+{
+"time": "Tue6,7/Wed7",
+"room": "Pre-recorded lecture(Unable to take other class)/JUH151"
+},
+{
+"time": "Tue6,Thu5,6",
+"room": "IVHB202-1"
+},
+{
+"time": "Tue6/(Sat7,8,9,10)",
+"room": "SciH429/(SciH425)"
+},
+{
+"time": "Tue6/(Wed8)",
+"room": "IVHB209/(Pre-recorded lecture(Unable to take other class))"
+},
+{
+"time": "Tue6/Fri7,8",
+"room": "EngHA690/Pre-recorded lecture"
+},
+{
+"time": "Tue6/Thu3,4",
+"room": "EngHD402/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Tue6/Tue14,15",
+"room": "BizHB203/Pre-recorded lecture"
+},
+{
+"time": "Tue7",
+"room": "BYH S402"
+},
+{
+"time": "Tue7,8",
+"room": "CHS557"
+},
+{
+"time": "Tue7,8,9",
+"room": "ASTC516"
+},
+{
+"time": "Tue7,8,9",
+"room": "DWHA206"
+},
+{
+"time": "Tue7,8,9",
+"room": "EngHB038"
+},
+{
+"time": "Tue7,8,9",
+"room": "IBC206"
+},
+{
+"time": "Tue7,8,9",
+"room": "IBS610"
+},
+{
+"time": "Tue7,8,9",
+"room": "IVHB307"
+},
+{
+"time": "Tue7,8,9",
+"room": "IVHB309"
+},
+{
+"time": "Tue7,8,9",
+"room": "IVHB324"
+},
+{
+"time": "Tue7,8,9",
+"room": "IVHC120"
+},
+{
+"time": "Tue7,8,9",
+"room": "NMH104"
+},
+{
+"time": "Tue7,8,9",
+"room": "NMH106"
+},
+{
+"time": "Tue7,8,9",
+"room": "NMH111"
+},
+{
+"time": "Tue7,8,9",
+"room": "NMH702"
+},
+{
+"time": "Tue7,8,9",
+"room": "NMHB106"
+},
+{
+"time": "Tue7,8,9",
+"room": "NMHB107"
+},
+{
+"time": "Tue7,8,9",
+"room": "SRC321"
+},
+{
+"time": "Tue7,8,9",
+"room": "SciH642"
+},
+{
+"time": "Tue7,8,9",
+"room": "Spo108"
+},
+{
+"time": "Tue7,8,Thu3",
+"room": "EngHB618"
+},
+{
+"time": "Tue7,8,Thu7",
+"room": "IVHB202-1"
+},
+{
+"time": "Tue7,8,Thu7",
+"room": "SciHB133"
+},
+{
+"time": "Tue7,8/(Thu5,6)",
+"room": "IVHB209/(ILHB212)"
+},
+{
+"time": "Tue7,8/(Thu7,8)",
+"room": "ILHA321/(ILHB326)"
+},
+{
+"time": "Tue7,8/(Thu7,8)",
+"room": "IVHB209/(ILHB212)"
+},
+{
+"time": "Tue7,8/(Wed5,6)",
+"room": "IVHB209/(ILHB212)"
+},
+{
+"time": "Tue7,8/Thu7",
+"room": "Pre-recorded lecture(Unable to take other class)/EngHD402"
+},
+{
+"time": "Tue7,8/Thu7",
+"room": "Pre-recorded lecture(Unable to take other class)/EngHD604"
+},
+{
+"time": "Tue7,Thu5,6",
+"room": "EngHB731"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "BYH S204"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "BYH S404"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "BYH S604"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "BizH101"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "DWHA105"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "DWHA106"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "DWHA203"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "DWHAB101"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "DWHAB103"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "DWHMB120"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "Edu310"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "EngHA544"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "EngHD408"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "EngHD504"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "EngHD508"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "ILHA429"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "IVHA309"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "IVHA406"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "IVHA407"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "IVHB201"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "IVHB207"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "IVHB302"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "IVHB303"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "IVHB305"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "IVHB317"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "IVHB318"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "NMHB103"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "SSH206"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "WDH212"
+},
+{
+"time": "Tue7,Thu8,9",
+"room": "YHH404"
+},
+{
+"time": "Tue7/Thu-1,0",
+"room": "EngHB039/Pre-recorded lecture"
+},
+{
+"time": "Tue7/Thu8,9",
+"room": "DWHM113/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Tue7/Thu8,9",
+"room": "DWHMB112/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Tue7/Tue8,9",
+"room": "컨105"
+},
+{
+"time": "Tue8,9",
+"room": "IVH211"
+},
+{
+"time": "Tue8,9(Wed6,7)",
+"room": "EngHD407(EngHD407)"
+},
+{
+"time": "Tue8,9,10",
+"room": "BYH S113"
+},
+{
+"time": "Tue8,9,10",
+"room": "BYH S208"
+},
+{
+"time": "Tue8,9,10",
+"room": "EngHA128"
+},
+{
+"time": "Tue8,9,10",
+"room": "EngHA215"
+},
+{
+"time": "Tue8,9,10",
+"room": "EngHA401"
+},
+{
+"time": "Tue8,9,10",
+"room": "EngHA544"
+},
+{
+"time": "Tue8,9,10",
+"room": "EngHA556"
+},
+{
+"time": "Tue8,9,10",
+"room": "IVHB204"
+},
+{
+"time": "Tue8,9,10",
+"room": "IVHB308"
+},
+{
+"time": "Tue8,9,10",
+"room": "IVHB314"
+},
+{
+"time": "Tue8,9,10",
+"room": "IVHB316"
+},
+{
+"time": "Tue8,9,10",
+"room": "IVHD221"
+},
+{
+"time": "Tue8,9,10",
+"room": "IVHD222"
+},
+{
+"time": "Tue8,9,10",
+"room": "NMH212"
+},
+{
+"time": "Tue8,9,10",
+"room": "NMHB215"
+},
+{
+"time": "Tue8,9,10",
+"room": "SciH352"
+},
+{
+"time": "Tue8,9,10",
+"room": "SciH429"
+},
+{
+"time": "Tue8,9,10",
+"room": "Yonsei Samsung Library 211"
+},
+{
+"time": "Tue8,9,Thu4",
+"room": "IVHB319"
+},
+{
+"time": "Tue8,9,Thu5",
+"room": "EngHB043"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "BYH S204"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "BYH S404"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "BYH S604"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "BizHB204"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "DWHA105"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "DWHA203"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "DWHA207"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "DWHAB102"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "DWHAB103"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "DWHMB120"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "Edu310"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "EngHB731"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "EngHD408"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "EngHD508"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "ILHA305"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "IVHA309"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "IVHA406"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "IVHA407"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "IVHB304"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "IVHB305"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "IVHB306"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "WDH212"
+},
+{
+"time": "Tue8,9,Thu7",
+"room": "WDH216"
+},
+{
+"time": "Tue8,9/Thu7",
+"room": "Pre-recorded lecture(Unable to take other class)/DWHM101"
+},
+{
+"time": "Tue8,9/Thu7",
+"room": "Pre-recorded lecture(Unable to take other class)/YHH313"
+},
+{
+"time": "Tue8,9/Thu7",
+"room": "SSH206/Pre-recorded lecture"
+},
+{
+"time": "Tue8,9/Thu7",
+"room": "WDH202/Pre-recorded lecture"
+},
+{
+"time": "Tue8,9/Tue15",
+"room": "BizH101/Pre-recorded lecture"
+},
+{
+"time": "Tue8,9/Tue15",
+"room": "BizHB202/Pre-recorded lecture"
+},
+{
+"time": "Tue8,9/Wed8",
+"room": "JUH514"
+},
+{
+"time": "Tue8,Thu5,6",
+"room": "SSH508"
+},
+{
+"time": "Tue8,Thu6,7",
+"room": "SciH254"
+},
+{
+"time": "Tue8,Thu7,8",
+"room": "EngHB031"
+},
+{
+"time": "Tue8,Thu7,8",
+"room": "EngHD502"
+},
+{
+"time": "Tue8,Thu7,8",
+"room": "EngHD603"
+},
+{
+"time": "Tue8,Wed9,10",
+"room": "EngHB037"
+},
+{
+"time": "Tue8,Wed9,10",
+"room": "EngHB042"
+},
+{
+"time": "Tue8/Tue9/Tue15",
+"room": "BizHB203/Pre-recorded lecture(Unable to take other class)/Pre-recorded lecture"
+},
+{
+"time": "Tue9,10,11",
+"room": "BK21  강의실"
+},
+{
+"time": "Tue9,10,11",
+"room": "CHJ329"
+},
+{
+"time": "Tue9,10,11",
+"room": "Spo109"
+},
+{
+"time": "Tue9,10,11",
+"room": "벤처센터503"
+},
+{
+"time": "Tue9,10,11",
+"room": "야성회의실"
+},
+{
+"time": "Tue9,10,11",
+"room": "의학관 307호"
+},
+{
+"time": "Tue9,10,Thu7(Thu8)",
+"room": "MR132(MR132)"
+},
+{
+"time": "Tue9,Thu8,9",
+"room": "IVHB202-1"
+},
+{
+"time": "Wed0/Wed7,8",
+"room": "Pre-recorded lecture/EngHD403"
+},
+{
+"time": "Wed1,2(Wed3,4)",
+"room": "IVHB206(IVHB206)"
+},
+{
+"time": "Wed1,2(Wed3,4)",
+"room": "IVHB308(IVHB308)"
+},
+{
+"time": "Wed1,2,3",
+"room": "BA503"
+},
+{
+"time": "Wed1,2,3",
+"room": "BYH S608"
+},
+{
+"time": "Wed1,2,3",
+"room": "BizHB102"
+},
+{
+"time": "Wed1,2,3",
+"room": "CHS414"
+},
+{
+"time": "Wed1,2,3",
+"room": "DWHAB101"
+},
+{
+"time": "Wed1,2,3",
+"room": "Edu519"
+},
+{
+"time": "Wed1,2,3",
+"room": "EngHA401"
+},
+{
+"time": "Wed1,2,3",
+"room": "IVHB324"
+},
+{
+"time": "Wed1,2,3",
+"room": "JUH117"
+},
+{
+"time": "Wed1,2,3",
+"room": "JUH151"
+},
+{
+"time": "Wed1,2,3",
+"room": "JUH330"
+},
+{
+"time": "Wed1,2,3",
+"room": "NMH106"
+},
+{
+"time": "Wed1,2,3",
+"room": "NMH107"
+},
+{
+"time": "Wed1,2,3",
+"room": "NMH112"
+},
+{
+"time": "Wed1,2,3",
+"room": "NMH302"
+},
+{
+"time": "Wed1,2,3",
+"room": "NMH703"
+},
+{
+"time": "Wed1,2,3",
+"room": "NMHB103"
+},
+{
+"time": "Wed1,2,3",
+"room": "NMHB107"
+},
+{
+"time": "Wed1,2,3",
+"room": "SciH642"
+},
+{
+"time": "Wed1,2,3",
+"room": "TheoHB101"
+},
+{
+"time": "Wed1,2,3",
+"room": "TheoHB105"
+},
+{
+"time": "Wed1,2,3",
+"room": "WDH319"
+},
+{
+"time": "Wed1,2,3",
+"room": "WDH409"
+},
+{
+"time": "Wed1,2,3",
+"room": "YEGH102"
+},
+{
+"time": "Wed1,2,3",
+"room": "산316"
+},
+{
+"time": "Wed1,2,3",
+"room": "야성회의실"
+},
+{
+"time": "Wed1,Fri1,2",
+"room": "IVHA302"
+},
+{
+"time": "Wed1,Fri1,2",
+"room": "IVHA402"
+},
+{
+"time": "Wed1,Fri1,2",
+"room": "IVHA408"
+},
+{
+"time": "Wed1,Fri1,2",
+"room": "IVHB201"
+},
+{
+"time": "Wed1,Fri1,2",
+"room": "IVHB303"
+},
+{
+"time": "Wed1,Fri2,3",
+"room": "OSH02"
+},
+{
+"time": "Wed1,Thu1,2",
+"room": "DWHA106"
+},
+{
+"time": "Wed1,Thu8,9",
+"room": "EngHB042"
+},
+{
+"time": "Wed1/Fri1,2",
+"room": "NMH104/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Wed10",
+"room": "BA543"
+},
+{
+"time": "Wed10,11,12",
+"room": "NMHB108"
+},
+{
+"time": "Wed10,11,12",
+"room": "SciH323"
+},
+{
+"time": "Wed10,11,Fri10,11",
+"room": "NMH209"
+},
+{
+"time": "Wed10,11,Fri7,8",
+"room": "NMH702"
+},
+{
+"time": "Wed10,11/Fri2",
+"room": "Pre-recorded lecture/IVHB204"
+},
+{
+"time": "Wed11,12,13",
+"room": "EngHA102 "
+},
+{
+"time": "Wed11,12,13",
+"room": "SciHB101"
+},
+{
+"time": "Wed12,13,14",
+"room": "의학관 307호"
+},
+{
+"time": "Wed12,13/Fri4",
+"room": "Pre-recorded lecture/IVHB204"
+},
+{
+"time": "Wed2",
+"room": "IVHA402"
+},
+{
+"time": "Wed2,3",
+"room": "BK21  강의실"
+},
+{
+"time": "Wed2,3(Wed4,5)",
+"room": "SSH307(SSH307)"
+},
+{
+"time": "Wed2,3,4",
+"room": "ASTC516"
+},
+{
+"time": "Wed2,3,4",
+"room": "College of Dentistry 5th suh, byoung-in`s hall"
+},
+{
+"time": "Wed2,3,4",
+"room": "EngHA681"
+},
+{
+"time": "Wed2,3,4",
+"room": "IVHB307"
+},
+{
+"time": "Wed2,3,4",
+"room": "IVHB314"
+},
+{
+"time": "Wed2,3,4",
+"room": "JUH523"
+},
+{
+"time": "Wed2,3,4",
+"room": "Mus322"
+},
+{
+"time": "Wed2,3,4",
+"room": "Mus415"
+},
+{
+"time": "Wed2,3,4",
+"room": "OSH526"
+},
+{
+"time": "Wed2,3,4",
+"room": "SAH301"
+},
+{
+"time": "Wed2,3,4",
+"room": "SCiH551"
+},
+{
+"time": "Wed2,3,4",
+"room": "SRC114"
+},
+{
+"time": "Wed2,3,4",
+"room": "SSH406"
+},
+{
+"time": "Wed2,3,4",
+"room": "SciH352"
+},
+{
+"time": "Wed2,3,4",
+"room": "Seoksan Hall Seminar"
+},
+{
+"time": "Wed2,3,4",
+"room": "Yonsei Samsung Library 211"
+},
+{
+"time": "Wed2,3,Fri3",
+"room": "EngHA428"
+},
+{
+"time": "Wed2,Fri1,2",
+"room": "LeeYounJae505"
+},
+{
+"time": "Wed2,Thu2,3",
+"room": "EngHB029"
+},
+{
+"time": "Wed2,Thu2,3",
+"room": "EngHD406"
+},
+{
+"time": "Wed3,4",
+"room": "IBS610"
+},
+{
+"time": "Wed3,4,5",
+"room": "EngHA542"
+},
+{
+"time": "Wed3,4,5",
+"room": "IVHB202-1"
+},
+{
+"time": "Wed3,4,5",
+"room": "IVHB315"
+},
+{
+"time": "Wed3,4,5",
+"room": "SRC118B"
+},
+{
+"time": "Wed3,4,5",
+"room": "WDH202"
+},
+{
+"time": "Wed3,4,5,6,7,8",
+"room": "Wisdom Hall IC101"
+},
+{
+"time": "Wed3,4,Fri4",
+"room": "EngHD508"
+},
+{
+"time": "Wed3,4/Wed15",
+"room": "BizHB223/Pre-recorded lecture"
+},
+{
+"time": "Wed3,Fri3,4",
+"room": "BYH S113"
+},
+{
+"time": "Wed3,Fri3,4",
+"room": "BYH S604"
+},
+{
+"time": "Wed3,Fri3,4",
+"room": "DWHA206"
+},
+{
+"time": "Wed3,Fri3,4",
+"room": "EngHD408"
+},
+{
+"time": "Wed3,Fri3,4",
+"room": "IVHA402"
+},
+{
+"time": "Wed3,Fri3,4",
+"room": "IVHA408"
+},
+{
+"time": "Wed3,Fri3,4",
+"room": "IVHA411"
+},
+{
+"time": "Wed3,Fri3,4",
+"room": "IVHB201"
+},
+{
+"time": "Wed3,Fri3,4",
+"room": "IVHB302"
+},
+{
+"time": "Wed3,Fri3,4",
+"room": "IVHB303"
+},
+{
+"time": "Wed3,Fri3,4",
+"room": "IVHB304"
+},
+{
+"time": "Wed3,Fri3,4",
+"room": "IVHB305"
+},
+{
+"time": "Wed3,Fri3,4",
+"room": "LeeYounJae505"
+},
+{
+"time": "Wed3,Fri3,4",
+"room": "OSH106"
+},
+{
+"time": "Wed3,Fri3,4",
+"room": "WDH212"
+},
+{
+"time": "Wed3,Fri3,4",
+"room": "WDHB08"
+},
+{
+"time": "Wed3,Fri3,4",
+"room": "YHH308"
+},
+{
+"time": "Wed3,Thu6,7",
+"room": "EngHB042"
+},
+{
+"time": "Wed3/Fri3,4",
+"room": "BYH S404/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Wed3/Fri3,4",
+"room": "DWHM112/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Wed3/Fri3,4",
+"room": "DWHMB106/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Wed3/Fri3,4",
+"room": "NMH104/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Wed3/Fri7,8",
+"room": "CHJ461/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Wed3/Wed14,15",
+"room": "BizH102/Pre-recorded lecture"
+},
+{
+"time": "Wed4,5,Fri5",
+"room": "Edu517"
+},
+{
+"time": "Wed4,Fri4,5",
+"room": "SciHB131"
+},
+{
+"time": "Wed5",
+"room": "IVHA403"
+},
+{
+"time": "Wed5",
+"room": "Spo109"
+},
+{
+"time": "Wed5,6",
+"room": "Mus201"
+},
+{
+"time": "Wed5,6(Wed7,8)",
+"room": "SSHB124(SSHB124)"
+},
+{
+"time": "Wed5,6,7",
+"room": "ASTC616A"
+},
+{
+"time": "Wed5,6,7",
+"room": "BA543"
+},
+{
+"time": "Wed5,6,7",
+"room": "BYH S404"
+},
+{
+"time": "Wed5,6,7",
+"room": "BizHB226"
+},
+{
+"time": "Wed5,6,7",
+"room": "DWHAB103"
+},
+{
+"time": "Wed5,6,7",
+"room": "DWHAB106"
+},
+{
+"time": "Wed5,6,7",
+"room": "Edu308"
+},
+{
+"time": "Wed5,6,7",
+"room": "EngHA205"
+},
+{
+"time": "Wed5,6,7",
+"room": "EngHA401"
+},
+{
+"time": "Wed5,6,7",
+"room": "JUH330"
+},
+{
+"time": "Wed5,6,7",
+"room": "MED229"
+},
+{
+"time": "Wed5,6,7",
+"room": "MR234"
+},
+{
+"time": "Wed5,6,7",
+"room": "Med132"
+},
+{
+"time": "Wed5,6,7",
+"room": "NMHB215"
+},
+{
+"time": "Wed5,6,7",
+"room": "SRC118A"
+},
+{
+"time": "Wed5,6,7",
+"room": "산317"
+},
+{
+"time": "Wed5,6,Thu4",
+"room": "MR231"
+},
+{
+"time": "Wed5,6/Fri5",
+"room": "Pre-recorded lecture/IVHB209"
+},
+{
+"time": "Wed5,Fri5,6",
+"room": "BYH S504"
+},
+{
+"time": "Wed5,Fri5,6",
+"room": "BYH S604"
+},
+{
+"time": "Wed5,Fri5,6",
+"room": "DWHMB101"
+},
+{
+"time": "Wed5,Fri5,6",
+"room": "EngHA343"
+},
+{
+"time": "Wed5,Fri5,6",
+"room": "EngHD408"
+},
+{
+"time": "Wed5,Fri5,6",
+"room": "IVHA216"
+},
+{
+"time": "Wed5,Fri5,6",
+"room": "IVHA407"
+},
+{
+"time": "Wed5,Fri5,6",
+"room": "IVHB201"
+},
+{
+"time": "Wed5,Fri5,6",
+"room": "IVHB302"
+},
+{
+"time": "Wed5,Fri5,6",
+"room": "IVHB305"
+},
+{
+"time": "Wed5,Fri5,6",
+"room": "WDHB08"
+},
+{
+"time": "Wed5/Fri5,6",
+"room": "NMH104/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Wed5/Fri5,6",
+"room": "Pre-recorded lecture(Unable to take other class)/BYH S113"
+},
+{
+"time": "Wed5/Fri5,6",
+"room": "Realtime online lecture/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Wed5/Wed14,15",
+"room": "BizH102/Pre-recorded lecture"
+},
+{
+"time": "Wed6,7(Wed8,9)",
+"room": "CHS375(CHS375)"
+},
+{
+"time": "Wed6,7(Wed8,9)",
+"room": "IVHB307(IVHB307)"
+},
+{
+"time": "Wed6,7,8",
+"room": "ASTC516"
+},
+{
+"time": "Wed6,7,8",
+"room": "BK21  강의실"
+},
+{
+"time": "Wed6,7,8",
+"room": "CHS559"
+},
+{
+"time": "Wed6,7,8",
+"room": "EngHA328"
+},
+{
+"time": "Wed6,7,8",
+"room": "EngHA428"
+},
+{
+"time": "Wed6,7,8",
+"room": "EngHA681"
+},
+{
+"time": "Wed6,7,8",
+"room": "IVHB202-1"
+},
+{
+"time": "Wed6,7,8",
+"room": "IVHB206"
+},
+{
+"time": "Wed6,7,8",
+"room": "IVHB306"
+},
+{
+"time": "Wed6,7,8",
+"room": "IVHB314"
+},
+{
+"time": "Wed6,7,8",
+"room": "IVHB320"
+},
+{
+"time": "Wed6,7,8",
+"room": "JUH522"
+},
+{
+"time": "Wed6,7,8",
+"room": "JUH523"
+},
+{
+"time": "Wed6,7,8",
+"room": "OSH326-1"
+},
+{
+"time": "Wed6,7,8",
+"room": "SAH301"
+},
+{
+"time": "Wed6,7,8",
+"room": "SRC118B"
+},
+{
+"time": "Wed6,7,8",
+"room": "SSH406"
+},
+{
+"time": "Wed6,7,8",
+"room": "SSH511"
+},
+{
+"time": "Wed6,7,8",
+"room": "TheoH101"
+},
+{
+"time": "Wed6,7,8",
+"room": "TheoH415"
+},
+{
+"time": "Wed6,7,8",
+"room": "TheoHB101"
+},
+{
+"time": "Wed6,7,8",
+"room": "대학원강의실"
+},
+{
+"time": "Wed6,7,8",
+"room": "컨B110"
+},
+{
+"time": "Wed6,7,Fri7",
+"room": "EngHA542"
+},
+{
+"time": "Wed6,7/Sat1",
+"room": "JUH346"
+},
+{
+"time": "Wed7",
+"room": "BYH S503"
+},
+{
+"time": "Wed7",
+"room": "BYH S604"
+},
+{
+"time": "Wed7",
+"room": "WDH216"
+},
+{
+"time": "Wed7,8(Wed9,10)",
+"room": "IVHB304(IVHB304)"
+},
+{
+"time": "Wed7,8,9",
+"room": "BizHB102"
+},
+{
+"time": "Wed7,8,9",
+"room": "BizHB204"
+},
+{
+"time": "Wed7,8,9",
+"room": "College of Dentistry 6th seminar room"
+},
+{
+"time": "Wed7,8,9",
+"room": "DWHA106"
+},
+{
+"time": "Wed7,8,9",
+"room": "DWHAB102"
+},
+{
+"time": "Wed7,8,9",
+"room": "DWHM335"
+},
+{
+"time": "Wed7,8,9",
+"room": "Edu101"
+},
+{
+"time": "Wed7,8,9",
+"room": "EngHD503"
+},
+{
+"time": "Wed7,8,9",
+"room": "IVHA309"
+},
+{
+"time": "Wed7,8,9",
+"room": "IVHB315"
+},
+{
+"time": "Wed7,8,9",
+"room": "IVHB324"
+},
+{
+"time": "Wed7,8,9",
+"room": "LeeYounJae505"
+},
+{
+"time": "Wed7,8,9",
+"room": "MR324"
+},
+{
+"time": "Wed7,8,9",
+"room": "MR343"
+},
+{
+"time": "Wed7,8,9",
+"room": "NMH104"
+},
+{
+"time": "Wed7,8,9",
+"room": "NMH111"
+},
+{
+"time": "Wed7,8,9",
+"room": "NMH112"
+},
+{
+"time": "Wed7,8,9",
+"room": "NMH701"
+},
+{
+"time": "Wed7,8,9",
+"room": "NMH702"
+},
+{
+"time": "Wed7,8,9",
+"room": "NMH703"
+},
+{
+"time": "Wed7,8,9",
+"room": "NMHB106"
+},
+{
+"time": "Wed7,8,9",
+"room": "NMHB108"
+},
+{
+"time": "Wed7,8,9",
+"room": "Wonilhan Hall 101"
+},
+{
+"time": "Wed7,8,Thu6",
+"room": "CHS305"
+},
+{
+"time": "Wed7,8/(Thu8,9)",
+"room": "SciH615B/(SciH323)"
+},
+{
+"time": "Wed7,8/Fri7",
+"room": "Pre-recorded lecture/IVHB203"
+},
+{
+"time": "Wed7,Fri7,8",
+"room": "EngHA690"
+},
+{
+"time": "Wed7,Fri7,8",
+"room": "EngHD508"
+},
+{
+"time": "Wed7,Fri7,8",
+"room": "IVHB302"
+},
+{
+"time": "Wed7,Fri7,8",
+"room": "IVHB305"
+},
+{
+"time": "Wed7/Fri2,3",
+"room": "Pre-recorded lecture/SSH206"
+},
+{
+"time": "Wed7/Fri7,8",
+"room": "DWHM102/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Wed7/Fri7,8",
+"room": "Realtime online lecture/Pre-recorded lecture(Unable to take other class)"
+},
+{
+"time": "Wed8,9,10",
+"room": "BYH S108"
+},
+{
+"time": "Wed8,9,10",
+"room": "BYH S113"
+},
+{
+"time": "Wed8,9,10",
+"room": "BizH101"
+},
+{
+"time": "Wed8,9,10",
+"room": "DWHMB121"
+},
+{
+"time": "Wed8,9,10",
+"room": "EngHB038"
+},
+{
+"time": "Wed8,9,10",
+"room": "EngHD510"
+},
+{
+"time": "Wed8,9,10",
+"room": "IVHD221"
+},
+{
+"time": "Wed8,9,10",
+"room": "NMHB121"
+},
+{
+"time": "Wed8,9,10",
+"room": "산317"
+},
+{
+"time": "Wed9",
+"room": "BA543"
+},
+{
+"time": "Wed9,10(Wed11,12)",
+"room": "SSHB124(SSHB124)"
+},
+{
+"time": "Wed9,10,11",
+"room": "CHJ318"
+},
+{
+"time": "Wed9,10,11",
+"room": "IBS610"
+},
+{
+"time": "Wed9,10,11",
+"room": "MRC 회의실"
+},
+{
+"time": "Wed9,10,11",
+"room": "컨101"
+},
+{
+"time": "Wed9,10/Fri9",
+"room": "Pre-recorded lecture/IVHB320"
+},
+{
+"time": "Wed9,10/Thu3",
+"room": "Pre-recorded lecture(Unable to take other class)/IVHB318"
+},
+{
+"time": "Wed9,Fri7,8",
+"room": "DWHM112"
+},
+{
+"time": "Wed9,Thu8,9",
+"room": "IVHB301"
+},
+{
+"time": "Wed9/Fri9,10",
+"room": "Realtime online lecture/Pre-recorded lecture(Unable to take other class)"
+}
+]

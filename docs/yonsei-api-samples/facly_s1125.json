@@ -1,0 +1,112 @@
+{
+ "dsFaclyCd": [
+  {
+   "engDeptNm": "Common Curriculum (Sinchon Campus)",
+   "sysinstDivCd": "H1",
+   "deptNm": "Common Curriculum (Sinchon Campus)",
+   "deptCd": "1011"
+  },
+  {
+   "engDeptNm": "UD-Comparative Literature and Culture",
+   "sysinstDivCd": "H1",
+   "deptNm": "UD-Comparative Literature and Culture",
+   "deptCd": "1012"
+  },
+  {
+   "engDeptNm": "UD-Economics",
+   "sysinstDivCd": "H1",
+   "deptNm": "UD-Economics",
+   "deptCd": "1013"
+  },
+  {
+   "engDeptNm": "UD-International Studies",
+   "sysinstDivCd": "H1",
+   "deptNm": "UD-International Studies",
+   "deptCd": "1014"
+  },
+  {
+   "engDeptNm": "UD-Life Science and Biotechnology",
+   "sysinstDivCd": "H1",
+   "deptNm": "UD-Life Science and Biotechnology",
+   "deptCd": "1015"
+  },
+  {
+   "engDeptNm": "UD-Political Science and International Relations",
+   "sysinstDivCd": "H1",
+   "deptNm": "UD-Political Science and International Relations",
+   "deptCd": "1016"
+  },
+  {
+   "engDeptNm": "ISSD-Justice and Civil Leadership",
+   "sysinstDivCd": "H1",
+   "deptNm": "ISSD-Justice and Civil Leadership",
+   "deptCd": "1020"
+  },
+  {
+   "engDeptNm": "ISSD-Quantitative Risk Management",
+   "sysinstDivCd": "H1",
+   "deptNm": "ISSD-Quantitative Risk Management",
+   "deptCd": "1021"
+  },
+  {
+   "engDeptNm": "ISSD-Science, Technology, and Policy",
+   "sysinstDivCd": "H1",
+   "deptNm": "ISSD-Science, Technology, and Policy",
+   "deptCd": "1022"
+  },
+  {
+   "engDeptNm": "ISSD-Sustainable Development and Cooperation",
+   "sysinstDivCd": "H1",
+   "deptNm": "ISSD-Sustainable Development and Cooperation",
+   "deptCd": "1023"
+  },
+  {
+   "engDeptNm": "ISED-Nano Science and Engineering",
+   "sysinstDivCd": "H1",
+   "deptNm": "ISED-Nano Science and Engineering",
+   "deptCd": "1024"
+  },
+  {
+   "engDeptNm": "ISED-Energy & Environmental Science and Engineering",
+   "sysinstDivCd": "H1",
+   "deptNm": "ISED-Energy & Environmental Science and Engineering",
+   "deptCd": "1025"
+  },
+  {
+   "engDeptNm": "ISED-Bio-Convergence",
+   "sysinstDivCd": "H1",
+   "deptNm": "ISED-Bio-Convergence",
+   "deptCd": "1026"
+  },
+  {
+   "engDeptNm": "Common Curriculum (International Campus)",
+   "sysinstDivCd": "H1",
+   "deptNm": "Common Curriculum (International Campus)",
+   "deptCd": "1805"
+  },
+  {
+   "engDeptNm": "TAD-Information and Interaction Design",
+   "sysinstDivCd": "H1",
+   "deptNm": "TAD-Information and Interaction Design",
+   "deptCd": "1818"
+  },
+  {
+   "engDeptNm": "ASD-Asian Studies",
+   "sysinstDivCd": "H1",
+   "deptNm": "ASD-Asian Studies",
+   "deptCd": "1819"
+  },
+  {
+   "engDeptNm": "TAD-Creative Technology Management",
+   "sysinstDivCd": "H1",
+   "deptNm": "TAD-Creative Technology Management",
+   "deptCd": "1820"
+  },
+  {
+   "engDeptNm": "TAD-Culture and Design Management",
+   "sysinstDivCd": "H1",
+   "deptNm": "TAD-Culture and Design Management",
+   "deptCd": "1821"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "departments": [
+  {
+   "code": "1011",
+   "name": "Common Curriculum (Sinchon Campus)"
+  },
+  {
+   "code": "1012",
+   "name": "UD-Comparative Literature and Culture"
+  },
+  {
+   "code": "1013",
+   "name": "UD-Economics"
+  },
+  {
+   "code": "1014",
+   "name": "UD-International Studies"
+  },
+  {
+   "code": "1015",
+   "name": "UD-Life Science and Biotechnology"
+  },
+  {
+   "code": "1016",
+   "name": "UD-Political Science and International Relations"
+  },
+  {
+   "code": "1020",
+   "name": "ISSD-Justice and Civil Leadership"
+  },
+  {
+   "code": "1021",
+   "name": "ISSD-Quantitative Risk Management"
+  },
+  {
+   "code": "1022",
+   "name": "ISSD-Science, Technology, and Policy"
+  },
+  {
+   "code": "1023",
+   "name": "ISSD-Sustainable Development and Cooperation"
+  },
+  {
+   "code": "1024",
+   "name": "ISED-Nano Science and Engineering"
+  },
+  {
+   "code": "1025",
+   "name": "ISED-Energy & Environmental Science and Engineering"
+  },
+  {
+   "code": "1026",
+   "name": "ISED-Bio-Convergence"
+  },
+  {
+   "code": "1805",
+   "name": "Common Curriculum (International Campus)"
+  },
+  {
+   "code": "1818",
+   "name": "TAD-Information and Interaction Design"
+  },
+  {
+   "code": "1819",
+   "name": "ASD-Asian Studies"
+  },
+  {
+   "code": "1820",
+   "name": "TAD-Creative Technology Management"
+  },
+  {
+   "code": "1821",
+   "name": "TAD-Culture and Design Management"
+  }
+ ]
+}

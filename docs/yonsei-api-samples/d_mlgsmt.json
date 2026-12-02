@@ -1,0 +1,40 @@
+{
+ "dsSyySmtDivCd": [
+  {
+   "syy": "2026",
+   "code": "202620",
+   "smtDivCd": "20",
+   "fullNm": "2026-2nd Semester"
+  },
+  {
+   "syy": "2026",
+   "code": "202610",
+   "smtDivCd": "10",
+   "fullNm": "2026-1st Semester"
+  },
+  {
+   "syy": "2025",
+   "code": "202520",
+   "smtDivCd": "20",
+   "fullNm": "2025-2nd Semester"
+  },
+  {
+   "syy": "2025",
+   "code": "202510",
+   "smtDivCd": "10",
+   "fullNm": "2025-1st Semester"
+  },
+  {
+   "syy": "2024",
+   "code": "202420",
+   "smtDivCd": "20",
+   "fullNm": "2024-2nd Semester"
+  },
+  {
+   "syy": "2024",
+   "code": "202410",
+   "smtDivCd": "10",
+   "fullNm": "2024-1st Semester"
+  }
+ ]
+}

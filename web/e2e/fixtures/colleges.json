@@ -1,0 +1,84 @@
+{
+ "colleges": [
+  {
+   "code": "s3201",
+   "name": "Graduate School"
+  },
+  {
+   "code": "s3203",
+   "name": "Graduate School of Theology"
+  },
+  {
+   "code": "s3205",
+   "name": "Graduate School of Business"
+  },
+  {
+   "code": "s3206",
+   "name": "Graduate School of Education"
+  },
+  {
+   "code": "s3207",
+   "name": "Graduate School of Public Administration"
+  },
+  {
+   "code": "s3208",
+   "name": "Graduate School of Engineering"
+  },
+  {
+   "code": "s3209",
+   "name": "Graduate School of International Studies"
+  },
+  {
+   "code": "s3211",
+   "name": "Graduate School of Journalism and Mass Communication"
+  },
+  {
+   "code": "s3212",
+   "name": "Graduate School of Law"
+  },
+  {
+   "code": "s32121",
+   "name": "Law School"
+  },
+  {
+   "code": "s3213",
+   "name": "Graduate School of Human Environmental Sciences"
+  },
+  {
+   "code": "s3214",
+   "name": "Graduate School of Economics"
+  },
+  {
+   "code": "s3215",
+   "name": "Graduate School of Information"
+  },
+  {
+   "code": "s3217",
+   "name": "Graduate School of Communication and Arts"
+  },
+  {
+   "code": "s3218",
+   "name": "Graduate School of Social Welfare"
+  },
+  {
+   "code": "s3220",
+   "name": "Graduate School of Health Science and Management"
+  },
+  {
+   "code": "s3224",
+   "name": "Graduate School of Innovative Psychological Science"
+  },
+  {
+   "code": "s3225",
+   "name": "Graduate School of Computing"
+  },
+  {
+   "code": "s3226",
+   "name": "융합보건의료대학원"
+  },
+  {
+   "code": "s3227",
+   "name": "간호전문대학원"
+  }
+ ]
+}

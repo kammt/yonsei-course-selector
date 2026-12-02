@@ -1,0 +1,3872 @@
+{
+ "courses": [
+  {
+   "id": "2026-20-IEE1154-02-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE1154",
+   "section": "02",
+   "lab": "00",
+   "fullCode": "IEE1154-02-00",
+   "name": "KOREAN POPULAR CULTURE AND KOREAN WAVE",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Lee Seung Ah",
+   "timeText": "Tue5,6,7",
+   "roomText": "YHH401",
+   "meetings": [
+    {
+     "day": 1,
+     "periods": [
+      5,
+      6,
+      7
+     ],
+     "start": 780,
+     "end": 950,
+     "room": "YHH401",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00466",
+   "changed": {
+    "time": false,
+    "room": true,
+    "professor": true
+   }
+  },
+  {
+   "id": "2026-20-IEE1170-02-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE1170",
+   "section": "02",
+   "lab": "00",
+   "fullCode": "IEE1170-02-00",
+   "name": "INTERMEDIATE KOREAN WRITING",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "KIM BOYEONG",
+   "timeText": "Tue2,3,Thu1",
+   "roomText": "NMH106",
+   "meetings": [
+    {
+     "day": 1,
+     "periods": [
+      2,
+      3
+     ],
+     "start": 600,
+     "end": 710,
+     "room": "NMH106",
+     "parenthesized": false
+    },
+    {
+     "day": 3,
+     "periods": [
+      1
+     ],
+     "start": 540,
+     "end": 590,
+     "room": "NMH106",
+     "parenthesized": false
+    }
+   ],
+   "notes": "사회혁신",
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00542",
+   "changed": {
+    "time": true,
+    "room": true,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE2060-03-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE2060",
+   "section": "03",
+   "lab": "00",
+   "fullCode": "IEE2060-03-00",
+   "name": "PRINCIPLES OF MARKETING",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Jung Hyeyoon",
+   "timeText": "Tue4/Thu5,6",
+   "roomText": "BYH S113/Pre-recorded lecture(Unable to take other class)",
+   "meetings": [
+    {
+     "day": 1,
+     "periods": [
+      4
+     ],
+     "start": 720,
+     "end": 770,
+     "room": "BYH S113",
+     "parenthesized": false
+    },
+    {
+     "day": 3,
+     "periods": [
+      5,
+      6
+     ],
+     "start": 780,
+     "end": 890,
+     "room": null,
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "On-Off Blended(video recorded)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00441",
+   "changed": {
+    "time": false,
+    "room": true,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3103-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3103",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3103-01-00",
+   "name": "INTRODUCTION TO KOREAN STUDIES",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Han Inhye",
+   "timeText": "Wed5,6,7",
+   "roomText": "BYH S404",
+   "meetings": [
+    {
+     "day": 2,
+     "periods": [
+      5,
+      6,
+      7
+     ],
+     "start": 780,
+     "end": 950,
+     "room": "BYH S404",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00005",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": true
+   }
+  },
+  {
+   "id": "2026-20-IEE3341-07-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3341",
+   "section": "07",
+   "lab": "00",
+   "fullCode": "IEE3341-07-00",
+   "name": "KOREAN (1)",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Kim Je Yeol",
+   "timeText": "Thu4,5,6",
+   "roomText": "NMH215",
+   "meetings": [
+    {
+     "day": 3,
+     "periods": [
+      4,
+      5,
+      6
+     ],
+     "start": 720,
+     "end": 890,
+     "room": "NMH215",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00421",
+   "changed": {
+    "time": false,
+    "room": true,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3341-08-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3341",
+   "section": "08",
+   "lab": "00",
+   "fullCode": "IEE3341-08-00",
+   "name": "KOREAN (1)",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "WOO BOEUI",
+   "timeText": "Tue8,9,10",
+   "roomText": "NMHB215",
+   "meetings": [
+    {
+     "day": 1,
+     "periods": [
+      8,
+      9,
+      10
+     ],
+     "start": 960,
+     "end": 1130,
+     "room": "NMHB215",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00421",
+   "changed": {
+    "time": false,
+    "room": true,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3600-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3600",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3600-01-00",
+   "name": "MODERN AND CONTEMPORARY KOREAN ART",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Pak Taylor",
+   "timeText": "Tue8,9,10",
+   "roomText": "BYH S208",
+   "meetings": [
+    {
+     "day": 1,
+     "periods": [
+      8,
+      9,
+      10
+     ],
+     "start": 960,
+     "end": 1130,
+     "room": "BYH S208",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00531",
+   "changed": {
+    "time": false,
+    "room": true,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3597-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3597",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3597-01-00",
+   "name": "ARTS OF ASIA",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Pak Taylor",
+   "timeText": "Fri7,8,9",
+   "roomText": "Pre-recorded lecture(Unable to take other class)",
+   "meetings": [
+    {
+     "day": 4,
+     "periods": [
+      7,
+      8,
+      9
+     ],
+     "start": 900,
+     "end": 1070,
+     "room": null,
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Online(video recorded)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00528",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3329-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3329",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3329-01-00",
+   "name": "BRAIN, COGNITION AND DAILY LIFE",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "SHIN EUNSAM",
+   "timeText": "Mon5,6,Wed6",
+   "roomText": "BYH S113",
+   "meetings": [
+    {
+     "day": 0,
+     "periods": [
+      5,
+      6
+     ],
+     "start": 780,
+     "end": 890,
+     "room": "BYH S113",
+     "parenthesized": false
+    },
+    {
+     "day": 2,
+     "periods": [
+      6
+     ],
+     "start": 840,
+     "end": 890,
+     "room": "BYH S113",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00396",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE2084-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE2084",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE2084-01-00",
+   "name": "KOREAN FOOD AND CULTURE",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Park Joon-Sung",
+   "timeText": "Mon7,8,Wed8",
+   "roomText": "BYH S208",
+   "meetings": [
+    {
+     "day": 0,
+     "periods": [
+      7,
+      8
+     ],
+     "start": 900,
+     "end": 1010,
+     "room": "BYH S208",
+     "parenthesized": false
+    },
+    {
+     "day": 2,
+     "periods": [
+      8
+     ],
+     "start": 960,
+     "end": 1010,
+     "room": "BYH S208",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00489",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3149-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3149",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3149-01-00",
+   "name": "PHILOSOPHY IN EAST ASIAN LITERATURE",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "CHUNG Jin-bae",
+   "timeText": "Wed5/Fri5,6",
+   "roomText": "Pre-recorded lecture(Unable to take other class)/BYH S113",
+   "meetings": [
+    {
+     "day": 2,
+     "periods": [
+      5
+     ],
+     "start": 780,
+     "end": 830,
+     "room": null,
+     "parenthesized": false
+    },
+    {
+     "day": 4,
+     "periods": [
+      5,
+      6
+     ],
+     "start": 780,
+     "end": 890,
+     "room": "BYH S113",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "On-Off Blended(video recorded)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00078",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3341-06-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3341",
+   "section": "06",
+   "lab": "00",
+   "fullCode": "IEE3341-06-00",
+   "name": "KOREAN (1)",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Kim Seunghee",
+   "timeText": "Mon5,6,Wed6",
+   "roomText": "LeeYounJae505",
+   "meetings": [
+    {
+     "day": 0,
+     "periods": [
+      5,
+      6
+     ],
+     "start": 780,
+     "end": 890,
+     "room": "LeeYounJae505",
+     "parenthesized": false
+    },
+    {
+     "day": 2,
+     "periods": [
+      6
+     ],
+     "start": 840,
+     "end": 890,
+     "room": "LeeYounJae505",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00421",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE1170-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE1170",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE1170-01-00",
+   "name": "INTERMEDIATE KOREAN WRITING",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Lee Yunjin",
+   "timeText": "Wed3,Fri3,4",
+   "roomText": "LeeYounJae505",
+   "meetings": [
+    {
+     "day": 2,
+     "periods": [
+      3
+     ],
+     "start": 660,
+     "end": 710,
+     "room": "LeeYounJae505",
+     "parenthesized": false
+    },
+    {
+     "day": 4,
+     "periods": [
+      3,
+      4
+     ],
+     "start": 660,
+     "end": 770,
+     "room": "LeeYounJae505",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00542",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3316-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3316",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3316-01-00",
+   "name": "EARLY MODERN KOREA AND ITS HISTORICAL SITES IN SEOUL",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Kim Sung Hae Jane",
+   "timeText": "Mon7,8,Wed8",
+   "roomText": "BYH S404",
+   "meetings": [
+    {
+     "day": 0,
+     "periods": [
+      7,
+      8
+     ],
+     "start": 900,
+     "end": 1010,
+     "room": "BYH S404",
+     "parenthesized": false
+    },
+    {
+     "day": 2,
+     "periods": [
+      8
+     ],
+     "start": 960,
+     "end": 1010,
+     "room": "BYH S404",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00369",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE2060-02-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE2060",
+   "section": "02",
+   "lab": "00",
+   "fullCode": "IEE2060-02-00",
+   "name": "PRINCIPLES OF MARKETING",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Lim Dongjin",
+   "timeText": "Wed9/Fri9,10",
+   "roomText": "Realtime online lecture/Pre-recorded lecture(Unable to take other class)",
+   "meetings": [
+    {
+     "day": 2,
+     "periods": [
+      9
+     ],
+     "start": 1020,
+     "end": 1070,
+     "room": "Realtime online lecture",
+     "parenthesized": false
+    },
+    {
+     "day": 4,
+     "periods": [
+      9,
+      10
+     ],
+     "start": 1020,
+     "end": 1130,
+     "room": null,
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Online(video recorded & real-time)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00441",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE2028-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE2028",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE2028-01-00",
+   "name": "INTRODUCTION TO COMPUTER GRAPHICS",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "kim hyunjung",
+   "timeText": "Wed8,9,10",
+   "roomText": "BYH S108",
+   "meetings": [
+    {
+     "day": 2,
+     "periods": [
+      8,
+      9,
+      10
+     ],
+     "start": 960,
+     "end": 1130,
+     "room": "BYH S108",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00308",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3317-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3317",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3317-01-00",
+   "name": "MEDIA COMMUNICATION IN KOREA",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Park Namkee",
+   "timeText": "Tue5,6,Thu4",
+   "roomText": "NMH104",
+   "meetings": [
+    {
+     "day": 1,
+     "periods": [
+      5,
+      6
+     ],
+     "start": 780,
+     "end": 890,
+     "room": "NMH104",
+     "parenthesized": false
+    },
+    {
+     "day": 3,
+     "periods": [
+      4
+     ],
+     "start": 720,
+     "end": 770,
+     "room": "NMH104",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00370",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3341-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3341",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3341-01-00",
+   "name": "KOREAN (1)",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "KIM DONGSOOK",
+   "timeText": "Tue1,Thu2,3",
+   "roomText": "LeeYounJae505",
+   "meetings": [
+    {
+     "day": 1,
+     "periods": [
+      1
+     ],
+     "start": 540,
+     "end": 590,
+     "room": "LeeYounJae505",
+     "parenthesized": false
+    },
+    {
+     "day": 3,
+     "periods": [
+      2,
+      3
+     ],
+     "start": 600,
+     "end": 710,
+     "room": "LeeYounJae505",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00421",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3220-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3220",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3220-01-00",
+   "name": "TOPICS ON KOREAN LANGUAGE AND CULTURE",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Jo Insook",
+   "timeText": "Mon7,8,9",
+   "roomText": "NMH104",
+   "meetings": [
+    {
+     "day": 0,
+     "periods": [
+      7,
+      8,
+      9
+     ],
+     "start": 900,
+     "end": 1070,
+     "room": "NMH104",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00212",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3371-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3371",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3371-01-00",
+   "name": "UNDERSTANDING K-POP",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Kim Jungwon",
+   "timeText": "Tue1,Thu2,3",
+   "roomText": "BYH S113",
+   "meetings": [
+    {
+     "day": 1,
+     "periods": [
+      1
+     ],
+     "start": 540,
+     "end": 590,
+     "room": "BYH S113",
+     "parenthesized": false
+    },
+    {
+     "day": 3,
+     "periods": [
+      2,
+      3
+     ],
+     "start": 600,
+     "end": 710,
+     "room": "BYH S113",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00497",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE2060-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE2060",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE2060-01-00",
+   "name": "PRINCIPLES OF MARKETING",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "KIM KYUNGHEE",
+   "timeText": "Mon7,8,9",
+   "roomText": "BYH S408",
+   "meetings": [
+    {
+     "day": 0,
+     "periods": [
+      7,
+      8,
+      9
+     ],
+     "start": 900,
+     "end": 1070,
+     "room": "BYH S408",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00441",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3131-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3131",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3131-01-00",
+   "name": "POLITICS AND SOCIETY OF NORTH KOREA",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Lee Jeong Ho",
+   "timeText": "Tue8,9,10",
+   "roomText": "BYH S113",
+   "meetings": [
+    {
+     "day": 1,
+     "periods": [
+      8,
+      9,
+      10
+     ],
+     "start": 960,
+     "end": 1130,
+     "room": "BYH S113",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00054",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3596-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3596",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3596-01-00",
+   "name": "YONSEI SPIRIT AND KOREA",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Chung Yong Han",
+   "timeText": "Wed7,8,9",
+   "roomText": "Wonilhan Hall 101",
+   "meetings": [
+    {
+     "day": 2,
+     "periods": [
+      7,
+      8,
+      9
+     ],
+     "start": 900,
+     "end": 1070,
+     "room": "Wonilhan Hall 101",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00524",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE1175-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE1175",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE1175-01-00",
+   "name": "INTERNATIONAL AND COMPARATIVE LAW",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Hong KiWon",
+   "timeText": "Thu7,8,9",
+   "roomText": "NMH104",
+   "meetings": [
+    {
+     "day": 3,
+     "periods": [
+      7,
+      8,
+      9
+     ],
+     "start": 900,
+     "end": 1070,
+     "room": "NMH104",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00546",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3579-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3579",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3579-01-00",
+   "name": "INTERNATIONAL POLITICS OF THE KOREAN PENINSULA",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Bong Youngshik",
+   "timeText": "Wed1,2,3",
+   "roomText": "BYH S608",
+   "meetings": [
+    {
+     "day": 2,
+     "periods": [
+      1,
+      2,
+      3
+     ],
+     "start": 540,
+     "end": 710,
+     "room": "BYH S608",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00467",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3341-03-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3341",
+   "section": "03",
+   "lab": "00",
+   "fullCode": "IEE3341-03-00",
+   "name": "KOREAN (1)",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "KIM DONGSOOK",
+   "timeText": "Tue5,6,Thu4",
+   "roomText": "LeeYounJae505",
+   "meetings": [
+    {
+     "day": 1,
+     "periods": [
+      5,
+      6
+     ],
+     "start": 780,
+     "end": 890,
+     "room": "LeeYounJae505",
+     "parenthesized": false
+    },
+    {
+     "day": 3,
+     "periods": [
+      4
+     ],
+     "start": 720,
+     "end": 770,
+     "room": "LeeYounJae505",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00421",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3326-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3326",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3326-01-00",
+   "name": "KOREA-US RELATIONS",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "LEE BYUNG JAE",
+   "timeText": "Mon1,2/Wed2",
+   "roomText": "Realtime online lecture/Pre-recorded lecture(Unable to take other class)",
+   "meetings": [
+    {
+     "day": 0,
+     "periods": [
+      1,
+      2
+     ],
+     "start": 540,
+     "end": 650,
+     "room": "Realtime online lecture",
+     "parenthesized": false
+    },
+    {
+     "day": 2,
+     "periods": [
+      2
+     ],
+     "start": 600,
+     "end": 650,
+     "room": null,
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Online(video recorded & real-time)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00392",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3371-04-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3371",
+   "section": "04",
+   "lab": "00",
+   "fullCode": "IEE3371-04-00",
+   "name": "UNDERSTANDING K-POP",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Lee Jung Yup",
+   "timeText": "Wed5/Fri5,6",
+   "roomText": "NMH104/Pre-recorded lecture(Unable to take other class)",
+   "meetings": [
+    {
+     "day": 2,
+     "periods": [
+      5
+     ],
+     "start": 780,
+     "end": 830,
+     "room": "NMH104",
+     "parenthesized": false
+    },
+    {
+     "day": 4,
+     "periods": [
+      5,
+      6
+     ],
+     "start": 780,
+     "end": 890,
+     "room": null,
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "On-Off Blended(video recorded)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00497",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3121-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3121",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3121-01-00",
+   "name": "TRADITIONAL KOREAN SOCIETY & MODERNIZATION",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "JUNG Dan Bee",
+   "timeText": "Wed8,9,10",
+   "roomText": "BYH S113",
+   "meetings": [
+    {
+     "day": 2,
+     "periods": [
+      8,
+      9,
+      10
+     ],
+     "start": 960,
+     "end": 1130,
+     "room": "BYH S113",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00042",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3581-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3581",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3581-01-00",
+   "name": "ECOLOGY OF HUMAN DEVELOPMENT",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "KWON YOUNG IN",
+   "timeText": "Tue2,3,Thu1",
+   "roomText": "BYH N613",
+   "meetings": [
+    {
+     "day": 1,
+     "periods": [
+      2,
+      3
+     ],
+     "start": 600,
+     "end": 710,
+     "room": "BYH N613",
+     "parenthesized": false
+    },
+    {
+     "day": 3,
+     "periods": [
+      1
+     ],
+     "start": 540,
+     "end": 590,
+     "room": "BYH N613",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00469",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3583-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3583",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3583-01-00",
+   "name": "SOCIETY AND HUMAN BEHAVIOR",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Hong Jinhee",
+   "timeText": "Tue1/Thu2,3",
+   "roomText": "NMH104/Pre-recorded lecture(Unable to take other class)",
+   "meetings": [
+    {
+     "day": 1,
+     "periods": [
+      1
+     ],
+     "start": 540,
+     "end": 590,
+     "room": "NMH104",
+     "parenthesized": false
+    },
+    {
+     "day": 3,
+     "periods": [
+      2,
+      3
+     ],
+     "start": 600,
+     "end": 710,
+     "room": null,
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "On-Off Blended(video recorded)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00470",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3583-02-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3583",
+   "section": "02",
+   "lab": "00",
+   "fullCode": "IEE3583-02-00",
+   "name": "SOCIETY AND HUMAN BEHAVIOR",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Hong Jinhee",
+   "timeText": "Tue4/Thu5,6",
+   "roomText": "NMH104/Pre-recorded lecture(Unable to take other class)",
+   "meetings": [
+    {
+     "day": 1,
+     "periods": [
+      4
+     ],
+     "start": 720,
+     "end": 770,
+     "room": "NMH104",
+     "parenthesized": false
+    },
+    {
+     "day": 3,
+     "periods": [
+      5,
+      6
+     ],
+     "start": 780,
+     "end": 890,
+     "room": null,
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "On-Off Blended(video recorded)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00470",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3300-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3300",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3300-01-00",
+   "name": "CONTEMPORARY KOREAN CINEMA AND SOCIETY",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Min Hyunjun",
+   "timeText": "Thu8,9,10",
+   "roomText": "Realtime online lecture",
+   "meetings": [
+    {
+     "day": 3,
+     "periods": [
+      8,
+      9,
+      10
+     ],
+     "start": 960,
+     "end": 1130,
+     "room": "Realtime online lecture",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Online(real-time)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00328",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE1154-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE1154",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE1154-01-00",
+   "name": "KOREAN POPULAR CULTURE AND KOREAN WAVE",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Kim Jungwon",
+   "timeText": "Mon3,4,Wed4",
+   "roomText": "Realtime online lecture",
+   "meetings": [
+    {
+     "day": 0,
+     "periods": [
+      3,
+      4
+     ],
+     "start": 660,
+     "end": 770,
+     "room": "Realtime online lecture",
+     "parenthesized": false
+    },
+    {
+     "day": 2,
+     "periods": [
+      4
+     ],
+     "start": 720,
+     "end": 770,
+     "room": "Realtime online lecture",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Online(real-time)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00466",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3300-02-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3300",
+   "section": "02",
+   "lab": "00",
+   "fullCode": "IEE3300-02-00",
+   "name": "CONTEMPORARY KOREAN CINEMA AND SOCIETY",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Min Hyunjun",
+   "timeText": "Tue7,8,9",
+   "roomText": "NMH104",
+   "meetings": [
+    {
+     "day": 1,
+     "periods": [
+      7,
+      8,
+      9
+     ],
+     "start": 900,
+     "end": 1070,
+     "room": "NMH104",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00328",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE2056-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE2056",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE2056-01-00",
+   "name": "CONTEMPORARY KOREAN HISTORY, CULTURE AND RELIGION",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Shin Jeeyoung",
+   "timeText": "Tue1/Thu2,3",
+   "roomText": "Pre-recorded lecture(Unable to take other class)/NMH104",
+   "meetings": [
+    {
+     "day": 1,
+     "periods": [
+      1
+     ],
+     "start": 540,
+     "end": 590,
+     "room": null,
+     "parenthesized": false
+    },
+    {
+     "day": 3,
+     "periods": [
+      2,
+      3
+     ],
+     "start": 600,
+     "end": 710,
+     "room": "NMH104",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "On-Off Blended(video recorded)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00424",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE2021-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE2021",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE2021-01-00",
+   "name": "KOREAN TRADITIONAL MUSIC AND CULTURE",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "SHIM SANGYOON",
+   "timeText": "Thu4,5,6",
+   "roomText": "Realtime online lecture",
+   "meetings": [
+    {
+     "day": 3,
+     "periods": [
+      4,
+      5,
+      6
+     ],
+     "start": 720,
+     "end": 890,
+     "room": "Realtime online lecture",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Online(real-time)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00273",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3108-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3108",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3108-01-00",
+   "name": "MODERN KOREAN HISTORY",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Son Cheolbae",
+   "timeText": "Mon5,6/Wed6",
+   "roomText": "Pre-recorded lecture(Unable to take other class)/Realtime online lecture",
+   "meetings": [
+    {
+     "day": 0,
+     "periods": [
+      5,
+      6
+     ],
+     "start": 780,
+     "end": 890,
+     "room": null,
+     "parenthesized": false
+    },
+    {
+     "day": 2,
+     "periods": [
+      6
+     ],
+     "start": 840,
+     "end": 890,
+     "room": "Realtime online lecture",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Online(video recorded & real-time)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00019",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE1101-02-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE1101",
+   "section": "02",
+   "lab": "00",
+   "fullCode": "IEE1101-02-00",
+   "name": "BEGINNING KOREAN WRITING",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "KIM BOYEONG",
+   "timeText": "Mon3,4,Wed4",
+   "roomText": "NMH107",
+   "meetings": [
+    {
+     "day": 0,
+     "periods": [
+      3,
+      4
+     ],
+     "start": 660,
+     "end": 770,
+     "room": "NMH107",
+     "parenthesized": false
+    },
+    {
+     "day": 2,
+     "periods": [
+      4
+     ],
+     "start": 720,
+     "end": 770,
+     "room": "NMH107",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00296",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3372-02-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3372",
+   "section": "02",
+   "lab": "00",
+   "fullCode": "IEE3372-02-00",
+   "name": "UNDERSTANDING OF DIGITAL MEDIA",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "KIM SOOCHUL",
+   "timeText": "Wed3/Fri3,4",
+   "roomText": "BYH S404/Pre-recorded lecture(Unable to take other class)",
+   "meetings": [
+    {
+     "day": 2,
+     "periods": [
+      3
+     ],
+     "start": 660,
+     "end": 710,
+     "room": "BYH S404",
+     "parenthesized": false
+    },
+    {
+     "day": 4,
+     "periods": [
+      3,
+      4
+     ],
+     "start": 660,
+     "end": 770,
+     "room": null,
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "On-Off Blended(video recorded)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00498",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3116-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3116",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3116-01-00",
+   "name": "INTRODUCTION TO KOREAN PHILOSOPHY",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "CHANG WON SUK",
+   "timeText": "Fri1,2,3",
+   "roomText": "NMH104",
+   "meetings": [
+    {
+     "day": 4,
+     "periods": [
+      1,
+      2,
+      3
+     ],
+     "start": 540,
+     "end": 710,
+     "room": "NMH104",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00035",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3328-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3328",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3328-01-00",
+   "name": "INTERNATIONAL BUSINESS COMMUNICATION",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Lim Dongjin",
+   "timeText": "Wed5/Fri5,6",
+   "roomText": "Realtime online lecture/Pre-recorded lecture(Unable to take other class)",
+   "meetings": [
+    {
+     "day": 2,
+     "periods": [
+      5
+     ],
+     "start": 780,
+     "end": 830,
+     "room": "Realtime online lecture",
+     "parenthesized": false
+    },
+    {
+     "day": 4,
+     "periods": [
+      5,
+      6
+     ],
+     "start": 780,
+     "end": 890,
+     "room": null,
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Online(video recorded & real-time)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00394",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3372-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3372",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3372-01-00",
+   "name": "UNDERSTANDING OF DIGITAL MEDIA",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Lim Dongjin",
+   "timeText": "Wed7/Fri7,8",
+   "roomText": "Realtime online lecture/Pre-recorded lecture(Unable to take other class)",
+   "meetings": [
+    {
+     "day": 2,
+     "periods": [
+      7
+     ],
+     "start": 900,
+     "end": 950,
+     "room": "Realtime online lecture",
+     "parenthesized": false
+    },
+    {
+     "day": 4,
+     "periods": [
+      7,
+      8
+     ],
+     "start": 900,
+     "end": 1010,
+     "room": null,
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Online(video recorded & real-time)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00498",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3107-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3107",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3107-01-00",
+   "name": "PRE-MODERN KOREAN HISTORY",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Son Cheolbae",
+   "timeText": "Mon3,4/Wed4",
+   "roomText": "Pre-recorded lecture(Unable to take other class)/Realtime online lecture",
+   "meetings": [
+    {
+     "day": 0,
+     "periods": [
+      3,
+      4
+     ],
+     "start": 660,
+     "end": 770,
+     "room": null,
+     "parenthesized": false
+    },
+    {
+     "day": 2,
+     "periods": [
+      4
+     ],
+     "start": 720,
+     "end": 770,
+     "room": "Realtime online lecture",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Online(video recorded & real-time)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00016",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3315-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3315",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE3315-01-00",
+   "name": "LAW AND JUSTICE",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Hong KiWon",
+   "timeText": "Mon7,8,9",
+   "roomText": "BYH S113",
+   "meetings": [
+    {
+     "day": 0,
+     "periods": [
+      7,
+      8,
+      9
+     ],
+     "start": 900,
+     "end": 1070,
+     "room": "BYH S113",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00360",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE2083-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE2083",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE2083-01-00",
+   "name": "KOREAN ART HISTORY",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "KIM JUNG HUI",
+   "timeText": "Wed7,8,9",
+   "roomText": "NMH104",
+   "meetings": [
+    {
+     "day": 2,
+     "periods": [
+      7,
+      8,
+      9
+     ],
+     "start": 900,
+     "end": 1070,
+     "room": "NMH104",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00488",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3341-02-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3341",
+   "section": "02",
+   "lab": "00",
+   "fullCode": "IEE3341-02-00",
+   "name": "KOREAN (1)",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "KIM DONGSOOK",
+   "timeText": "Tue2,3,Thu1",
+   "roomText": "LeeYounJae505",
+   "meetings": [
+    {
+     "day": 1,
+     "periods": [
+      2,
+      3
+     ],
+     "start": 600,
+     "end": 710,
+     "room": "LeeYounJae505",
+     "parenthesized": false
+    },
+    {
+     "day": 3,
+     "periods": [
+      1
+     ],
+     "start": 540,
+     "end": 590,
+     "room": "LeeYounJae505",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00421",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE1101-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE1101",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE1101-01-00",
+   "name": "BEGINNING KOREAN WRITING",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Lee Yunjin",
+   "timeText": "Wed2,Fri1,2",
+   "roomText": "LeeYounJae505",
+   "meetings": [
+    {
+     "day": 2,
+     "periods": [
+      2
+     ],
+     "start": 600,
+     "end": 650,
+     "room": "LeeYounJae505",
+     "parenthesized": false
+    },
+    {
+     "day": 4,
+     "periods": [
+      1,
+      2
+     ],
+     "start": 540,
+     "end": 650,
+     "room": "LeeYounJae505",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00296",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3317-02-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3317",
+   "section": "02",
+   "lab": "00",
+   "fullCode": "IEE3317-02-00",
+   "name": "MEDIA COMMUNICATION IN KOREA",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Lee Jung Yup",
+   "timeText": "Wed3/Fri3,4",
+   "roomText": "NMH104/Pre-recorded lecture(Unable to take other class)",
+   "meetings": [
+    {
+     "day": 2,
+     "periods": [
+      3
+     ],
+     "start": 660,
+     "end": 710,
+     "room": "NMH104",
+     "parenthesized": false
+    },
+    {
+     "day": 4,
+     "periods": [
+      3,
+      4
+     ],
+     "start": 660,
+     "end": 770,
+     "room": null,
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "On-Off Blended(video recorded)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00370",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE1063-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE1063",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE1063-01-00",
+   "name": "INTRO TO PSYCHOLOGY",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Yoon Sun Young",
+   "timeText": "Wed3,Fri3,4",
+   "roomText": "BYH S113",
+   "meetings": [
+    {
+     "day": 2,
+     "periods": [
+      3
+     ],
+     "start": 660,
+     "end": 710,
+     "room": "BYH S113",
+     "parenthesized": false
+    },
+    {
+     "day": 4,
+     "periods": [
+      3,
+      4
+     ],
+     "start": 660,
+     "end": 770,
+     "room": "BYH S113",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00507",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE2116-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE2116",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE2116-01-00",
+   "name": "MODERN KOREAN HISTORY THROUGH FILM",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "1",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "1"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Shin Jeeyoung",
+   "timeText": "Tue7,Thu8,9",
+   "roomText": "NMHB103",
+   "meetings": [
+    {
+     "day": 1,
+     "periods": [
+      7
+     ],
+     "start": 900,
+     "end": 950,
+     "room": "NMHB103",
+     "parenthesized": false
+    },
+    {
+     "day": 3,
+     "periods": [
+      8,
+      9
+     ],
+     "start": 960,
+     "end": 1070,
+     "room": "NMHB103",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00580",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3372-03-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3372",
+   "section": "03",
+   "lab": "00",
+   "fullCode": "IEE3372-03-00",
+   "name": "UNDERSTANDING OF DIGITAL MEDIA",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Lee Jung Yup",
+   "timeText": "Mon3,4/Wed4",
+   "roomText": "Pre-recorded lecture(Unable to take other class)/NMH104",
+   "meetings": [
+    {
+     "day": 0,
+     "periods": [
+      3,
+      4
+     ],
+     "start": 660,
+     "end": 770,
+     "room": null,
+     "parenthesized": false
+    },
+    {
+     "day": 2,
+     "periods": [
+      4
+     ],
+     "start": 720,
+     "end": 770,
+     "room": "NMH104",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "On-Off Blended(video recorded)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00498",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE1171-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE1171",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE1171-01-00",
+   "name": "SOCIAL AND EMOTIONAL MIND",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "SHIN EUNSAM",
+   "timeText": "Tue5,6,Thu4",
+   "roomText": "BYH S113",
+   "meetings": [
+    {
+     "day": 1,
+     "periods": [
+      5,
+      6
+     ],
+     "start": 780,
+     "end": 890,
+     "room": "BYH S113",
+     "parenthesized": false
+    },
+    {
+     "day": 3,
+     "periods": [
+      4
+     ],
+     "start": 720,
+     "end": 770,
+     "room": "BYH S113",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00541",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE2083-02-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE2083",
+   "section": "02",
+   "lab": "00",
+   "fullCode": "IEE2083-02-00",
+   "name": "KOREAN ART HISTORY",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Pak Taylor",
+   "timeText": "Fri4,5,6",
+   "roomText": "Pre-recorded lecture(Unable to take other class)",
+   "meetings": [
+    {
+     "day": 4,
+     "periods": [
+      4,
+      5,
+      6
+     ],
+     "start": 720,
+     "end": 890,
+     "room": null,
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Online(video recorded)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00488",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3371-02-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3371",
+   "section": "02",
+   "lab": "00",
+   "fullCode": "IEE3371-02-00",
+   "name": "UNDERSTANDING K-POP",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Park Jieun",
+   "timeText": "Mon7/Mon8,9",
+   "roomText": "Realtime online lecture/Pre-recorded lecture(Unable to take other class)",
+   "meetings": [
+    {
+     "day": 0,
+     "periods": [
+      7
+     ],
+     "start": 900,
+     "end": 950,
+     "room": "Realtime online lecture",
+     "parenthesized": false
+    },
+    {
+     "day": 0,
+     "periods": [
+      8,
+      9
+     ],
+     "start": 960,
+     "end": 1070,
+     "room": null,
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Online(video recorded & real-time)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00497",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE1171-02-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE1171",
+   "section": "02",
+   "lab": "00",
+   "fullCode": "IEE1171-02-00",
+   "name": "SOCIAL AND EMOTIONAL MIND",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": null,
+   "professor": "KIM JASMYN",
+   "timeText": "Fri7,8,9",
+   "roomText": "BYH S113",
+   "meetings": [
+    {
+     "day": 4,
+     "periods": [
+      7,
+      8,
+      9
+     ],
+     "start": 900,
+     "end": 1070,
+     "room": "BYH S113",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00541",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3371-03-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3371",
+   "section": "03",
+   "lab": "00",
+   "fullCode": "IEE3371-03-00",
+   "name": "UNDERSTANDING K-POP",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Park Jieun",
+   "timeText": "Wed1/Fri1,2",
+   "roomText": "NMH104/Pre-recorded lecture(Unable to take other class)",
+   "meetings": [
+    {
+     "day": 2,
+     "periods": [
+      1
+     ],
+     "start": 540,
+     "end": 590,
+     "room": "NMH104",
+     "parenthesized": false
+    },
+    {
+     "day": 4,
+     "periods": [
+      1,
+      2
+     ],
+     "start": 540,
+     "end": 650,
+     "room": null,
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "On-Off Blended(video recorded)",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00497",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3341-05-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3341",
+   "section": "05",
+   "lab": "00",
+   "fullCode": "IEE3341-05-00",
+   "name": "KOREAN (1)",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Kim Seunghee",
+   "timeText": "Mon3,4,Wed4",
+   "roomText": "LeeYounJae505",
+   "meetings": [
+    {
+     "day": 0,
+     "periods": [
+      3,
+      4
+     ],
+     "start": 660,
+     "end": 770,
+     "room": "LeeYounJae505",
+     "parenthesized": false
+    },
+    {
+     "day": 2,
+     "periods": [
+      4
+     ],
+     "start": 720,
+     "end": 770,
+     "room": "LeeYounJae505",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00421",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE1176-01-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE1176",
+   "section": "01",
+   "lab": "00",
+   "fullCode": "IEE1176-01-00",
+   "name": "VISUAL LITERACY",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Chon Erin",
+   "timeText": "Thu4,5,6",
+   "roomText": "BYH N613",
+   "meetings": [
+    {
+     "day": 3,
+     "periods": [
+      4,
+      5,
+      6
+     ],
+     "start": 720,
+     "end": 890,
+     "room": "BYH N613",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00567",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  },
+  {
+   "id": "2026-20-IEE3341-04-00",
+   "year": "2026",
+   "semester": "20",
+   "termName": "2026-2nd Semester",
+   "sysinst": "H1",
+   "category": "s1",
+   "code": "IEE3341",
+   "section": "04",
+   "lab": "00",
+   "fullCode": "IEE3341-04-00",
+   "name": "KOREAN (1)",
+   "subtitle": null,
+   "department": "Study Abroad Course Undergraduate",
+   "departmentCode": "4001",
+   "courseType": "Electives",
+   "grade": "0",
+   "listings": [
+    {
+     "departmentCode": "4001",
+     "department": "Study Abroad Course Undergraduate",
+     "courseType": "Electives",
+     "grade": "0"
+    }
+   ],
+   "campus": "Sinchon Campus",
+   "credits": 3,
+   "hours": 3,
+   "professor": "Kim Seunghee",
+   "timeText": "Wed7,8,9",
+   "roomText": "LeeYounJae505",
+   "meetings": [
+    {
+     "day": 2,
+     "periods": [
+      7,
+      8,
+      9
+     ],
+     "start": 900,
+     "end": 1070,
+     "room": "LeeYounJae505",
+     "parenthesized": false
+    }
+   ],
+   "notes": null,
+   "language": "English",
+   "exchangeEligible": true,
+   "evaluation": "Absolute evaluation",
+   "delivery": "Offline",
+   "session": "Semester",
+   "cancelled": false,
+   "equivalentCode": "S00421",
+   "changed": {
+    "time": false,
+    "room": false,
+    "professor": false
+   }
+  }
+ ],
+ "truncated": false,
+ "fetchedAt": "2026-12-01T13:05:00.000Z",
+ "fromCache": false,
+ "upstreamRequests": 4
+}

@@ -1,0 +1,60 @@
+{
+ "dsHyDivCd": [
+  {
+   "osysCmmnCdVal": null,
+   "code": "%",
+   "remrk": null,
+   "useYn": "1",
+   "abnm": null,
+   "fullNm": "whole grade"
+  },
+  {
+   "osysCmmnCdVal": null,
+   "code": "1",
+   "remrk": null,
+   "useYn": "1",
+   "abnm": null,
+   "fullNm": "1 grade"
+  },
+  {
+   "osysCmmnCdVal": null,
+   "code": "2",
+   "remrk": null,
+   "useYn": "1",
+   "abnm": null,
+   "fullNm": "2nd grade"
+  },
+  {
+   "osysCmmnCdVal": null,
+   "code": "3",
+   "remrk": null,
+   "useYn": "1",
+   "abnm": null,
+   "fullNm": "3rd grade"
+  },
+  {
+   "osysCmmnCdVal": null,
+   "code": "4",
+   "remrk": null,
+   "useYn": "1",
+   "abnm": null,
+   "fullNm": "4th grade"
+  },
+  {
+   "osysCmmnCdVal": null,
+   "code": "5",
+   "remrk": null,
+   "useYn": "1",
+   "abnm": null,
+   "fullNm": "5th grade"
+  },
+  {
+   "osysCmmnCdVal": null,
+   "code": "6",
+   "remrk": null,
+   "useYn": "1",
+   "abnm": null,
+   "fullNm": "6th grade"
+  }
+ ]
+}

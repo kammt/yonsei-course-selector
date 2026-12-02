@@ -1,0 +1,79 @@
+{
+ "rows": [
+  {
+   "rank": 0,
+   "mileage": 12,
+   "major": "Y(Y)",
+   "appliedCourses": 5,
+   "graduating": "N",
+   "firstTime": "Y",
+   "totalCreditsRatio": 0.9126,
+   "lastTermCreditsRatio": 1,
+   "totalCredits": "115/126",
+   "lastTermCredits": "18/18",
+   "grade": "4",
+   "enrolled": "Y",
+   "remark": "*"
+  },
+  {
+   "rank": 1,
+   "mileage": 23,
+   "major": "Y(Y)",
+   "appliedCourses": 6,
+   "graduating": "N",
+   "firstTime": "Y",
+   "totalCreditsRatio": 0.4801,
+   "lastTermCreditsRatio": 1,
+   "totalCredits": "60.5/126",
+   "lastTermCredits": "18.5/18",
+   "grade": "4",
+   "enrolled": "Y",
+   "remark": null
+  },
+  {
+   "rank": 2,
+   "mileage": 15,
+   "major": "Y(Y)",
+   "appliedCourses": 6,
+   "graduating": "Y",
+   "firstTime": "Y",
+   "totalCreditsRatio": 0.873,
+   "lastTermCreditsRatio": 1,
+   "totalCredits": "110/126",
+   "lastTermCredits": "18/18",
+   "grade": "4",
+   "enrolled": "Y",
+   "remark": null
+  },
+  {
+   "rank": 3,
+   "mileage": 15,
+   "major": "Y(Y)",
+   "appliedCourses": 6,
+   "graduating": "N",
+   "firstTime": "Y",
+   "totalCreditsRatio": 0.3809,
+   "lastTermCreditsRatio": 0.8611,
+   "totalCredits": "48/126",
+   "lastTermCredits": "15.5/18",
+   "grade": "2",
+   "enrolled": "Y",
+   "remark": null
+  },
+  {
+   "rank": 4,
+   "mileage": 14,
+   "major": "Y(Y)",
+   "appliedCourses": 6,
+   "graduating": "N",
+   "firstTime": "Y",
+   "totalCreditsRatio": 0.4087,
+   "lastTermCreditsRatio": 1,
+   "totalCredits": "51.5/126",
+   "lastTermCredits": "18.5/18",
+   "grade": "2",
+   "enrolled": "Y",
+   "remark": null
+  }
+ ]
+}

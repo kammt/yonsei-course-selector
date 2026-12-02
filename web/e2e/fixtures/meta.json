@@ -1,0 +1,123 @@
+{
+ "defaultTerm": {
+  "year": "2027",
+  "semester": "10"
+ },
+ "semesters": [
+  {
+   "code": "10",
+   "name": "1st Semester"
+  },
+  {
+   "code": "11",
+   "name": "Summer Semester"
+  },
+  {
+   "code": "20",
+   "name": "2nd Semester"
+  },
+  {
+   "code": "21",
+   "name": "Winter Semester"
+  }
+ ],
+ "grades": [
+  {
+   "code": "%",
+   "name": "whole grade"
+  },
+  {
+   "code": "1",
+   "name": "1 grade"
+  },
+  {
+   "code": "2",
+   "name": "2nd grade"
+  },
+  {
+   "code": "3",
+   "name": "3rd grade"
+  },
+  {
+   "code": "4",
+   "name": "4th grade"
+  },
+  {
+   "code": "5",
+   "name": "5th grade"
+  },
+  {
+   "code": "6",
+   "name": "6th grade"
+  }
+ ],
+ "credits": [
+  {
+   "code": "%",
+   "name": "full credit"
+  },
+  {
+   "code": "1",
+   "name": "1 credit"
+  },
+  {
+   "code": "2",
+   "name": "2 credit"
+  },
+  {
+   "code": "3",
+   "name": "3 credit"
+  },
+  {
+   "code": "*",
+   "name": "other credits"
+  }
+ ],
+ "campuses": [
+  {
+   "code": "S",
+   "name": "Sinchon Campus"
+  },
+  {
+   "code": "G",
+   "name": "International Campus"
+  },
+  {
+   "code": "F",
+   "name": "Mirae Campus"
+  },
+  {
+   "code": "I",
+   "name": "Ilsan Campus"
+  }
+ ],
+ "keywordTypes": [
+  {
+   "code": "1",
+   "name": "Course code"
+  },
+  {
+   "code": "2",
+   "name": "Course title"
+  },
+  {
+   "code": "3",
+   "name": "Professor"
+  },
+  {
+   "code": "4",
+   "name": "Class time"
+  },
+  {
+   "code": "5",
+   "name": "English lecture"
+  },
+  {
+   "code": "6",
+   "name": "Course overview"
+  }
+ ],
+ "features": {
+  "syllabus": true
+ }
+}
