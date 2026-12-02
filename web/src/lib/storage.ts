@@ -153,6 +153,7 @@ export function sanitizeCourse(v: unknown): Course | null {
       room: changed.room === true,
       professor: changed.professor === true,
     },
+    syllabusFileId: strOrNull(v.syllabusFileId),
   };
 }
 

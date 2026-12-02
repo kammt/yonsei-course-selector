@@ -7,6 +7,7 @@ import {
   ChevronRight,
   ExternalLink,
   History,
+  Paperclip,
   TriangleAlert,
   X,
 } from 'lucide-react';
@@ -29,6 +30,7 @@ import type {
   MileageResult,
   MileageTerm,
   NotesResponse,
+  SyllabusFileResponse,
 } from '../types';
 import { Badge, Button, cx, ErrorNote, IconButton, SkeletonLines } from './ui';
 
@@ -138,6 +140,35 @@ function ChangedNote({ course }: { course: Course }) {
     <p className="mt-2 flex items-center gap-1.5 text-xs text-warn" data-testid="detail-changed">
       <History aria-hidden className="size-3.5 shrink-0" />
       <span className="text-muted">Changed after publication: {fields.join(', ')}.</span>
+    </p>
+  );
+}
+
+/**
+ * The file a professor uploaded with the syllabus. Yonsei serves it only to
+ * browsers signed in to its portal, so this links there instead of showing it.
+ */
+function SyllabusFile({ fileId }: { fileId: string }) {
+  // The name is a nicety: without it (still loading, or Yonsei did not answer) the link just says what it does.
+  const { data } = useApi<SyllabusFileResponse>('/api/syllabus/file', { id: fileId });
+  const fileName = data?.fileName?.trim();
+  return (
+    <p className="mt-2.5 flex items-start gap-1.5 text-xs leading-relaxed text-muted" data-testid="detail-syllabus-file">
+      <Paperclip aria-hidden className="mt-0.5 size-3.5 shrink-0 text-subtle" />
+      <span className="min-w-0">
+        The syllabus comes with a file:{' '}
+        <a
+          href={buildUrl('/api/syllabus/file/open', { id: fileId })}
+          target="_blank"
+          rel="noreferrer"
+          data-testid="detail-syllabus-file-link"
+          className="font-medium break-words text-primary-ink underline underline-offset-2"
+        >
+          {fileName || 'open the file'}
+          <span className="sr-only"> (opens in a new tab)</span>
+        </a>
+        . Yonsei only gives it to people signed in to its portal, so sign in there first in this browser.
+      </span>
     </p>
   );
 }
@@ -560,7 +591,7 @@ function DetailBody({ course, onClose }: { course: Course; onClose: () => void }
           </Button>
           {syllabus && (
             <a
-              href={buildUrl('/api/syllabus', { ...courseRef(course), category: course.category })}
+              href={buildUrl('/api/syllabus', { ...courseRef(course), category: course.category, file: course.syllabusFileId ?? '' })}
               target="_blank"
               rel="noreferrer"
               data-testid="detail-syllabus"
@@ -572,6 +603,7 @@ function DetailBody({ course, onClose }: { course: Course; onClose: () => void }
             </a>
           )}
         </div>
+        {syllabus && course.syllabusFileId && <SyllabusFile fileId={course.syllabusFileId} />}
       </header>
 
       <div className="min-h-0 flex-1 overflow-y-auto bg-surface">

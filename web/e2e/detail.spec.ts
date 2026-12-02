@@ -1,5 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { addToCalendar, block, CLASH_A, CLASH_B, FREE, openApp, row, savedItem } from './helpers';
+import { FILE_COURSE, FILE_ID } from './mock-api';
 
 test.describe('course detail', () => {
   test('shows every field, the description, notes and the mileage history', async ({ page }) => {
@@ -117,6 +118,46 @@ test.describe('course detail', () => {
     await row(page, FREE).click();
     await expect(page.getByTestId('course-detail')).toBeVisible();
     await expect(page.getByTestId('detail-syllabus')).toHaveCount(0);
+    await page.getByTestId('detail-close').click();
+    await row(page, FILE_COURSE).click();
+    await expect(page.getByTestId('course-detail')).toBeVisible();
+    await expect(page.getByTestId('detail-syllabus-file')).toHaveCount(0);
+  });
+
+  test('a file uploaded with the syllabus is named, linked and passed on to the report', async ({ page }) => {
+    const api = await openApp(page);
+    // Marked in the table, on that course only.
+    await expect(row(page, FILE_COURSE).getByTestId('syllabus-file-mark')).toBeVisible();
+    await expect(row(page, FREE).getByTestId('syllabus-file-mark')).toHaveCount(0);
+
+    await row(page, FILE_COURSE).click();
+    const note = page.getByTestId('detail-syllabus-file');
+    await expect(note).toContainText('Syllabus_Fall_26.pdf');
+    await expect(note).toContainText('signed in to its portal');
+    expect(api.callsTo('/api/syllabus/file')[0].searchParams.get('id')).toBe(FILE_ID);
+
+    const report = new URL((await page.getByTestId('detail-syllabus').getAttribute('href'))!, 'http://x');
+    expect(report.searchParams.get('file')).toBe(FILE_ID);
+
+    const link = page.getByTestId('detail-syllabus-file-link');
+    await expect(link).toHaveAttribute('target', '_blank');
+    const href = new URL((await link.getAttribute('href'))!, 'http://x');
+    expect(href.pathname).toBe('/api/syllabus/file/open');
+    expect(href.searchParams.get('id')).toBe(FILE_ID);
+    const popupPromise = page.waitForEvent('popup');
+    await link.click();
+    await expect((await popupPromise).getByRole('heading')).toHaveText('Syllabus file (mock)');
+  });
+
+  test('the file is still linked when Yonsei does not tell its name; other courses have no such note', async ({ page }) => {
+    await openApp(page, { failPaths: ['/api/syllabus/file'] });
+    await row(page, FILE_COURSE).click();
+    await expect(page.getByTestId('detail-syllabus-file-link')).toHaveText(/open the file/);
+    await page.getByTestId('detail-close').click();
+    await row(page, FREE).click();
+    await expect(page.getByTestId('course-detail')).toBeVisible();
+    await expect(page.getByTestId('detail-syllabus-file')).toHaveCount(0);
+    expect(new URL((await page.getByTestId('detail-syllabus').getAttribute('href'))!, 'http://x').searchParams.has('file')).toBe(false);
   });
 
   test('each section has its own error state', async ({ page }) => {

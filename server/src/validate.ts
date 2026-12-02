@@ -191,6 +191,16 @@ export function parseCourseRef(params: Params): CourseRef {
   };
 }
 
+/** Yonsei's id of an uploaded file (attflUuid): 32 hex digits. */
+const FILE_ID = /^[A-Za-z0-9]{16,64}$/;
+
+/** A required file id (`name` is the query parameter carrying it). */
+export function parseFileId(params: Params, name = 'id'): string {
+  const value = text(params, name);
+  if (!FILE_ID.test(value)) throw new HttpError(400, `"${name}" must be the id of an uploaded file`);
+  return value;
+}
+
 export function parseDescriptionQuery(params: Params) {
   return {
     ...parseTerm(params),

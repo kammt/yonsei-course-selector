@@ -133,5 +133,23 @@ attflUuid, lang, campsBusnsCd`). See `function L` in `slessy0180.clx.js` and `ca
 The report viewer needs no prior session, so the local server reproduces this (`server/src/syllabus.ts`,
 `GET /api/syllabus`): it answers with a page whose form posts the encrypted parameters straight from the user's
 browser to the viewer. The category (`campsBusnsCd`) decides the template, so the course's own category has to
-be passed along (verified with a graduate course: template `08` renders its three-page syllabus). Not reproduced:
-syllabi uploaded as a file (`attflUuid`), whose download link is bound to the page's own session.
+be passed along (verified with a graduate course: template `08` renders its three-page syllabus).
+
+### Files uploaded with a syllabus
+
+A course row carries `attflUuid` when the professor uploaded a file (the report then often just says "See the
+attachment"). The page turns the id into a download link with `File.genDownloadLink` (`user-modules.js`):
+
+`POST /com/cmsv/FileCtr/findDownloadLink.do` with the plain form fields `attflUuid`, `dueDay` and `sessnUseYn`
+(optionally `attflSeqno`), each encrypted like a search value. The answer's `_METADATA_` has `fileNm` and
+`downLink` (`…/com/cmsv/FileCtr/fileExtentalDownload.do?info=<encrypted>`). The page sends `dueDay` 1 and
+`sessnUseYn` 1 (link bound to its session) and passes `downLink` to the report as the parameter `attflUuid`;
+the report then shows a link that posts to that address.
+
+Verified 2026-12-02: the link is issued to an anonymous session, with `sessnUseYn` 0 as well as 1, but the
+download itself is not. `fileExtentalDownload.do` (GET or POST, with or without the session's cookies, also from
+a real browser on the catalog page) and `fileDefaultDownload.do` answer with an HTML error page whose script
+says "이 파일은 로그인 이후 다운받을 수 있습니다" (this file can be downloaded after login). The local server
+therefore cannot fetch the file. It names it (`GET /api/syllabus/file`), redirects the user's browser to a link
+with `sessnUseYn` 0 (`GET /api/syllabus/file/open`) and passes the same link to the report. Whether the download
+then works for a browser that is signed in to the portal has not been tried.

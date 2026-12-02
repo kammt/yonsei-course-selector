@@ -8,6 +8,7 @@ import {
   loadState,
   parseBackup,
   parseState,
+  sanitizeCourse,
   saveState,
   serializeState,
   STORAGE_KEY,
@@ -32,6 +33,16 @@ function populated(): PersistedState {
     plans: { '2026-20': saveCourse(addToCalendar(emptyPlan(), a), b) },
   };
 }
+
+describe('sanitizeCourse', () => {
+  it('keeps the id of a file uploaded with the syllabus; courses stored before the field existed have none', () => {
+    const withFile = makeCourse({ syllabusFileId: '9cb8fbe11be6469b9121f65a440f0946' });
+    expect(sanitizeCourse(JSON.parse(JSON.stringify(withFile)))).toEqual(withFile);
+    const { syllabusFileId: _dropped, ...older } = withFile;
+    expect(sanitizeCourse(older)?.syllabusFileId).toBeNull();
+    expect(sanitizeCourse({ ...older, syllabusFileId: 42 })?.syllabusFileId).toBeNull();
+  });
+});
 
 describe('parseState', () => {
   it('round-trips a full state', () => {

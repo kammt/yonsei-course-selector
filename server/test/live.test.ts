@@ -196,6 +196,20 @@ describe.skipIf(!LIVE)('live Yonsei API', () => {
     );
   }, TIMEOUT);
 
+  it('uploaded syllabus files: Yonsei names the file and issues a download link', async () => {
+    const response = await service.courses(parseCourseQuery({ mode: 'english', year: YEAR, semester: SEMESTER }));
+    const withFile = response.courses.filter((course) => course.syllabusFileId);
+    expect(withFile.length).toBeGreaterThan(0);
+    const course = withFile[0]!;
+    const link = await service.syllabusFileLink(course.syllabusFileId!);
+    expect(link.url).toMatch(/^https:\/\/underwood1\.yonsei\.ac\.kr\/com\/cmsv\/FileCtr\/fileExtentalDownload\.do\?info=/);
+    expect(link.fileName).toMatch(/\.\w{2,5}$/);
+    expect((await service.syllabusFile(course.syllabusFileId!)).value.fileName).toBe(link.fileName);
+    const form = await new SyllabusBuilder(service).form(course, course.category, course.syllabusFileId!);
+    expect(JSON.parse(aesDecrypt(form.fields.reportParams!).split('^[this]^')[1]!).attflUuid).toBe(link.url);
+    console.log(`[live] ${withFile.length} of ${response.courses.length} English courses have an uploaded file; ${course.fullCode}: ${link.fileName}`);
+  }, TIMEOUT);
+
   it('syllabus form carries parameters Yonsei can decrypt', async () => {
     const form = await new SyllabusBuilder(service).form(CLC);
     expect(form.action).toBe('https://underwood1.yonsei.ac.kr/report/createJSPReport.jsp');

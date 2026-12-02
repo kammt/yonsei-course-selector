@@ -139,6 +139,12 @@ export interface Course {
   equivalentCode: string | null;
   /** Yonsei flags a field when it changed after publication. */
   changed: { time: boolean; room: boolean; professor: boolean };
+  /**
+   * Id of the file the professor uploaded with the syllabus (Yonsei's attflUuid),
+   * or null. For such courses the syllabus form often just says "See the
+   * attachment". Absent on courses stored before this field existed.
+   */
+  syllabusFileId?: string | null;
 }
 
 export type SearchMode =
@@ -314,7 +320,7 @@ export interface MileageRanksResponse {
 }
 
 /**
- * GET /api/syllabus?<CourseRef>&category — only if MetaResponse.features.syllabus.
+ * GET /api/syllabus?<CourseRef>&category&file — only if MetaResponse.features.syllabus.
  * Returns an HTML page (not JSON) meant to be opened in a new tab; it forwards
  * the browser to Yonsei's syllabus report viewer.
  *
@@ -322,4 +328,20 @@ export interface MileageRanksResponse {
  * (graduate and undergraduate syllabi use different ones), so clients should
  * always send it; without it the server has to look the course up with an
  * extra keyword search.
+ *
+ * `file` is `Course.syllabusFileId`, if the course has one: the report then
+ * carries Yonsei's own link to the uploaded file.
  */
+
+/**
+ * GET /api/syllabus/file?id — `id` is `Course.syllabusFileId`.
+ *
+ * The file itself is only handed out by Yonsei to browsers that are signed in
+ * to its portal, so the server cannot fetch it. To open it, link to
+ * GET /api/syllabus/file/open?id: that answers with a redirect to a fresh
+ * download link on Yonsei's site.
+ */
+export interface SyllabusFileResponse {
+  /** Name of the uploaded file, e.g. "Syllabus_Fall.pdf"; null if Yonsei gives none. */
+  fileName: string | null;
+}

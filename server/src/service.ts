@@ -19,6 +19,7 @@ import type {
   MileageResponse,
   MileageTerm,
   NotesResponse,
+  SyllabusFileResponse,
 } from '../../shared/types.ts';
 import { DiskCache, cacheKey } from './cache.ts';
 import type { CacheResult } from './cache.ts';
@@ -28,7 +29,8 @@ import { ANY_GRADE, runSearch } from './search.ts';
 import type { SearchResult } from './search.ts';
 import { KEYWORD_TYPES } from './validate.ts';
 import type { NormalizedCourseQuery } from './validate.ts';
-import type { SectionParams, Upstream } from './yonsei/api.ts';
+import type { AttachmentLink, SectionParams, Upstream } from './yonsei/api.ts';
+import { BASE_URL, YonseiError } from './yonsei/client.ts';
 
 export interface CourseStreamEvents {
   onProgress?(progress: CourseStreamProgress): void;
@@ -69,6 +71,7 @@ export class Service {
   private readonly now: () => number;
   private readonly searchConcurrency: number;
   private readonly jobs = new Map<string, SearchJob>();
+  private readonly fileLinks = new Map<string, { at: number; link: Promise<AttachmentLink> }>();
 
   constructor(upstream: Upstream, cache: DiskCache, options: ServiceOptions = {}) {
     this.upstream = upstream;
@@ -274,6 +277,44 @@ export class Service {
         .map(toMileageRank)
         .filter((row): row is MileageRankRow => row !== null)
         .sort((a, b) => a.rank - b.rank),
+    }));
+  }
+
+  // ───────────────────────────── syllabus files ─────────────────────────────
+
+  /**
+   * Download link for a file uploaded with a syllabus. Links expire, so they
+   * are kept in memory for a short while only and never served stale.
+   */
+  syllabusFileLink(id: string): Promise<AttachmentLink> {
+    const now = this.now();
+    for (const [key, entry] of this.fileLinks) {
+      if (now - entry.at >= TTL.fileLink) this.fileLinks.delete(key);
+    }
+    const known = this.fileLinks.get(id);
+    if (known) return known.link;
+    const link = this.upstream.attachmentLink(id).then((found) => {
+      // The browser is sent to this address, so it has to be Yonsei's own.
+      let url: URL | null = null;
+      try {
+        url = new URL(found.url);
+      } catch {
+        // handled below
+      }
+      if (!url || url.protocol !== 'https:' || url.origin !== BASE_URL) throw new YonseiError('Yonsei returned an unexpected download link');
+      return { fileName: found.fileName, url: url.toString() };
+    });
+    this.fileLinks.set(id, { at: now, link });
+    link.catch(() => {
+      if (this.fileLinks.get(id)?.link === link) this.fileLinks.delete(id);
+    });
+    return link;
+  }
+
+  /** Name of a file uploaded with a syllabus. */
+  syllabusFile(id: string, refresh = false): Promise<CacheResult<SyllabusFileResponse>> {
+    return this.cache.fetch('syllabus-file', { id }, { ttlMs: TTL.details, refresh }, async () => ({
+      fileName: (await this.syllabusFileLink(id)).fileName,
     }));
   }
 }

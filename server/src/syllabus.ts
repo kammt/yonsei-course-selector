@@ -5,15 +5,18 @@
  * to Yonsei's ClipReport viewer, which then renders the syllabus in the
  * user's browser. Verified 2026-12-01: the viewer needs no prior session.
  *
- * Not reproduced: syllabi uploaded as a file (`attflUuid`). The page turns
- * those into a download link that is bound to the page's own session, which
- * the user's browser does not share, so no attachment link is passed.
+ * Files uploaded with a syllabus (`attflUuid`): like the page, a download link
+ * is passed in the report parameters, and the report then shows a link to the
+ * file. Yonsei only serves the file to browsers signed in to its portal
+ * (verified 2026-12-02: anonymous requests, also from its own catalog page,
+ * get "this file can be downloaded after login"), so this server cannot fetch
+ * the file on the user's behalf.
  */
 import crypto from 'node:crypto';
 import type { CourseRef } from '../../shared/types.ts';
 import { TTL } from './config.ts';
 import type { Service } from './service.ts';
-import { HttpError, parseCourseRef } from './validate.ts';
+import { HttpError, parseCourseRef, parseFileId } from './validate.ts';
 import type { Params } from './validate.ts';
 import { BASE_URL } from './yonsei/client.ts';
 
@@ -122,11 +125,14 @@ export class SyllabusBuilder {
     }
   }
 
-  async form(ref: CourseRef, categoryHint = ''): Promise<ReportForm> {
-    const [action, category, meta] = await Promise.all([
+  /** `fileId` is the course's uploaded syllabus file, if it has one. */
+  async form(ref: CourseRef, categoryHint = '', fileId = ''): Promise<ReportForm> {
+    const [action, category, meta, fileLink] = await Promise.all([
       this.reportUrl(),
       this.resolveCategory(ref, categoryHint),
       this.service.meta().catch(() => null),
+      // Without the link the report is still complete; it only lacks the link to the file.
+      fileId === '' ? null : this.service.syllabusFileLink(fileId).catch(() => null),
     ]);
     const semesterName = meta?.value.semesters.find((item) => item.code === ref.semester)?.name ?? '';
     const params: Record<string, string> = {
@@ -139,7 +145,7 @@ export class SyllabusBuilder {
       prctsCorseDvclsNo: ref.lab,
       smtDivNm: semesterName,
       pdfFileNm: '',
-      attflUuid: '',
+      attflUuid: fileLink?.url ?? '',
       lang: 'en',
       campsBusnsCd: category,
       // "g_" values the page adds for every report (there is no logged-in user).
@@ -173,7 +179,8 @@ export class SyllabusBuilder {
     const ref = parseCourseRef(params);
     const category = (params.category ?? '').trim();
     if (category !== '' && !/^[A-Za-z0-9]{1,12}$/.test(category)) throw new HttpError(400, '"category" is not a valid code');
-    const form = await this.form(ref, category);
+    const fileId = (params.file ?? '').trim() === '' ? '' : parseFileId(params, 'file');
+    const form = await this.form(ref, category, fileId);
     return renderForwardPage(form, `Syllabus ${ref.code}-${ref.section}-${ref.lab}`);
   }
 }

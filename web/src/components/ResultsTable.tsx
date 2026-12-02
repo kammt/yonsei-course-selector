@@ -17,6 +17,7 @@ import {
   CalendarPlus,
   ChevronsUpDown,
   History,
+  Paperclip,
   StickyNote,
   TriangleAlert,
 } from 'lucide-react';
@@ -161,6 +162,17 @@ function NameCell({ course }: { course: Course }) {
         {course.notes && (
           <span role="img" aria-label={`Note: ${course.notes}`} title={course.notes} className="inline-flex shrink-0 text-subtle">
             <StickyNote aria-hidden className="size-3.5" />
+          </span>
+        )}
+        {course.syllabusFileId && (
+          <span
+            role="img"
+            aria-label="The syllabus comes with a file"
+            title="The syllabus comes with a file (see the course details)"
+            data-testid="syllabus-file-mark"
+            className="inline-flex shrink-0 text-subtle"
+          >
+            <Paperclip aria-hidden className="size-3.5" />
           </span>
         )}
       </div>

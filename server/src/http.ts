@@ -17,6 +17,7 @@ import {
   parseDepartmentsQuery,
   parseDescriptionQuery,
   parseEquivalentsQuery,
+  parseFileId,
   parseTerm,
 } from './validate.ts';
 import type { Params } from './validate.ts';
@@ -100,6 +101,7 @@ export function createApp(options: AppOptions): http.Server {
     '/api/course/equivalents': (params, refresh) => service.equivalents(parseEquivalentsQuery(params), refresh),
     '/api/course/mileage': (params, refresh) => service.mileage(parseCourseRef(params), refresh),
     '/api/course/mileage/ranks': (params, refresh) => service.mileageRanks(parseCourseRef(params), refresh),
+    '/api/syllabus/file': (params, refresh) => service.syllabusFile(parseFileId(params), refresh),
   };
 
   async function streamCourses(res: ServerResponse, params: Params): Promise<void> {
@@ -181,6 +183,13 @@ export function createApp(options: AppOptions): http.Server {
         'Content-Security-Policy': "default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action https://underwood1.yonsei.ac.kr",
       });
       res.end(html);
+      return;
+    }
+    if (path === '/api/syllabus/file/open') {
+      // Yonsei serves the file only to browsers signed in to its portal, so the user's browser has to ask for it.
+      const { url: location } = await service.syllabusFileLink(parseFileId(params));
+      res.writeHead(302, { Location: location, 'Cache-Control': 'no-store', 'Referrer-Policy': 'no-referrer' });
+      res.end();
       return;
     }
     throw new HttpError(404, `Unknown API endpoint: ${path}`);

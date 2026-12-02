@@ -56,7 +56,14 @@ describe('toCourse', () => {
       cancelled: false,
       equivalentCode: 'K00276',
       changed: { time: false, room: false, professor: false },
+      syllabusFileId: null,
     });
+  });
+
+  it('carries the id of a file uploaded with the syllabus', () => {
+    const withFile = english.find((row) => row.subjtnbCorsePrcts === 'CTM1001-01-00') as RawRow;
+    expect(toCourse(withFile)?.syllabusFileId).toBe('9cb8fbe11be6469b9121f65a440f0946');
+    expect(toCourse({ ...withFile, attflUuid: '  ' })?.syllabusFileId).toBeNull();
   });
 
   it('trims strings, turns blanks into null and reads the flags', () => {

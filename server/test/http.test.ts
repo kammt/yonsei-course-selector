@@ -26,6 +26,9 @@ import { sample, tempDir } from './helpers.ts';
 const ENGLISH: RawRow[] = sample('s_eng_all.json').dsSles251;
 const ABROAD: RawRow[] = sample('s_abroad_ug.json').dsSles251;
 
+const FILE_ID = '9cb8fbe11be6469b9121f65a440f0946';
+const FILE_LINK = 'https://underwood1.yonsei.ac.kr/com/cmsv/FileCtr/fileExtentalDownload.do?info=a%2Bb%2Fc%3D';
+
 /** A scripted Yonsei: answers from the recorded samples and counts every call. */
 class FakeUpstream implements Upstream {
   calls: Record<string, number> = {};
@@ -126,6 +129,14 @@ class FakeUpstream implements Upstream {
   async encryptForReport(value: string) {
     this.count('encryptForReport');
     return `ENC(${value})`;
+  }
+  /** What Yonsei answers with for an uploaded file; a test can swap it. */
+  attachment: { fileName: string | null; url: string } = { fileName: 'Syllabus Fall 26.pdf', url: FILE_LINK };
+  attachmentsAsked: string[] = [];
+  async attachmentLink(attflUuid: string) {
+    this.count('attachmentLink');
+    this.attachmentsAsked.push(attflUuid);
+    return { ...this.attachment };
   }
 }
 
@@ -617,6 +628,55 @@ describe('course detail endpoints', () => {
   });
 });
 
+describe('GET /api/syllabus/file', () => {
+  it('names the uploaded file and caches the answer', async () => {
+    h = await start({ syllabus: true });
+    const first = await h.json(`/api/syllabus/file?id=${FILE_ID}`);
+    expect(first.status).toBe(200);
+    expect(first.body).toEqual({ fileName: 'Syllabus Fall 26.pdf' });
+    expect(first.headers.get('x-cache')).toBe('MISS');
+    const second = await h.json(`/api/syllabus/file?id=${FILE_ID}`);
+    expect(second.headers.get('x-cache')).toBe('HIT');
+    expect(h.upstream.calls.attachmentLink).toBe(1);
+  });
+
+  it('redirects /open to Yonsei\'s download link and asks for a new link once it is an hour old', async () => {
+    h = await start({ syllabus: true });
+    const open = () => h.get(`/api/syllabus/file/open?id=${FILE_ID}`, { redirect: 'manual' });
+    const response = await open();
+    expect(response.status).toBe(302);
+    expect(response.headers.get('location')).toBe(FILE_LINK);
+    expect(response.headers.get('cache-control')).toBe('no-store');
+    expect(response.headers.get('referrer-policy')).toBe('no-referrer');
+    await open();
+    expect(h.upstream.calls.attachmentLink).toBe(1);
+    h.clock.now += TTL.fileLink + 1;
+    await open();
+    expect(h.upstream.calls.attachmentLink).toBe(2);
+  });
+
+  it('never redirects anywhere but to Yonsei', async () => {
+    h = await start({ syllabus: true });
+    for (const url of ['https://elsewhere.example/file', 'http://underwood1.yonsei.ac.kr/file', 'javascript:alert(1)', 'not a url']) {
+      h.upstream.attachment = { fileName: 'x.pdf', url };
+      const response = await h.get(`/api/syllabus/file/open?id=${FILE_ID}`, { redirect: 'manual' });
+      expect(response.status).toBe(502);
+      expect(response.headers.get('location')).toBeNull();
+    }
+    // A failed lookup is not remembered.
+    h.upstream.attachment = { fileName: 'x.pdf', url: FILE_LINK };
+    expect((await h.get(`/api/syllabus/file/open?id=${FILE_ID}`, { redirect: 'manual' })).status).toBe(302);
+  });
+
+  it('rejects anything that is not a file id', async () => {
+    h = await start({ syllabus: true });
+    expect((await h.get('/api/syllabus/file')).status).toBe(400);
+    expect((await h.get('/api/syllabus/file?id=..%2F..%2Fetc%2Fpasswd')).status).toBe(400);
+    expect((await h.get('/api/syllabus/file/open?id=%3Cscript%3E')).status).toBe(400);
+    expect(h.upstream.calls.attachmentLink).toBeUndefined();
+  });
+});
+
 describe('GET /api/syllabus', () => {
   it('is 501 when the feature is off', async () => {
     h = await start();
@@ -662,6 +722,30 @@ describe('GET /api/syllabus', () => {
     const template = reportTemplate(String(row.syy), String(row.smtDivCd), String(row.campsBusnsCd), String(row.sysinstDivCd));
     expect(html).toContain(`slessy0020_prn${template}.crf`);
     expect(html).toContain(`&quot;campsBusnsCd&quot;:&quot;${row.campsBusnsCd}&quot;`);
+  });
+
+  it('passes a link to the uploaded file on to the report, like Yonsei\'s page', async () => {
+    h = await start({ syllabus: true });
+    const reportParams = async (query: string) => {
+      const html = await (await h.get(`/api/syllabus?${query}`)).text();
+      const encoded = /name="reportParams" value="ENC\(([^"]*)\)"/.exec(html)![1]!;
+      return JSON.parse(encoded.replaceAll('&quot;', '"').replaceAll('&amp;', '&'));
+    };
+    expect((await reportParams(`${REF}&category=s1`)).attflUuid).toBe('');
+    expect(h.upstream.calls.attachmentLink).toBeUndefined();
+    expect((await reportParams(`${REF}&category=s1&file=${FILE_ID}`)).attflUuid).toBe(FILE_LINK);
+    expect(h.upstream.attachmentsAsked).toEqual([FILE_ID]);
+    expect((await h.get(`/api/syllabus?${REF}&category=s1&file=..%2Fetc`)).status).toBe(400);
+  });
+
+  it('still opens the syllabus when the link to the file cannot be had', async () => {
+    h = await start({ syllabus: true });
+    h.upstream.attachment = { fileName: null, url: 'https://elsewhere.example/file' };
+    const response = await h.get(`/api/syllabus?${REF}&category=s1&file=${FILE_ID}`);
+    expect(response.status).toBe(200);
+    const html = await response.text();
+    expect(html).toContain('&quot;attflUuid&quot;:&quot;&quot;');
+    expect(html).not.toContain('elsewhere.example');
   });
 
   it('validates the course reference and escapes what it prints', async () => {

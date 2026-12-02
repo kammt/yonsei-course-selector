@@ -11,6 +11,11 @@ export const meta = fixture<MetaResponse>('meta');
 export const english = fixture<CoursesResponse>('courses-english');
 export const browse = fixture<CoursesResponse>('courses-browse');
 
+/** One fixture course has a file uploaded with its syllabus (the recorded fixtures predate that field). */
+export const FILE_COURSE = 'ISM6011-01-00';
+export const FILE_ID = '9cb8fbe11be6469b9121f65a440f0946';
+for (const c of english.courses) c.syllabusFileId = c.fullCode === FILE_COURSE ? FILE_ID : null;
+
 /** The localStorage key of the app (src/lib/storage.ts). */
 export const STORAGE_KEY = 'yonsei-course-planner:v1';
 
@@ -130,6 +135,11 @@ export async function mockApi(page: Page, options: MockOptions = {}): Promise<Mo
         return json(route, fixture('mileage-ranks'));
       case '/api/syllabus':
         return route.fulfill({ status: 200, contentType: 'text/html', body: '<!doctype html><title>Syllabus</title><h1>Syllabus (mock)</h1>' });
+      case '/api/syllabus/file':
+        return json(route, { fileName: 'Syllabus_Fall_26.pdf' });
+      case '/api/syllabus/file/open':
+        // The real server redirects to Yonsei; the mock stays on this origin.
+        return route.fulfill({ status: 200, contentType: 'text/html', body: '<!doctype html><title>File</title><h1>Syllabus file (mock)</h1>' });
       case '/api/courses/stream': {
         if (url.searchParams.get('mode') === 'browse' && !url.searchParams.get('category')) {
           return json(route, { error: 'category is required in browse mode' }, 400);

@@ -33,6 +33,8 @@ export const TTL = {
   search: resolveSearchTtl(),
   /** Description, notes, equivalents, mileage. */
   details: 24 * HOUR,
+  /** Download links for uploaded files; Yonsei issues them for one day. Kept in memory only. */
+  fileLink: HOUR,
 } as const;
 
 /** Limits for the disk cache; expired entries are kept this long as a fallback for when Yonsei is down. */

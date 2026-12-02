@@ -37,8 +37,8 @@ from the local cache.
 - **Table** with sortable columns, 17 columns to choose from, and markers for courses whose time, room or
   professor changed and for courses that clash with your calendar.
 - **Course details**: schedule, all department listings, notes and restrictions, description, equivalent
-  courses, the mileage bidding history (per term, with every bidder's rank) and a link that opens the syllabus
-  in Yonsei's report viewer.
+  courses, the mileage bidding history (per term, with every bidder's rank), a link that opens the syllabus
+  in Yonsei's report viewer and, where the professor uploaded one, a link to the syllabus file.
 - **Plan**: save courses, place them on a weekly calendar, see conflicts and credit totals. Plans are kept
   per term in the browser (localStorage).
 - **Export** the plan as Excel (`.xlsx`) or CSV, and as a JSON backup that can be imported again.
@@ -92,8 +92,11 @@ Layout: `server/` (Node + TypeScript, run with tsx, no framework), `web/` (Vite,
   "Total search" looks in the selected term only.
 - Yonsei's list of online lectures was empty for every term tried. Online courses are in the other lists; use
   the Delivery filter.
-- Most courses have no description on Yonsei's side; the syllabus usually has one. Syllabi that were uploaded
-  as a file are not linked.
+- Most courses have no description on Yonsei's side; the syllabus usually has one.
+- Some professors upload the syllabus as a file (about 8 % of the English-taught courses). Those courses are
+  marked with a paperclip, and the course details name the file and link to it. Yonsei only gives the file to
+  people who are signed in to its portal, so the link works only in a browser where you are signed in there;
+  otherwise Yonsei shows an error page. This could not be tried with a real login.
 - Some notes exist in Korean only and are shown as they are.
 - The plan lives in one browser's storage. Use Export → Backup (.json) to move it or keep a copy.
 - In windows narrower than about 1300 px the course table scrolls sideways inside its frame (hide columns to

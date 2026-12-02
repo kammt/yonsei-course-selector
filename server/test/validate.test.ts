@@ -9,6 +9,7 @@ import {
   parseDepartmentsQuery,
   parseDescriptionQuery,
   parseEquivalentsQuery,
+  parseFileId,
   parseTerm,
 } from '../src/validate.ts';
 
@@ -171,6 +172,15 @@ describe('list and detail queries', () => {
     expect(parseEquivalentsQuery(q('sysinst=H1&code=CLC3101')).equivalentCode).toBe('');
     expect400(() => parseEquivalentsQuery(q('sysinst=H1&code=CLC3101&equivalentCode=K0%200674')), /equivalentCode/);
     expect400(() => parseEquivalentsQuery(q('code=CLC3101&equivalentCode=K00674')), /sysinst/);
+  });
+
+  it('parses the id of an uploaded file', () => {
+    expect(parseFileId(q('id=9cb8fbe11be6469b9121f65a440f0946'))).toBe('9cb8fbe11be6469b9121f65a440f0946');
+    expect(parseFileId(q('file=9cb8fbe11be6469b9121f65a440f0946'), 'file')).toBe('9cb8fbe11be6469b9121f65a440f0946');
+    expect400(() => parseFileId(q('')), /id/);
+    expect400(() => parseFileId(q('id=short')), /id/);
+    expect400(() => parseFileId(q('id=9cb8fbe11be6469b%2F..%2F65a440f0946')), /id/);
+    expect400(() => parseFileId(q('id=https%3A%2F%2Fexample.com%2Fsome%2Ffile')), /id/);
   });
 
   it('reads refresh=1 and takes the first of repeated parameters', () => {

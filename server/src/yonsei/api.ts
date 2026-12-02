@@ -53,6 +53,13 @@ export interface Upstream {
   mileageRanks(p: SectionParams): Promise<RawRow[]>;
   baseInfo(): Promise<Json>;
   encryptForReport(value: string): Promise<string>;
+  attachmentLink(attflUuid: string): Promise<AttachmentLink>;
+}
+
+/** What Yonsei returns for an uploaded file: its name and a download link that expires. */
+export interface AttachmentLink {
+  fileName: string | null;
+  url: string;
 }
 
 export interface SectionParams {
@@ -252,5 +259,26 @@ export class YonseiApi implements Upstream {
   /** Same encryption the page applies to report parameters (`Submit._encode`). */
   async encryptForReport(value: string): Promise<string> {
     return encryptValue(value, await this.client.serverTime());
+  }
+
+  /**
+   * `File.genDownloadLink` in user-modules.js. The page asks for a link bound
+   * to its own session (`sessnUseYn` 1); this one is for the user's browser,
+   * which has another session, so it is asked for unbound. Valid for one day.
+   */
+  async attachmentLink(attflUuid: string): Promise<AttachmentLink> {
+    const json = await this.client.post('/com/cmsv/FileCtr/findDownloadLink.do', async () => {
+      const time = await this.client.serverTime();
+      return [
+        ['attflUuid', encryptValue(attflUuid, time)],
+        ['dueDay', encryptValue('1', time)],
+        ['sessnUseYn', encryptValue('0', time)],
+      ];
+    });
+    const meta = json._METADATA_ ?? {};
+    const url = typeof meta.downLink === 'string' ? meta.downLink.trim() : '';
+    if (url === '') throw new YonseiError('Yonsei did not return a download link for this file');
+    const fileName = typeof meta.fileNm === 'string' && meta.fileNm.trim() !== '' ? meta.fileNm.trim() : null;
+    return { fileName, url };
   }
 }

@@ -56,6 +56,7 @@ export function makeCourse(overrides: Partial<Course> = {}): Course {
     cancelled: false,
     equivalentCode: null,
     changed: { time: false, room: false, professor: false },
+    syllabusFileId: null,
     ...overrides,
   };
 }

@@ -11,7 +11,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 
 /** Bump to invalidate everything after a change to the stored shapes. */
-const CACHE_VERSION = 2;
+const CACHE_VERSION = 3;
 
 /** A temp file this old belongs to a write that was interrupted. */
 const TEMP_MAX_AGE_MS = 60 * 60_000;

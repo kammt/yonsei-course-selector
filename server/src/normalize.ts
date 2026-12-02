@@ -106,6 +106,7 @@ export function toCourse(row: RawRow): Course | null {
       room: str(row.subjtChngGudncDivCdPl) === '1',
       professor: str(row.subjtChngGudncDivCdPr) === '1',
     },
+    syllabusFileId: str(row.attflUuid),
   };
 }
 
