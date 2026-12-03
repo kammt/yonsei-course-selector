@@ -1,6 +1,6 @@
 // Converts the raw Yonsei responses recorded in docs/yonsei-api-samples/ into
 // fixtures in the contract shape of shared/types.ts (web/e2e/fixtures/*.json).
-// The e2e tests mock /api/** with these. Run: `npm --prefix web run fixtures`.
+// The e2e tests mock /api/** with these. Run: `npm run fixtures -w web`.
 //
 // The time parser below is a deliberately simple stand-in for the real one in
 // the backend; it only has to be good enough for fixtures.

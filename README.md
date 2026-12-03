@@ -72,11 +72,11 @@ The browser tests need Chromium once: `cd web && npx playwright install chromium
 Tests that talk to the real Yonsei servers are opt-in and should be run sparingly:
 
 ```sh
-npm --prefix server run test:live            # the proxy against Yonsei
-LIVE=1 npm --prefix web run test:e2e:live    # the built app on the real server, in a browser
+npm run test:live -w server                   # the proxy against Yonsei
+LIVE=1 npm run test:e2e:live -w web           # the built app on the real server, in a browser
 ```
 
-`npm --prefix web run screenshots` regenerates the pictures in `web/e2e/screenshots/`.
+`npm run screenshots -w web` regenerates the pictures in `web/e2e/screenshots/`.
 
 Layout: `server/` (Node + TypeScript, run with tsx, no framework), `web/` (Vite, React, Tailwind, zustand),
 `shared/types.ts` (the JSON contract between the two), `docs/` (protocol notes and recorded samples).
